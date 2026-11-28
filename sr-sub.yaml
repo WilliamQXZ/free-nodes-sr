@@ -1,9 +1,9 @@
-# Mac hourly sync 2026-11-29 02:02:44 | alive 3
+# Mac hourly sync 2026-11-29 03:01:33 | alive 5
 proxies:
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4|468KB/s
-  server: 137.175.82.42
-  port: 20022
+  name: 🇺🇸_US_美国_IPV4 (3)|791KB/s
+  server: 38.6.222.132
+  port: 11008
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -11,30 +11,41 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  up: '20'
-  down: '20'
+  up: '11'
+  down: '55'
   auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | USA 3|197KB/s
-  server: 162.35.101.177
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: DE - zhuhai.uk 02|663KB/s
+  type: http
+  server: 158.173.154.4
+  port: 9002
   tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-- type: anytls
-  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4|134KB/s
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
+  sni: 158.173.154.4
   skip-cert-verify: true
+- name: IT-202.50.253.18-0149 | 42.751MB|488KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE - zhuhai.uk|270KB/s
+  type: http
+  server: 185.44.107.166
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸_US_美国_IPV4 (7)|118KB/s
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
