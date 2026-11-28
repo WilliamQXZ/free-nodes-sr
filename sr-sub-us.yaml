@@ -1,9 +1,9 @@
-# Mac hourly sync 2026-11-29 03:01:36 | alive 16
+# Mac hourly sync 2026-11-29 04:01:37 | alive 16
 proxies:
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (3)|791KB/s
-  server: 38.6.222.132
-  port: 11008
+  name: 🇺🇸_US_美国_IPV4 (2)|719KB/s
+  server: 137.175.82.41
+  port: 20022
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -15,8 +15,8 @@ proxies:
   down: '55'
   auth-str: dongtaiwang.com
 - type: vmess
-  name: 🇺🇸_US_美国_IPV4 (7)|118KB/s
-  server: 104.18.42.163
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4|694KB/s
+  server: 172.67.190.164
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
@@ -30,39 +30,30 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🇺🇸 美国 | USA 3|2KB/s
-  server: 162.35.101.177
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-- name: US - zhuhai.uk 04|1KB/s
+- name: US - zhuhai.uk|2KB/s
   type: http
-  server: 96.5.129.85
+  server: 162.243.146.243
   port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
   tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 03|1KB/s
+  sni: a2f392f3.acsnet.co
+- name: 🇺🇸US-143.20.71.68-0265 | 0.076MB|2KB/s
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: US - zhuhai.uk 03|2KB/s
   type: http
   server: 138.199.35.216
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 05|1KB/s
+- name: US - zhuhai.uk 04|1KB/s
   type: http
-  server: 138.199.35.202
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 96.5.129.85
+  port: 443
   tls: true
   skip-cert-verify: true
 - type: hysteria
@@ -79,31 +70,24 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: US - zhuhai.uk|1KB/s
-  type: http
-  server: 162.243.146.243
+- name: 🇺🇸 美国 | USA 3|1KB/s
+  server: 162.35.101.177
   port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  sni: a2f392f3.acsnet.co
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (4)|1KB/s
-  server: 38.6.222.131
+  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
+  server: 38.6.222.132
   port: 11008
   password: dongtaiwang.com
   tls: true
@@ -115,7 +99,22 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | USA 2|1KB/s
+- name: US - zhuhai.uk 05|1KB/s
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02|0KB/s
+  type: http
+  server: 45.150.164.18
+  port: 8443
+  tls: true
+  sni: 45.150.164.18
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 2|0KB/s
   password: e747a3a6-1759-4211-a759-75e0ef2ea52b
   port: 443
   server: signal.lovehk.xyz
@@ -123,12 +122,6 @@ proxies:
   sni: signal.lovehk.xyz
   type: anytls
   udp: true
-- name: 🇺🇸US-143.20.71.68-0265 | 0.076MB|0KB/s
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   server: www.shopify.com
@@ -145,8 +138,8 @@ proxies:
     headers:
       Host: guanwang.awsno.com
 - type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
+  name: 🇺🇸_US_美国_IPV4 (7)
+  server: 104.18.42.163
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
