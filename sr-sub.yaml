@@ -1,36 +1,20 @@
-# Mac hourly sync 2026-11-29 12:49:51 | alive 3
+# Mac hourly sync 2026-11-29 12:52:07 | alive 3
 proxies:
-- type: anytls
-  name: 🇭🇰_HK_香港_IPV4|483KB/s
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
+- name: 🇰🇷KR_1|4.1MB/s|958KB/s
+  port: 1080
+  server: 59.11.209.162
   skip-cert-verify: true
-  client-fingerprint: chrome
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4|187KB/s
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- type: anytls
-  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4|165KB/s
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
+  type: socks5
+- name: 🇺🇸US_3|2.0MB/s|399KB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 🇹🇭TH_1|1.1MB/s|319KB/s
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
   skip-cert-verify: true
+  type: socks5
+  username: ks878449260d
