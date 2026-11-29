@@ -1,29 +1,14 @@
-# Mac hourly sync 2026-11-29 08:02:36 | alive 6
+# Mac hourly sync 2026-11-29 09:04:17 | alive 3
 proxies:
-- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  name: '🇩🇪 德国 | DEU #14|1.0MB/s'
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+- name: 🇺🇸US_5|2.5MB/s|446KB/s
   port: 443
-  server: 135.126.21.106
+  server: 149.88.21.129
   skip-cert-verify: true
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-- type: hysteria
-  name: 🇫🇷_FR_法国_IPV4|856KB/s
-  server: 62.210.124.132
-  port: 24667
-  password: dongtaiwang.com
   tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: NL - zhuhai.uk|778KB/s
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: NL - zhuhai.uk|141KB/s
   type: http
   server: 103.97.88.154
   port: 443
@@ -32,22 +17,13 @@ proxies:
   tls: true
   sni: 103.97.88.154
   skip-cert-verify: true
-- name: IT-202.50.253.18-0190 | 110.764MB|431KB/s
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0154 | 72.275MB|402KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 03|368KB/s
-  type: http
-  server: 38.28.193.188
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4|119KB/s
+  server: 5641sdds.df6h451rh.xin
   port: 443
+  password: 0324fbc29561
   tls: true
-  sni: 38.28.193.188
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
   skip-cert-verify: true
+  client-fingerprint: chrome
