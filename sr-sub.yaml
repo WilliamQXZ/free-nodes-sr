@@ -1,53 +1,53 @@
-# Mac hourly sync 2026-11-29 07:03:42 | alive 5
+# Mac hourly sync 2026-11-29 08:02:36 | alive 6
 proxies:
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4|661KB/s
-  server: www.shopify.com
+- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  name: '🇩🇪 德国 | DEU #14|1.0MB/s'
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: TH - zhuhai.uk 03|659KB/s
-  type: socks5
-  server: 87.84.49.140
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: HK - zhuhai.uk|628KB/s
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
+  server: 135.126.21.106
   skip-cert-verify: true
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4|627KB/s
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
+  sni: de1-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4|856KB/s
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
   tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: TW - zhuhai.uk|212KB/s
-  type: anytls
-  server: theme.lovehk.xyz
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: NL - zhuhai.uk|778KB/s
+  type: http
+  server: 103.97.88.154
   port: 443
-  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
-  udp: true
-  sni: theme.lovehk.xyz
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 103.97.88.154
+  skip-cert-verify: true
+- name: IT-202.50.253.18-0190 | 110.764MB|431KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.90-0154 | 72.275MB|402KB/s
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 03|368KB/s
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
+  skip-cert-verify: true
