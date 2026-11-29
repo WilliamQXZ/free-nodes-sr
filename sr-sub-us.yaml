@@ -1,16 +1,18 @@
-# Mac hourly sync 2026-11-29 21:02:42 | alive 19
+# Mac hourly sync 2026-11-29 22:02:58 | alive 14
 proxies:
-- name: 🇺🇸US_8|3.6MB/s|12KB/s
+- name: 🇺🇸US_8|3.6MB/s|5KB/s
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸 27@exclavevpn|3KB/s
+- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  name: '🇺🇸 美国 | USA #8|2KB/s'
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
-  server: 135.126.21.106
-  sni: de1-balance.rezproffx.ru
+  server: 135.126.21.107
+  skip-cert-verify: true
+  sni: de2-balance.rezproffx.ru
   tls: false
   type: hysteria2
 - alterId: 0
@@ -28,50 +30,19 @@ proxies:
   type: vmess
   udp: true
   uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-- name: US - zhuhai.uk 08|1KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: socks5
-  server: 23.230.200.250
-  port: 62000
-  username: kingstar123
-  password: kingstar123++
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #2|1KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: US - zhuhai.uk 11|1KB/s
   type: http
   server: 138.199.35.196
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US_3|2.0MB/s|1KB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
+- name: 🇺🇸US_6|1.5MB/s|1KB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
 - name: US - zhuhai.uk 04|1KB/s
   type: http
   server: 162.243.146.243
@@ -80,6 +51,20 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4|1KB/s
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
 - alterId: 0
   cipher: auto
   http-opts:
@@ -98,84 +83,50 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸US_7|3.0MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
+- name: US - zhuhai.uk 06|1KB/s
   type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2|1KB/s'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
   udp: true
-  x-toolall-mihomo: true
-- name: US - zhuhai.uk 09|1KB/s
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: US - zhuhai.uk 09|0KB/s
   type: http
   server: 71.43.26.234
   port: 443
   tls: true
   skip-cert-verify: true
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4|1KB/s
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸US_2|1.1MB/s|1KB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: '🇺🇸 美国 | USA #9|0KB/s'
+  name: '🇺🇸 美国 | USA #20|0KB/s'
   network: xhttp
   port: 443
-  server: ssss.1128-00.kdns.fr
-  servername: ssss.1128-00.kdns.fr
+  server: bbbbbbbb.1x7.ccwu.cc
+  servername: bbbbbbbb.1x7.ccwu.cc
   tls: true
   type: vless
   udp: true
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   xhttp-opts:
-    host: ssss.1128-00.kdns.fr
-    mode: auto
-    path: /EvWssEcPbZoQUZQQrOeEycl
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #5|0KB/s'
-  network: xhttp
-  port: 443
-  server: s.1128-00.kdns.fr
-  servername: s.1128-00.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: s.1128-00.kdns.fr
+    host: bbbbbbbb.1x7.ccwu.cc
     mode: auto
     path: /EvWssEcPbZoQUZQQrOeEycl
 - name: 🇺🇸US_4|3.2MB/s
@@ -187,19 +138,17 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #17'
-  network: xhttp
-  port: 443
-  server: eeeeeeee.oooo-2.ccwu.cc
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  tls: true
+- name: 🇺🇸 美国 | USA 15
+  server: 196.198.111.173
+  port: 8443
   type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: eeeeeeee.oooo-2.ccwu.cc
-    mode: auto
-    path: /EvWssEcPbZoQUZQQrOeEycl
