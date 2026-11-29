@@ -1,24 +1,7 @@
-# Mac hourly sync 2026-11-29 09:04:17 | alive 3
+# Mac hourly sync 2026-11-29 10:03:56 | alive 1
 proxies:
-- name: 🇺🇸US_5|2.5MB/s|446KB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: NL - zhuhai.uk|141KB/s
-  type: http
-  server: 103.97.88.154
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 103.97.88.154
-  skip-cert-verify: true
 - type: anytls
-  name: 🇭🇰_HK_香港_IPV4|119KB/s
+  name: 🇭🇰_HK_香港_IPV4|175KB/s
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
