@@ -1,8 +1,22 @@
-# Mac hourly sync 2026-11-29 14:02:05 | alive 23
+# Mac hourly sync 2026-11-29 15:02:00 | alive 19
 proxies:
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)|810KB/s
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
 - type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4|428KB/s
-  server: 188.114.99.137
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4|243KB/s
+  server: 172.67.190.164
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
@@ -16,55 +30,27 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🇺🇸US_3|2.0MB/s|315KB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
-- name: US - zhuhai.uk 04|1KB/s
+- name: US - zhuhai.uk 07|9KB/s
   type: http
-  server: 138.199.35.214
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  sni: 138.199.35.214
-  skip-cert-verify: true
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
-  server: 38.6.222.132
-  port: 11008
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: US - zhuhai.uk 10|1KB/s
-  type: http
-  server: 107.91.88.70
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_5|2.5MB/s|1KB/s
+  server: 23.133.176.14
   port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
   tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US - zhuhai.uk 03|1KB/s
+  skip-cert-verify: true
+- name: US - zhuhai.uk 03|2KB/s
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
   sni: 38.28.193.188
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06|1KB/s
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  tls: true
+  sni: 138.199.35.219
   skip-cert-verify: true
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4|1KB/s
@@ -81,8 +67,8 @@ proxies:
   down: '20'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (4)|1KB/s
-  server: 38.6.222.131
+  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
+  server: 38.6.222.132
   port: 11008
   password: dongtaiwang.com
   tls: true
@@ -94,14 +80,40 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: US - zhuhai.uk 07|1KB/s
+- name: 🇺🇸US_7|3.0MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
   type: http
-  server: 23.133.176.14
+  udp: true
+  x-toolall-mihomo: true
+- name: US - zhuhai.uk|1KB/s
+  type: http
+  server: 129.153.93.183
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US - zhuhai.uk 05|1KB/s
+  type: http
+  server: 138.199.35.220
+  port: 9002
+  tls: true
+  sni: 138.199.35.220
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 107.91.88.70
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US_6|1.5MB/s|1KB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
   server: 137.175.82.41
@@ -116,12 +128,19 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 🇺🇸US_2|1.1MB/s|1KB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
+- name: 🇺🇸 27@exclavevpn|1KB/s
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  port: 443
+  server: 135.126.21.106
+  sni: de1-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US_3|2.0MB/s|1KB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -138,60 +157,18 @@ proxies:
     host: rusamicro67.richhoodfoc.com
     mode: auto
     path: /api/v2/telemetry/c3a474d77a
-- name: US - zhuhai.uk 06|1KB/s
+- name: US - zhuhai.uk 04|0KB/s
   type: http
-  server: 138.199.35.219
+  server: 138.199.35.214
   port: 9002
+  username: 'null'
+  password: None
   tls: true
-  sni: 138.199.35.219
+  sni: 138.199.35.214
   skip-cert-verify: true
-- name: 🇺🇸US_7|3.0MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US - zhuhai.uk 02|0KB/s
-  type: http
-  server: 138.199.35.199
-  port: 9002
-  tls: true
-  sni: 138.199.35.199
-  skip-cert-verify: true
-- name: US - zhuhai.uk 05|0KB/s
-  type: http
-  server: 138.199.35.220
-  port: 9002
-  tls: true
-  sni: 138.199.35.220
-  skip-cert-verify: true
-- name: US - zhuhai.uk
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- type: hysteria2
-  name: 🇺🇸_US_美国_IPV4 (6)
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.2fa.cat
-  tls: true
-  servername: xship.top
-  sni: xship.top
-  skip-cert-verify: true
-- name: 🇺🇸 27@exclavevpn
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.106
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
 - type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
+  name: 🇺🇸_US_美国_IPV4 (7)
+  server: 104.18.42.163
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
@@ -206,23 +183,8 @@ proxies:
     headers:
       Host: guanwang.awsno.com
 - type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- type: vmess
-  name: 🇺🇸_US_美国_IPV4 (7)
-  server: 104.18.42.163
+  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  server: 188.114.99.137
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
