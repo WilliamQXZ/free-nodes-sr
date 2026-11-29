@@ -1,9 +1,21 @@
-# Mac hourly sync 2026-11-29 23:03:23 | alive 20
+# Mac hourly sync 2026-11-30 00:03:15 | alive 17
 proxies:
-- name: US - zhuhai.uk|14KB/s
-  type: http
-  server: 129.153.93.183
+- name: US - zhuhai.uk 02|11KB/s
+  type: socks5
+  server: 23.230.200.250
+  port: 62000
+  username: kingstar123
+  password: kingstar123++
+- name: 🇺🇸US_8|3.6MB/s|9KB/s
   port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US - zhuhai.uk 11|7KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
   tls: true
   skip-cert-verify: true
 - alterId: 0
@@ -15,7 +27,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #19|9KB/s'
+  name: '🇺🇸 美国 | USA #19|2KB/s'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -24,27 +36,18 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸US_8|3.6MB/s|6KB/s
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
+- name: 🇺🇸US_3|2.0MB/s|1KB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: US - zhuhai.uk 06|1KB/s
   type: http
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  name: '🇺🇸 美国 | USA #3|3KB/s'
-  network: http
-  port: 52080
-  server: 107.172.18.132
+  server: 138.199.35.195
+  port: 9002
+  tls: true
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
 - name: US - zhuhai.uk 08|1KB/s
   type: http
   server: 38.28.193.188
@@ -53,20 +56,29 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 09|1KB/s
-  type: http
-  server: 71.43.26.234
-  port: 443
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
   tls: true
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 162.243.146.243
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  name: '🇺🇸 美国 | USA #8|1KB/s'
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
+  server: 135.126.21.107
+  skip-cert-verify: true
+  sni: de2-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4|1KB/s
   server: 137.175.82.42
@@ -81,106 +93,29 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- name: US - zhuhai.uk 02|1KB/s
-  type: socks5
-  server: 23.230.200.250
-  port: 62000
-  username: kingstar123
-  password: kingstar123++
-- name: US - zhuhai.uk 05|1KB/s
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  tls: true
+- name: 🇺🇸US_6|1.5MB/s|1KB/s
+  port: 443
+  server: 149.34.248.65
   skip-cert-verify: true
-- name: 🇺🇸US_4|3.2MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
+  sni: 149.34.248.65
   tls: true
   type: http
-  username: 'null'
-- name: US - zhuhai.uk 06|1KB/s
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - alterId: 0
   cipher: auto
   http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
     method: GET
     path:
-    - /x
-  name: '🇺🇸 美国 | USA #2|0KB/s'
+    - /3x
+  name: '🇺🇸 美国 | USA #3|1KB/s'
   network: http
   port: 52080
-  server: 172.245.106.236
+  server: 107.172.18.132
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: US - zhuhai.uk 11|0KB/s
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #9|0KB/s'
-  network: xhttp
-  port: 443
-  server: ssss.1128-00.kdns.fr
-  servername: ssss.1128-00.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: ssss.1128-00.kdns.fr
-    mode: auto
-    path: /EvWssEcPbZoQUZQQrOeEycl
-- name: 🇺🇸US_7|3.0MB/s|0KB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #16|0KB/s'
-  network: xhttp
-  port: 443
-  server: qqqq.3hi.ccwu.cc
-  servername: qqqq.3hi.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: qqqq.3hi.ccwu.cc
-    mode: auto
-    path: /EvWssEcPbZoQUZQQrOeEycl
-- name: 🇺🇸US_5|2.5MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸 美国 | USA 15
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+- name: 🇺🇸 美国 | USA 15|1KB/s
   server: 196.198.111.173
   port: 8443
   type: vless
@@ -194,19 +129,34 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  server: 188.114.99.137
+- name: US - zhuhai.uk 09|1KB/s
+  type: http
+  server: 71.43.26.234
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
   tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 162.243.146.243
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: a2f392f3.acsnet.co
+- name: 🇺🇸US_4|3.2MB/s|0KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_7|3.0MB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
