@@ -1,19 +1,38 @@
-# Mac hourly sync 2026-11-29 13:10:14 | alive 3
+# Mac hourly sync 2026-11-29 13:16:35 | alive 3
 proxies:
-- name: 🇰🇷KR_1|4.1MB/s|1.8MB/s
-  port: 1080
-  server: 59.11.209.162
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)|626KB/s
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-  type: socks5
-- name: IT - zhuhai.uk|453KB/s
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0154 | 72.275MB|406KB/s
-  server: 202.50.253.90
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: IT-202.50.253.54-0162 | 87.094MB|432KB/s
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4|309KB/s
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
