@@ -1,8 +1,8 @@
-# Mac hourly sync 2026-12-01 22:04:38 | alive 25
+# Mac hourly sync 2026-12-02 01:07:36 | alive 25
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK_2|4.4MB/s
+  name: 🇭🇰HK_2|4.4MB/s|2.4MB/s
   network: ws
   port: 16622
   server: m.cnmjin.net
@@ -16,72 +16,21 @@ proxies:
       Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     path: /
   xudp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: TH - zhuhai.uk 05
+- name: IT - zhuhai.uk|7KB/s
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: MX - zhuhai.uk|6KB/s
   type: socks5
-  server: 87.84.49.206
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: JP - zhuhai.uk 02
-  type: socks5
-  server: 103.248.150.50
+  server: 144.225.47.161
   port: 42000
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: DK_speednode_0005
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0015
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇷🇸RS_1|2.3MB/s
-  port: 443
-  server: 146.70.221.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: RO_speednode_0024
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FR - zhuhai.uk
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_9|2.0MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
+  username: Tek2x6av
+  password: DJy1T0dt
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
   http-opts:
     headers:
@@ -89,34 +38,36 @@ proxies:
       - down-cdn.dingtalk.com
     method: GET
     path:
-    - /x
-  name: '🇺🇸 美国 | USA #9'
+    - /QQqun-737805443
+  name: '🇺🇸 美国 | USA #11|2KB/s'
   network: http
-  port: 52080
-  server: 172.245.106.236
+  port: 1288
+  server: 107.175.76.215
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: NL_speednode_0020
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+- name: IT - zhuhai.uk 02|2KB/s
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.36-0152 | 89.14MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 02|2KB/s
   type: http
-  udp: true
-- name: NL_speednode_0016
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
+  server: fan.226278.xyz
+  port: 443
   tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: IT - zhuhai.uk 01
+  sni: fan.226278.xyz
+  skip-cert-verify: true
+- name: IT - zhuhai.uk 01|1KB/s
   type: vless
   server: 217.60.57.76
   port: 8443
@@ -131,47 +82,36 @@ proxies:
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
-- name: 🇷🇴RO_1|1.4MB/s
+- name: IT - zhuhai.uk 03|1KB/s
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.27-0160 | 95.818MB|1KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0173 | 93.27MB|1KB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TH - zhuhai.uk 03|1KB/s
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: NL - zhuhai.uk|1KB/s
+  type: http
+  server: 84.17.47.146
   port: 9002
-  server: 193.176.84.30
+  tls: true
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇺🇸US_10|1.9MB/s
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇫🇷 法国 | FRA
-  server: 45.67.215.178
-  port: 443
-  type: vless
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  tls: true
-  servername: 19.baklajann.ru
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: 19.baklajann.ru
-    mode: auto
-  udp: true
-- name: 🇫🇷 法国 | FRA 2
-  server: 45.67.215.204
-  port: 443
-  type: vless
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  tls: true
-  servername: mama1472.baklajann.ru
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: mama1472.baklajann.ru
-    mode: auto
-  udp: true
 - alterId: 0
   cipher: auto
   http-opts:
@@ -181,7 +121,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇺🇸 美国 | USA #1|1KB/s'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -190,48 +130,99 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇸🇬 新加坡 | SGP 4
-  server: 103.106.229.177
-  port: 21001
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸US_7|1.1MB/s
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
+- name: US - zhuhai.uk 04|1KB/s
   type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- name: HK - zhuhai.uk
+  server: 138.199.35.218
+  port: 9002
+  tls: true
+  sni: 138.199.35.218
+  skip-cert-verify: true
+- name: DE - zhuhai.uk|1KB/s
   type: http
-  server: 202.85.53.25
-  port: 443
+  server: 158.173.154.2
+  port: 9002
   tls: true
   skip-cert-verify: true
-- name: IT - zhuhai.uk 02
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.36-0152 | 89.14MB
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0129 | 86.058MB
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR - zhuhai.uk|1KB/s
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  skip-cert-verify: true
+- name: TH - zhuhai.uk 05|1KB/s
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: JP - zhuhai.uk 02|1KB/s
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  username: paZFN3JA
+  password: EGJDy5Kg
+- alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /3x
+  name: '🇺🇸 美国 | USA #10|1KB/s'
+  network: http
+  port: 52080
+  server: 107.172.18.132
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #9|1KB/s'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: EE - zhuhai.uk|0KB/s
+  type: vless
+  server: 31.58.212.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+- name: JP - zhuhai.uk|0KB/s
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 84.17.47.149
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
