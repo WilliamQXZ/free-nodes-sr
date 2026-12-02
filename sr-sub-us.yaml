@@ -1,49 +1,12 @@
-# Mac hourly sync 2026-12-02 06:39:54 | alive 12
+# Mac hourly sync 2026-12-02 09:01:56 | alive 21
 proxies:
-- name: 🇺🇸US_7|1.1MB/s|631KB/s
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
+- name: US - zhuhai.uk 04|654KB/s
   type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #1|3KB/s'
-  network: http
-  port: 23567
-  server: 172.245.106.236
+  server: 138.199.35.218
+  port: 9002
+  tls: true
+  sni: 138.199.35.218
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #9|3KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alpn:
   - ''
   alterId: 0
@@ -55,7 +18,7 @@ proxies:
     method: GET
     path:
     - /QQqun-737805443
-  name: '🇺🇸 美国 | USA #11|2KB/s'
+  name: '🇺🇸 美国 | USA #11|274KB/s'
   network: http
   port: 1288
   server: 107.175.76.215
@@ -64,13 +27,22 @@ proxies:
   type: vmess
   udp: true
   uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
-- name: US - zhuhai.uk 02|2KB/s
-  type: http
-  server: fan.226278.xyz
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4|28KB/s
+  server: 172.67.190.164
   port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
   tls: true
-  sni: fan.226278.xyz
-  skip-cert-verify: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 - name: US - zhuhai.uk 05|2KB/s
   type: http
   server: 138.199.35.219
@@ -79,7 +51,120 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US_9|2.0MB/s|2KB/s
+- name: 🇺🇸US_3|1.1MB/s|1KB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 🇺🇸 美国 | USA 25|1KB/s
+  server: bounded-crammed.video-streams.org
+  port: 443
+  type: vless
+  uuid: 7430b11a-3b3e-4806-9a44-638caf36cabb
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+  udp: true
+- name: 🇺🇸US_5|2.5MB/s|1KB/s
+  port: 44499
+  server: 45.61.188.134
+  type: socks5
+- name: 🇺🇸 美国 | USA 9|1KB/s
+  server: grimness-backlogs.cdn-content.com
+  port: 443
+  type: vless
+  uuid: f1646667-a135-4246-9a9a-de0c53b0dc8d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: grimness-backlogs.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+  udp: true
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+  skip-cert-verify: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (6)|1KB/s
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸 美国 | USA 32|1KB/s
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  type: vless
+  uuid: e836302b-2ab2-4286-b584-c1dcf2c2e6a0
+  tls: true
+  alpn:
+  - http/1.1
+  servername: minimize-evenness.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+  udp: true
+- name: 🇺🇸US_7|1.1MB/s|1KB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 5443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  tls: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (5)|1KB/s
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (7)|1KB/s
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸US_9|2.0MB/s|1KB/s
   password: 'null'
   port: 9002
   server: 138.199.35.217
@@ -87,42 +172,101 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸US_3|1.1MB/s|1KB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
-- name: 🇺🇸US_5|2.5MB/s|1KB/s
-  port: 44499
-  server: 45.61.188.134
-  type: socks5
-- name: 🇺🇸US_10|1.9MB/s|1KB/s
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
   tls: true
-  type: http
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 138.199.35.218
-  port: 9002
-  tls: true
-  sni: 138.199.35.218
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 7
-  server: cccccccc.88-02.kdns.fr
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸 美国 | USA 13|1KB/s
+  server: cc.88-02.kdns.fr
   port: 443
   type: vless
   uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
   tls: true
   alpn:
   - http/1.1
-  servername: cccccccc.88-02.kdns.fr
+  servername: cc.88-02.kdns.fr
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-    host: cccccccc.88-02.kdns.fr
+    host: cc.88-02.kdns.fr
     mode: auto
   udp: true
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: 🇺🇸_US_美国_IPV4 (9)
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #9'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #1'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
