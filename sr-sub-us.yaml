@@ -1,6 +1,27 @@
-# Mac hourly sync 2026-12-03 22:02:19 | alive 13
+# Mac hourly sync 2026-12-03 23:02:38 | alive 13
 proxies:
-- name: 🇺🇸 美国 | USA 2|416KB/s
+- name: US - zhuhai.uk 06|23KB/s
+  type: http
+  server: 138.199.35.210
+  port: 9002
+  tls: true
+  sni: 138.199.35.210
+  skip-cert-verify: true
+- name: 🇺🇸US_12|1.1MB/s|8KB/s
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  skip-cert-verify: true
+  type: socks5
+  username: uqywawrz
+- name: US - zhuhai.uk|6KB/s
+  type: http
+  server: 138.199.35.209
+  port: 9002
+  tls: true
+  sni: 138.199.35.209
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 2|1KB/s
   server: 192.255.149.219
   port: 443
   type: vless
@@ -14,101 +35,19 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: US - zhuhai.uk|14KB/s
-  type: http
-  server: 138.199.35.209
-  port: 9002
-  tls: true
-  sni: 138.199.35.209
-  skip-cert-verify: true
-- type: tuic
-  name: 🇺🇸_US_美国_IPV4|2KB/s
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  tls: true
-  servername: quick2.634570.xyz
-  sni: quick2.634570.xyz
-  skip-cert-verify: false
-  alpn:
-  - h3
-  congestion-controller: cubic
-  udp-relay-mode: native
-- name: 🇺🇸US_11|2.0MB/s|2KB/s
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: US - zhuhai.uk 05|1KB/s
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_8|2.6MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: US - zhuhai.uk 06|1KB/s
-  type: http
-  server: 138.199.35.210
-  port: 9002
-  tls: true
-  sni: 138.199.35.210
-  skip-cert-verify: true
-- name: US - zhuhai.uk 09|1KB/s
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  sni: 138.199.35.202
-  skip-cert-verify: true
-- name: 🇺🇸US_9|2.4MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: US - zhuhai.uk 07|1KB/s
-  type: http
-  server: 138.199.35.215
-  port: 9002
-  tls: true
-  sni: 138.199.35.215
-  skip-cert-verify: true
-- name: 🇺🇸US_12|1.1MB/s|0KB/s
-  password: tta09q3b
+- name: 🇺🇸US_3|2.2MB/s|1KB/s
+  password: l1tlrdx52v
   port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
+  server: 66.253.2.69
   type: socks5
-  username: uqywawrz
-- name: 🇺🇸 美国 | USA 4|0KB/s
-  server: 83.141.73.90
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  username: u_rb1dba2
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 45.150.164.18
+  port: 8443
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 6
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 6|1KB/s
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -126,3 +65,77 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)|1KB/s
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸 美国 | USA 3|1KB/s
+  server: 196.196.149.34
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
+    short-id: 9acff4d98e2fbcc6
+  servername: 35295cx.us8.h1clayd.click
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /1812842934d4
+    host: 35295cx.us8.h1clayd.click
+    mode: auto
+  udp: true
+- name: 🇺🇸US_8|2.6MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_4|1.9MB/s
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 美国 | USA 4
+  server: 83.141.73.90
+  port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
