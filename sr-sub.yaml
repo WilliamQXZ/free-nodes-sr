@@ -1,52 +1,77 @@
-# Mac hourly sync 2026-12-05 06:01:38 | alive 25
+# Mac hourly sync 2026-12-05 07:01:39 | alive 25
 proxies:
-- name: IT - zhuhai.uk|687KB/s
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0213 | 108.991MB|673KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.54-0196 | 90.961MB|619KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 02|179KB/s
+- name: US - zhuhai.uk 02|337KB/s
   type: http
   server: 162.217.114.50
   port: 443
   tls: true
   skip-cert-verify: true
-- name: JP - zhuhai.uk 02|5KB/s
-  type: socks5
-  server: 103.248.150.50
-  port: 42000
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: KR - zhuhai.uk 02|3KB/s
+- name: KR - zhuhai.uk 02|140KB/s
   type: http
   server: 152.69.230.221
   port: 443
   tls: true
   sni: 152.69.230.221
   skip-cert-verify: true
-- name: HK - zhuhai.uk 02|2KB/s
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  name: '@VPsave #2|104KB/s'
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
+  tls: false
+  type: hysteria2
+- name: HK - zhuhai.uk|8KB/s
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: HK - zhuhai.uk 02|7KB/s
   type: http
   server: 119.28.24.235
   port: 3128
   tls: true
   skip-cert-verify: true
+- name: IT-202.50.253.54-0196 | 90.961MB|3KB/s
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.36-0177 | 88.526MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT - zhuhai.uk 02|2KB/s
   type: ss
   server: 202.50.253.99
   port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE - zhuhai.uk 01|2KB/s
+  type: ss
+  server: 47.254.149.216
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: IT-202.50.253.27-0191 | 84.426MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.45-0213 | 108.991MB|2KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-202.50.253.81-0202 | 92.083MB|2KB/s
@@ -61,10 +86,16 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.36-0177 | 88.526MB|2KB/s
-  server: 202.50.253.36
+- name: IT-202.50.253.90-0175 | 78.288MB|2KB/s
+  server: 202.50.253.90
   port: 19999
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT - zhuhai.uk|2KB/s
+  type: ss
+  server: 202.50.253.72
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-202.50.253.63-0195 | 106.143MB|2KB/s
@@ -76,18 +107,6 @@ proxies:
 - name: DE - zhuhai.uk 02|2KB/s
   type: http
   server: 158.173.154.4
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 10|2KB/s
-  type: http
-  server: 23.133.176.14
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: DE - zhuhai.uk|2KB/s
-  type: http
-  server: 158.173.154.5
   port: 9002
   tls: true
   skip-cert-verify: true
@@ -103,6 +122,30 @@ proxies:
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
+- name: VN - zhuhai.uk|2KB/s
+  type: socks5
+  server: 103.184.113.164
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: DE - zhuhai.uk|2KB/s
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 138.199.35.208
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: MX - zhuhai.uk|1KB/s
   type: socks5
   server: 94.194.165.32
@@ -123,52 +166,3 @@ proxies:
   port: 42000
   username: 6ymFhLgB
   password: wJEDdr08
-- name: SG - zhuhai.uk|1KB/s
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 138.199.35.208
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: VN - zhuhai.uk|1KB/s
-  type: socks5
-  server: 103.184.113.164
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: DE - zhuhai.uk 01|1KB/s
-  type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇺🇸 美国 | USA 3|1KB/s
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- name: TH - zhuhai.uk 03|1KB/s
-  type: socks5
-  server: 82.47.153.33
-  port: 42000
-  username: userZIsE
-  password: KsLwF8uu
