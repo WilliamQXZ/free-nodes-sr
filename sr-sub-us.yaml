@@ -1,44 +1,13 @@
-# Mac hourly sync 2026-12-05 04:01:45 | alive 7
+# Mac hourly sync 2026-12-05 05:01:19 | alive 10
 proxies:
-- name: US - zhuhai.uk|672KB/s
+- name: US - zhuhai.uk 11|370KB/s
   type: http
-  server: 12.202.180.10
+  server: 38.28.193.1
   port: 443
   tls: true
+  sni: 38.28.193.1
   skip-cert-verify: true
-- name: US - zhuhai.uk 06|632KB/s
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 04|2KB/s
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-- name: US - zhuhai.uk 09|1KB/s
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 14|1KB/s
-  type: http
-  server: 184.188.139.2
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02|0KB/s
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
-  password: e1dlf4jjg6uv
-  tls: true
-- name: 🇺🇸 美国 | USA 3
+- name: 🇺🇸 美国 | USA 3|3KB/s
   server: 172.245.106.236
   port: 23567
   type: vmess
@@ -56,3 +25,62 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
+- name: US - zhuhai.uk|2KB/s
+  type: vless
+  server: 198.46.152.61
+  port: 8444
+  uuid: 20c84c6b-a290-4509-a61f-df91a053f6d6
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06|2KB/s
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08|2KB/s
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: US - zhuhai.uk 03|1KB/s
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  tls: true
+  sni: 138.199.35.211
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09|1KB/s
+  type: http
+  server: 138.199.35.212
+  port: 9002
+  tls: true
+  sni: 138.199.35.212
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 209.148.53.153
+  port: 8090
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 07|1KB/s
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.195
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05|1KB/s
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
