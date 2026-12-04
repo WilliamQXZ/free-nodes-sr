@@ -1,12 +1,18 @@
-# Mac hourly sync 2026-12-05 06:01:42 | alive 7
+# Mac hourly sync 2026-12-05 07:01:42 | alive 6
 proxies:
-- name: US - zhuhai.uk 02|179KB/s
+- name: US - zhuhai.uk 02|337KB/s
   type: http
   server: 162.217.114.50
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 10|2KB/s
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 138.199.35.208
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10|1KB/s
   type: http
   server: 23.133.176.14
   port: 443
@@ -20,13 +26,16 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 138.199.35.208
-  port: 9002
+- name: US - zhuhai.uk 15|1KB/s
+  type: vless
+  server: 199.102.217.41
+  port: 443
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   tls: true
+  servername: www.microsoft.com
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 3|1KB/s
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 | USA 3
   server: 172.245.106.236
   port: 23567
   type: vmess
@@ -44,19 +53,3 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: US - zhuhai.uk 03|0KB/s
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.22.113
-  password: d0rfia3gczd6
-  tls: true
-- name: US - zhuhai.uk 15
-  type: vless
-  server: 199.102.217.41
-  port: 443
-  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  tls: true
-  servername: www.microsoft.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
