@@ -1,23 +1,30 @@
-# Mac hourly sync 2026-12-05 01:02:15 | alive 4
+# Mac hourly sync 2026-12-05 03:03:08 | alive 5
 proxies:
-- name: US - zhuhai.uk|420KB/s
-  type: http
-  server: 12.202.180.10
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 15|1KB/s
-  type: http
-  server: 207.5.30.9
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US - zhuhai.uk 04|1KB/s
   type: http
   server: fan.226278.xyz
   port: 443
   tls: true
-- name: US - zhuhai.uk 09|0KB/s
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
+  password: e1dlf4jjg6uv
+  tls: true
+- name: US - zhuhai.uk 15
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09
   type: http
   server: 138.199.35.206
   port: 9002
