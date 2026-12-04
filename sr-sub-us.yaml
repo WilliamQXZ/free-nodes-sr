@@ -1,11 +1,23 @@
-# Mac hourly sync 2026-12-05 00:02:24 | alive 4
+# Mac hourly sync 2026-12-05 01:02:15 | alive 4
 proxies:
-- name: US - zhuhai.uk 04|344KB/s
+- name: US - zhuhai.uk|420KB/s
+  type: http
+  server: 12.202.180.10
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 15|1KB/s
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04|1KB/s
   type: http
   server: fan.226278.xyz
   port: 443
   tls: true
-- name: US - zhuhai.uk 09|13KB/s
+- name: US - zhuhai.uk 09|0KB/s
   type: http
   server: 138.199.35.206
   port: 9002
@@ -13,27 +25,3 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 06|1KB/s
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 3
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
