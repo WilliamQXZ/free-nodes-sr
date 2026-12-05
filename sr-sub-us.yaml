@@ -1,9 +1,17 @@
-# Mac hourly sync 2026-12-05 07:01:42 | alive 6
+# Mac hourly sync 2026-12-05 08:01:52 | alive 5
 proxies:
-- name: US - zhuhai.uk 02|337KB/s
+- name: US - zhuhai.uk 02|65KB/s
   type: http
   server: 162.217.114.50
   port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08|1KB/s
+  type: http
+  server: 138.199.35.220
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: US - zhuhai.uk 04|1KB/s
@@ -18,23 +26,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 08|1KB/s
-  type: http
-  server: 138.199.35.220
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 15|1KB/s
-  type: vless
-  server: 199.102.217.41
-  port: 443
-  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  tls: true
-  servername: www.microsoft.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
 - name: 🇺🇸 美国 | USA 3
   server: 172.245.106.236
   port: 23567
