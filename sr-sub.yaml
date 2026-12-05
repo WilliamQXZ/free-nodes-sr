@@ -1,58 +1,7 @@
-# Mac hourly sync 2026-12-05 12:02:17 | alive 25
+# Mac hourly sync 2026-12-05 13:02:44 | alive 25
 proxies:
-- name: HK - zhuhai.uk|524KB/s
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4|423KB/s
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: IT-202.50.253.63-0195 | 106.143MB|178KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk|10KB/s
-  type: http
-  server: 138.199.35.217
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_16|2.8MB/s|10KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - type: anytls
-  name: 🇭🇰_HK_香港_IPV4 (2)|4KB/s
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- type: anytls
-  name: 🇹🇼_TW_台湾_IPV4 (2)|3KB/s
+  name: 🇹🇼_TW_台湾_IPV4 (2)|112KB/s
   server: a54ge.df6h451rh.xin
   port: 443
   password: 0324fbc29561
@@ -61,38 +10,7 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: true
   client-fingerprint: chrome
-- name: IT-202.50.253.27-0191 | 84.426MB|2KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0175 | 78.288MB|2KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0202 | 92.083MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 4|2KB/s
-  server: 172.96.192.167
-  port: 8443
-  type: vless
-  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-  tls: true
-  reality-opts:
-    public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
-    short-id: c9de415d4fbfe49f
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: NL - zhuhai.uk 05|2KB/s
+- name: NL - zhuhai.uk 05|32KB/s
   type: http
   server: 84.17.47.148
   port: 9002
@@ -101,13 +19,135 @@ proxies:
   tls: true
   sni: 84.17.47.148
   skip-cert-verify: true
-- name: IT-202.50.253.72-0198 | 113.982MB|2KB/s
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 9|2KB/s
+- name: US - zhuhai.uk|32KB/s
+  type: http
+  server: 138.199.35.217
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US_6|1.4MB/s|15KB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4|2KB/s
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: NL - zhuhai.uk 06|2KB/s
+  type: http
+  server: 84.17.47.125
+  port: 9002
+  tls: true
+  sni: 84.17.47.125
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 02|1KB/s
+  type: http
+  server: 5.255.118.82
+  port: 443
+  tls: true
+  sni: 5.255.118.82
+  skip-cert-verify: true
+- type: anytls
+  name: 🇹🇼_TW_台湾_IPV4|1KB/s
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: DE - zhuhai.uk|1KB/s
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 158.173.154.4
+  skip-cert-verify: true
+- name: 🇺🇸US_4|2.3MB/s|1KB/s
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_16|2.8MB/s|1KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: JP - zhuhai.uk|1KB/s
+  type: http
+  server: 64.176.51.83
+  port: 8443
+  tls: true
+  sni: 64.176.51.83
+  skip-cert-verify: true
+- name: 🇺🇸US_7|1.4MB/s|1KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: NL - zhuhai.uk 03|1KB/s
+  type: http
+  server: 5.2.73.112
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 04|1KB/s
+  type: http
+  server: 84.17.47.126
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 84.17.47.126
+  skip-cert-verify: true
+- name: 🇺🇸US_5|1.7MB/s|1KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
+  username: 'null'
+- name: NL - zhuhai.uk 07|1KB/s
+  type: http
+  server: 84.17.47.149
+  port: 9002
+  tls: true
+  sni: 84.17.47.149
+  skip-cert-verify: true
+- name: 🇺🇸US_18|3.3MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 美国 | USA 9|1KB/s
   server: usir.vgs.net.tr
   port: 443
   type: vless
@@ -126,43 +166,39 @@ proxies:
     mode: auto
     x-padding-bytes: 100-1000
   udp: true
-- name: 🇺🇸US_7|1.4MB/s|2KB/s
-  password: 'null'
+- name: NL - zhuhai.uk|1KB/s
+  type: http
+  server: 84.17.47.147
   port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
   username: 'null'
-- name: IT-202.50.253.54-0196 | 90.961MB|1KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT - zhuhai.uk|1KB/s
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_15|2.9MB/s|1KB/s
+  password: None
+  tls: true
+  sni: 84.17.47.147
+  skip-cert-verify: true
+- name: CO - zhuhai.uk|1KB/s
+  type: http
+  server: 158.247.125.5
   port: 9443
-  server: 198.44.137.27
+  tls: true
   skip-cert-verify: true
-  tls: true
-  type: http
-- name: NL - zhuhai.uk 03|1KB/s
-  type: http
-  server: 5.2.73.112
+- name: 🇺🇸US_9|3.3MB/s|0KB/s
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4 (2)
+  server: ibsdsf.df6h451rh.xin
   port: 443
-  username: 'null'
-  password: 'null'
+  password: 2902c46c8493
   tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
 - type: anytls
-  name: 🇹🇼_TW_台湾_IPV4 (3)|1KB/s
+  name: 🇹🇼_TW_台湾_IPV4 (3)
   server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
@@ -170,40 +206,11 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: DE - zhuhai.uk|1KB/s
-  type: http
-  server: 158.173.154.4
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 158.173.154.4
-  skip-cert-verify: true
-- name: IT-202.50.253.99-0186 | 96.137MB|1KB/s
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_11|3.1MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: anytls
-  name: 🇹🇼_TW_台湾_IPV4|1KB/s
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: 2902c46c8493
   port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: px.ads.linkedin.com
-  sni: px.ads.linkedin.com
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  client-fingerprint: chrome
-- name: IT-202.50.253.36-0177 | 88.526MB|1KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
