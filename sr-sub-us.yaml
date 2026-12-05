@@ -1,96 +1,94 @@
-# Mac hourly sync 2026-12-05 20:03:34 | alive 12
+# Mac hourly sync 2026-12-05 21:02:46 | alive 10
 proxies:
-- name: 🇺🇸US_11|3.1MB/s|6KB/s
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_9|3.3MB/s|1KB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-- name: 🇺🇸US_10|3.2MB/s|1KB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  skip-cert-verify: true
-  type: socks5
-  username: u_rb1dba2
-- name: US - zhuhai.uk 02|1KB/s
-  type: socks5
-  server: 23.230.200.136
-  port: 62000
-  username: uqywawrz
-  password: tta09q3b
-- name: 🇺🇸US_16|2.8MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_5|1.7MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  tls: true
-  type: http
-  username: 'null'
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (2)|0KB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
+- name: 🇺🇸 美国 | USA 9|6KB/s
+  server: 104.223.109.230
+  port: 35001
+  type: anytls
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  udp: true
   sni: bing.com
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸US_13|1.9MB/s|0KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
+- name: US - zhuhai.uk|1KB/s
   type: http
+  server: 138.199.35.215
+  port: 9002
   username: 'null'
-- name: 🇺🇸US_18|3.3MB/s|0KB/s
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_7|1.4MB/s|0KB/s
   password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
   tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 15|1KB/s
   type: http
+  server: 138.199.35.201
+  port: 9002
   username: 'null'
-- name: 🇺🇸US_15|2.9MB/s|0KB/s
-  port: 9443
-  server: 198.44.137.27
-  skip-cert-verify: true
+  password: None
   tls: true
-  type: http
-- name: 🇺🇸US_6|1.4MB/s
-  port: 9002
-  server: 138.199.35.212
   skip-cert-verify: true
-  tls: true
-  type: http
+- name: 🇺🇸 美国 | USA 13|1KB/s
+  server: 186.241.106.5
+  port: 443
+  type: trojan
+  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
+  sni: 186.241.106.5
+  skip-cert-verify: true
   udp: true
-  x-toolall-mihomo: true
+- name: US - zhuhai.uk 01|1KB/s
+  type: vless
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  network: grpc
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: US - zhuhai.uk 13|1KB/s
+  type: http
+  server: 45.33.55.200
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #2|1KB/s'
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- name: US - zhuhai.uk 06|1KB/s
+  type: anytls
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: US - zhuhai.uk 12|1KB/s
+  type: http
+  server: 138.199.35.212
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 14
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
