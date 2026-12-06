@@ -1,4 +1,4 @@
-# Mac hourly sync 2026-12-06 13:02:30 | alive 6
+# Mac hourly sync 2026-12-06 14:02:11 | alive 4
 proxies:
 - name: US - zhuhai.uk 01|1KB/s
   type: vless
@@ -43,7 +43,7 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- name: 🇺🇸US_7|2.3MB/s|1KB/s
+- name: 🇺🇸US_7|2.3MB/s|0KB/s
   port: 9002
   server: 138.199.35.212
   skip-cert-verify: true
@@ -51,29 +51,3 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.209
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_9|1.2MB/s
-  network: xhttp
-  port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ccc.88-02.kdns.fr
-    mode: auto
-    path: /nD2OP0o6gTVDnxlb
-  xudp: true
