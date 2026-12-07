@@ -1,42 +1,50 @@
-# Mac hourly sync 2026-12-08 04:20:09 | alive 25
+# Mac hourly sync 2026-12-08 05:29:17 | alive 25
 proxies:
-- name: 🇺🇸US_3|1.2MB/s|1.1MB/s
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (2)|788KB/s
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
+- name: VN - zhuhai.uk|885KB/s
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: IT - zhuhai.uk|689KB/s
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.54-0162 | 84.984MB|676KB/s
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.45-0158 | 76.376MB|665KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 05|654KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
   tls: true
-  servername: bing.com
-  sni: bing.com
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | USA|773KB/s
-  server: us-tube-01.kolhoz.fuck-rkn.xyz
-  port: 443
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- name: US - zhuhai.uk|517KB/s
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-178.171.0.235
+  password: fbx73bt1e7mv
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+  sni: brd.superproxy.io
+- name: HK - zhuhai.uk|3KB/s
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  tls: true
 - type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4|571KB/s
+  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4|3KB/s
   server: www.shopify.com
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
@@ -50,30 +58,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: VN - zhuhai.uk|52KB/s
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: TH - zhuhai.uk|20KB/s
-  type: socks5
-  server: 87.81.70.239
-  port: 42000
-  username: user2523
-  password: Ksnervw2
-- name: IT-202.50.253.27-0171 | 84.15MB|3KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: JP - zhuhai.uk|3KB/s
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  tls: true
-  sni: fan.571589.xyz
 - alterId: 0
   cipher: auto
   http-opts:
@@ -83,25 +67,41 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #8|3KB/s'
+  name: '🇺🇸 美国 | USA #7|3KB/s'
   network: http
-  port: 23567
+  port: 52080
   server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸 美国2|@ripaojiedian|3KB/s
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: IT-202.50.253.36-0163 | 82.885MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT - zhuhai.uk 02|2KB/s
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.27-0171 | 84.15MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: JP - zhuhai.uk|2KB/s
+  type: http
+  server: fan.571589.xyz
   port: 443
-  server: us014.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: IT-202.50.253.63-0160 | 28.52MB|2KB/s
-  server: 202.50.253.63
+  tls: true
+  sni: fan.571589.xyz
+- name: IT-202.50.253.18-0161 | 78.182MB|2KB/s
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -112,69 +112,19 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0158 | 76.376MB|2KB/s
-  server: 202.50.253.45
+- name: IT-202.50.253.90-0189 | 81.628MB|2KB/s
+  server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.54-0162 | 84.984MB|2KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.36-0163 | 82.885MB|2KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FR - zhuhai.uk 03|2KB/s
-  type: vless
-  server: 9.247.23.153
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: 🇺🇸US_4|1.5MB/s|2KB/s
-  port: 443
-  server: 68.235.56.51
-  skip-cert-verify: true
-  tls: true
+- name: NL - zhuhai.uk|2KB/s
   type: http
-- name: FR - zhuhai.uk 01|2KB/s
-  type: vless
-  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  server: 84.17.47.126
+  port: 9002
   tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: FR - zhuhai.uk 04|2KB/s
-  type: vless
-  server: 104.224.47.81
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  sni: 84.17.47.126
+  skip-cert-verify: true
 - name: NL - zhuhai.uk 02|2KB/s
   type: vless
   server: 164.5.225.125
@@ -188,53 +138,62 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-- name: IT - zhuhai.uk 02|2KB/s
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FR - zhuhai.uk 02|2KB/s
+- name: US - zhuhai.uk 06|1KB/s
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 01|1KB/s
   type: vless
-  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+  server: 185.134.203.106
   port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: crops-video.download
+  servername: 1.3.3.7
   client-fingerprint: firefox
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #7|2KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: US - zhuhai.uk 05|1KB/s
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: DE - zhuhai.uk|1KB/s
   type: http
-  server: 138.199.35.196
-  port: 9002
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7149
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+- name: AU - zhuhai.uk|1KB/s
+  type: http
+  server: 150.230.14.159
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: NL - zhuhai.uk|1KB/s
-  type: http
-  server: 84.17.47.126
-  port: 9002
+- name: IL - zhuhai.uk|1KB/s
+  type: vless
+  server: 196.242.10.64
+  port: 443
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
   tls: true
-  sni: 84.17.47.126
+  servername: 805c0et.il1.safetunn.shop
   skip-cert-verify: true
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+- name: TH - zhuhai.uk 03|1KB/s
+  type: socks5
+  server: 151.246.108.70
+  port: 42000
+  username: h87527jJ
+  password: fAgE2jqK
+- name: TH - zhuhai.uk|1KB/s
+  type: socks5
+  server: 87.81.70.239
+  port: 42000
+  username: user2523
+  password: Ksnervw2
