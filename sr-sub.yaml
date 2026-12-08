@@ -1,57 +1,36 @@
-# Mac hourly sync 2026-12-09 05:01:28 | alive 12
+# Mac hourly sync 2026-12-09 06:01:33 | alive 25
 proxies:
-- name: 🇺🇸US-173.244.56.6-0172 | 79.416MB|754KB/s
+- name: 🇺🇸US-173.244.56.6-0172 | 79.416MB|1.1MB/s
   server: 173.244.56.6
   port: 443
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇺🇸US-169.197.142.68-0165 | 70.6MB|748KB/s
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-173.244.56.9-0170 | 82.295MB|746KB/s
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸US-23.150.152.38-0178 | 52.245MB|712KB/s
+- name: 🇺🇸US-23.150.152.38-0178 | 52.245MB|1.1MB/s
   server: 23.150.152.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-95.215.201.18-0169 | 57.6MB|700KB/s
-  server: 95.215.201.18
+- name: 🇺🇸US-173.244.56.9-0170 | 82.295MB|1.1MB/s
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-149.40.57.138-0167 | 70.514MB|1.0MB/s
+  server: 149.40.57.138
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.160.9-0125 | 93.195MB|700KB/s
-  server: 193.151.160.9
-  port: 19999
+- name: 🇺🇸US-138.199.42.68-0270 | 63.372MB|1.0MB/s
+  server: 138.199.42.68
+  port: 8080
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-138.197.89.234-0171 | 37.672MB|694KB/s
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: US - zhuhai.uk 11|650KB/s
-  type: http
-  server: 138.199.35.210
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.210
-  skip-cert-verify: true
-- name: US - zhuhai.uk|606KB/s
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: US - zhuhai.uk|846KB/s
   type: http
   server: 138.199.35.199
   port: 9002
@@ -59,31 +38,116 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 08|595KB/s
+- name: US - zhuhai.uk 06|94KB/s
   type: http
-  server: 45.145.73.240
-  port: 8443
+  server: 47.90.206.169
+  port: 7615
   tls: true
-  sni: 45.145.73.240
+  sni: 47.90.206.169
   skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_1|1.0MB/s|561KB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- name: KR - zhuhai.uk 02|527KB/s
+- name: 🇺🇸US-198.98.53.130-0255 | 41.06MB|82KB/s
+  server: 198.98.53.130
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: JP - zhuhai.uk|14KB/s
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: HK - zhuhai.uk|4KB/s
   type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7167
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-  password: x
+  server: 119.28.24.235
+  port: 3128
   tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US-162.251.62.31-0168 | 55.131MB|2KB/s
+  server: 162.251.62.31
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.22.17.129-0161 | 81.83MB|2KB/s
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-216.106.178.169-0175 | 65.1MB|2KB/s
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-169.197.142.68-0165 | 70.6MB|2KB/s
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.231-0176 | 79.634MB|2KB/s
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-95.215.201.18-0169 | 57.6MB|2KB/s
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-172.111.38.72-0190 | 4.871MB|2KB/s
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-138.197.89.234-0171 | 37.672MB|2KB/s
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸US-38.128.66.32-0154 | 49.528MB|2KB/s
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.18-0151 | 85.329MB|2KB/s
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-84.20.27.183-0116 | 110.237MB|2KB/s
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.225-0187 | 83.997MB|2KB/s
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.91.100.39-0174 | 46.327MB|2KB/s
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.163.18-0113 | 127.476MB|2KB/s
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.160.18-0117 | 78.208MB|2KB/s
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
