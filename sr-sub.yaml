@@ -1,84 +1,52 @@
-# Mac hourly sync 2026-12-09 01:02:04 | alive 11
+# Mac hourly sync 2026-12-09 03:01:35 | alive 8
 proxies:
-- name: 🇺🇸US-169.197.142.68-0165 | 70.6MB|535KB/s
-  server: 169.197.142.68
+- name: 🇺🇸US-162.251.62.31-0168 | 55.131MB|745KB/s
+  server: 162.251.62.31
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-84.20.27.183-0116 | 110.237MB|505KB/s
-  server: 84.20.27.183
+- name: 🇺🇸US-216.106.178.169-0175 | 65.1MB|728KB/s
+  server: 216.106.178.169
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-193.29.139.168-0155 | 77.191MB|487KB/s
+- name: 🇺🇸US-38.121.43.231-0176 | 79.634MB|700KB/s
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱NL-193.29.139.168-0155 | 77.191MB|697KB/s
   server: 193.29.139.168
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
-- name: 🇺🇸US-138.197.89.234-0171 | 37.672MB|480KB/s
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: 🇺🇸US-38.22.17.219-0159 | 66.161MB|480KB/s
-  server: 38.22.17.219
+- name: 🇺🇸US-38.91.100.39-0174 | 46.327MB|693KB/s
+  server: 38.91.100.39
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.225-0187 | 83.997MB|433KB/s
-  server: 38.121.43.225
+- name: 🇺🇸US-193.151.163.18-0113 | 127.476MB|685KB/s
+  server: 193.151.163.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IL - zhuhai.uk 02|354KB/s
-  type: vless
-  server: 196.242.10.64
-  port: 443
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-- name: DE - zhuhai.uk|347KB/s
+- name: 🇬🇧GB-185.176.206.9-0145 | 84.15MB|634KB/s
+  server: 185.176.206.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk|568KB/s
   type: http
-  server: 158.173.154.2
+  server: 138.199.35.199
   port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US-157.254.38.210-0210 | 1.743MB|312KB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇺🇸US-38.91.107.188-0162 | 55.595MB|262KB/s
-  server: 38.91.107.188
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 15|142KB/s
-  server: 104.19.56.65
-  port: 443
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  packet-encoding: xudp
-  servername: senflarelink-node-wvu0gh.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-wvu0gh.pages.dev
-  udp: true
