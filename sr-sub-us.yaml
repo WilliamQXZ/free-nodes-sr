@@ -1,14 +1,8 @@
-# Mac hourly sync 2026-12-08 16:02:53 | alive 8
+# Mac hourly sync 2026-12-08 17:02:23 | alive 7
 proxies:
-- name: 🇺🇸US_6|2.0MB/s|416KB/s
-  port: 443
-  server: 68.235.56.51
-  skip-cert-verify: true
-  tls: true
-  type: http
 - down: ''
   fingerprint: ''
-  name: 🇺🇸US_12|3.5MB/s|4KB/s
+  name: 🇺🇸US_12|3.5MB/s|684KB/s
   obfs: ''
   obfs-password: ''
   password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
@@ -18,27 +12,34 @@ proxies:
   sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
   up: ''
-- name: US - zhuhai.uk 13|1KB/s
-  type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)|251KB/s
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
   tls: true
-  servername: 0592efg.us8.h1clayd.click
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-- name: 🇺🇸US_8|2.8MB/s|1KB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)|1KB/s
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
   tls: true
-  type: http
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
   server: 137.175.82.42
@@ -53,28 +54,8 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- name: US - zhuhai.uk 09|1KB/s
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (5)
+  name: 🇺🇸_US_美国_IPV4 (5)|1KB/s
   server: 38.6.222.131
   port: 11008
   password: dongtaiwang.com
@@ -87,3 +68,26 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
+- name: 🇺🇸US_7|3.2MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国 | USA 6
+  server: 192.220.0.57
+  port: 8080
+  type: vmess
+  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+  udp: true
