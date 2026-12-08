@@ -1,48 +1,49 @@
-# Mac hourly sync 2026-12-09 03:01:35 | alive 8
+# Mac hourly sync 2026-12-09 04:01:39 | alive 10
 proxies:
-- name: 🇺🇸US-162.251.62.31-0168 | 55.131MB|745KB/s
-  server: 162.251.62.31
+- name: 🇺🇸US-169.197.142.68-0165 | 70.6MB|756KB/s
+  server: 169.197.142.68
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-216.106.178.169-0175 | 65.1MB|728KB/s
-  server: 216.106.178.169
+- name: 🇺🇸US-95.215.201.18-0169 | 57.6MB|721KB/s
+  server: 95.215.201.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.231-0176 | 79.634MB|700KB/s
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-193.29.139.168-0155 | 77.191MB|697KB/s
-  server: 193.29.139.168
-  port: 8080
+- name: 🇺🇸US-138.197.89.234-0171 | 37.672MB|712KB/s
+  server: 138.197.89.234
+  port: 28960
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-- name: 🇺🇸US-38.91.100.39-0174 | 46.327MB|693KB/s
-  server: 38.91.100.39
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸US-23.150.152.38-0178 | 52.245MB|710KB/s
+  server: 23.150.152.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.163.18-0113 | 127.476MB|685KB/s
-  server: 193.151.163.18
+- name: 🇺🇸US-38.121.43.225-0187 | 83.997MB|681KB/s
+  server: 38.121.43.225
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-185.176.206.9-0145 | 84.15MB|634KB/s
-  server: 185.176.206.9
+- name: 🇺🇸US-167.88.63.99-0147 | 79.552MB|665KB/s
+  server: 167.88.63.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk|568KB/s
+- name: US - zhuhai.uk 08|622KB/s
+  type: http
+  server: 45.145.73.240
+  port: 8443
+  tls: true
+  sni: 45.145.73.240
+  skip-cert-verify: true
+- name: US - zhuhai.uk|617KB/s
   type: http
   server: 138.199.35.199
   port: 9002
@@ -50,3 +51,16 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: FR - zhuhai.uk 02|525KB/s
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  skip-cert-verify: true
+- name: KR - zhuhai.uk 02|198KB/s
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7167
+  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
+  password: x
+  tls: true
