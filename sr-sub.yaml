@@ -1,90 +1,33 @@
-# Mac hourly sync 2026-12-08 13:02:12 | alive 25
+# Mac hourly sync 2026-12-08 14:02:32 | alive 25
 proxies:
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_12|3.5MB/s|697KB/s
-  obfs: ''
-  obfs-password: ''
-  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+- name: 🇩🇪DE_3|3.6MB/s|520KB/s
   port: 443
-  server: 84.32.54.215
-  skip-cert-verify: false
-  sni: hy-us-102-154.w-mebel.pro
-  type: hysteria2
-  up: ''
-- name: HU - zhuhai.uk|486KB/s
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: HU - zhuhai.uk|446KB/s
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7161
   username: 06H2UUD4AGSAPBN811HCA4423POC8ATNORBG9QE3H2PHVP2N3G868FNVL4
   password: x
   tls: true
-- name: KR - zhuhai.uk 02|334KB/s
-  type: http
-  server: by-us-fmt-5-edge-3.bringyour.com
-  port: 7143
-  username: 06H2VK0RNMI6OMLHEL3QMBE1I4GNE9EGS4PAM2FK4SVVOLDHT29F1O3A48
-  password: x
-  tls: true
-- name: IT-202.50.253.45-0139 | 64.79MB|321KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4|222KB/s
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US - zhuhai.uk 09|19KB/s
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  tls: true
+- name: BR_speednode_0002|414KB/s
+  password: None
+  port: 9443
+  server: 152.233.16.174
   skip-cert-verify: true
-- name: HK - zhuhai.uk|4KB/s
-  type: http
-  server: 119.28.24.235
-  port: 3128
   tls: true
-  skip-cert-verify: true
-- name: IT-202.50.253.63-0188 | 65.082MB|3KB/s
-  server: 202.50.253.63
+  type: http
+  udp: true
+- name: IT-202.50.253.18-0134 | 64.918MB|406KB/s
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0132 | 12.87MB|2KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.27-0127 | 58.547MB|2KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0131 | 67.139MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 13|2KB/s
+- name: US - zhuhai.uk 13|120KB/s
   type: vless
   server: 153.56.230.6
   port: 443
@@ -99,8 +42,96 @@ proxies:
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
-- name: IT-202.50.253.99-0143 | 65.265MB|1KB/s
-  server: 202.50.253.99
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4|76KB/s
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: HK - zhuhai.uk|3KB/s
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+- down: ''
+  fingerprint: ''
+  name: 🇺🇸US_12|3.5MB/s|2KB/s
+  obfs: ''
+  obfs-password: ''
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  port: 443
+  server: 84.32.54.215
+  skip-cert-verify: false
+  sni: hy-us-102-154.w-mebel.pro
+  type: hysteria2
+  up: ''
+- name: IT-202.50.253.63-0188 | 65.082MB|2KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0131 | 67.139MB|2KB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.45-0139 | 64.79MB|2KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.36-0130 | 67.393MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.27-0127 | 58.547MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇱AL_1|2.2MB/s|1KB/s
+  port: 443
+  server: 87.120.103.242
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱NL_3|2.3MB/s|1KB/s
+  port: 1080
+  server: 5.255.113.177
+  type: socks5
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...|1KB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.149.216
+  type: ss
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)|1KB/s
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: IT-202.50.253.72-0242 | 66.465MB|1KB/s
+  server: 202.50.253.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -109,23 +140,32 @@ proxies:
   type: socks5
   server: 101.36.104.239
   port: 10808
-- name: 🇺🇸US_11|2.1MB/s|1KB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
+- name: 🇺🇸US_7|3.2MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.212
   skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-- name: IT-202.50.253.36-0130 | 67.393MB|1KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (5)|1KB/s
-  server: 38.6.222.131
-  port: 11008
+  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
+  server: 137.175.82.41
+  port: 20022
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -150,74 +190,22 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: IT-202.50.253.54-0126 | 55.382MB|1KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (2)|1KB/s
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
+- name: 🇺🇸US_6|2.0MB/s|1KB/s
+  port: 443
+  server: 68.235.56.51
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: IT-202.50.253.18-0134 | 64.918MB|1KB/s
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- alterId: 0
-  cipher: auto
-  http-opts:
+  tls: true
+  type: http
+- name: GB - zhuhai.uk|0KB/s
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
     headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #11|1KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: NL - zhuhai.uk|1KB/s
-  type: http
-  server: 5.255.125.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: SE - zhuhai.uk|1KB/s
-  type: http
-  server: 146.70.242.130
-  port: 443
-  tls: true
-  sni: 146.70.242.130
-  skip-cert-verify: true
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (3)|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
+      Host: uk1.connectsuite.org
