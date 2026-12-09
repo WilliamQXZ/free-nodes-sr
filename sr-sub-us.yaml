@@ -1,48 +1,5 @@
-# Mac hourly sync 2026-12-10 03:02:41 | alive 10
+# Mac hourly sync 2026-12-10 04:01:25 | alive 10
 proxies:
-- name: US - zhuhai.uk 08|2KB/s
-  type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02|2KB/s
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 06|1KB/s
-  type: http
-  server: 138.199.35.219
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 11
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
-  skip-cert-verify: true
-- name: 🇺🇸US_1|1.3MB/s
-  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-  port: 443
-  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  tls: true
-  type: http
-  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-- name: 🇺🇸 美国 | USA 22
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - alterId: 0
   cipher: auto
   http-opts:
@@ -52,7 +9,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #3'
+  name: '🇺🇸 美国 | USA #3|3KB/s'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -61,21 +18,14 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸 美国 | USA 4
-  server: 205.186.112.19
-  port: 443
-  type: vless
-  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
-    short-id: cce23a6bce3bc925
-  servername: www.amazon.com
-  client-fingerprint: chrome
-  network: tcp
+- name: 🇺🇸 美国 | USA 11|2KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
   udp: true
-- name: 🇺🇸 美国 | USA 13
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 13|2KB/s
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -93,7 +43,7 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: US - zhuhai.uk 09
+- name: US - zhuhai.uk 09|2KB/s
   type: vless
   server: 153.56.230.6
   port: 443
@@ -107,3 +57,42 @@ proxies:
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
+- name: US - zhuhai.uk 08|2KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 162.244.227.36
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06|1KB/s
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk|1KB/s
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-158.46.131.99
+  password: pxcq0elxyl75
+  tls: true
+- name: 🇺🇸US-173.244.56.9-0127 | 78.527MB
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-193.151.163.18-0119 | 152.904MB
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
