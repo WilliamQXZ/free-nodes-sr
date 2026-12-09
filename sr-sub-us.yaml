@@ -1,49 +1,19 @@
-# Mac hourly sync 2026-12-09 13:03:02 | alive 16
+# Mac hourly sync 2026-12-09 14:02:42 | alive 17
 proxies:
-- name: 🇺🇸 美国 | USA 13|293KB/s
-  server: o1.xxd-6.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  tls: true
-  alpn:
-  - http/1.1
-  servername: o1.xxd-6.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: o1.xxd-6.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸US_13|1.0MB/s|18KB/s
+- name: 🇺🇸US_13|1.0MB/s|10KB/s
   password: tta09q3b
   port: 62000
   server: 23.230.200.136
   skip-cert-verify: true
   type: socks5
   username: uqywawrz
-- name: US - zhuhai.uk 02|13KB/s
+- name: US - zhuhai.uk 02|6KB/s
   type: http
   server: 162.217.114.50
   port: 443
   tls: true
   sni: 162.217.114.50
   skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_10|1.0MB/s|1KB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.131
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -72,22 +42,6 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-- name: 🇺🇸US_5|1.3MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_6|1.8MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - name: US - zhuhai.uk 04|1KB/s
   type: http
   server: 138.199.35.206
@@ -97,7 +51,53 @@ proxies:
   tls: true
   sni: 138.199.35.206
   skip-cert-verify: true
-- name: 🇺🇸US_20|3.9MB/s|1KB/s
+- name: 🇺🇸US_21|2.3MB/s|1KB/s
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 107.151.238.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: testuser1
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_10|1.0MB/s|1KB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.131
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- name: 🇺🇸 美国 | USA 24|1KB/s
+  server: n3.20260926-0x.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  tls: true
+  alpn:
+  - http/1.1
+  servername: n3.20260926-0x.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: n3.20260926-0x.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸US_5|1.3MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_20|3.9MB/s|0KB/s
   password: None
   port: 9002
   server: 138.199.35.219
@@ -105,60 +105,78 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸US_7|2.7MB/s|1KB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸 美国 | USA 15|0KB/s
-  server: r7.w-9.de5.net
+- name: 🇺🇸 美国 | USA 19|0KB/s
+  server: q9.w-9.de5.net
   port: 443
   type: vless
   uuid: a521e547-0a42-48cd-96df-1d366585e303
   tls: true
   alpn:
   - http/1.1
-  servername: r7.w-9.de5.net
+  servername: q9.w-9.de5.net
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /gAyglBvCxiaT3A1higrY1D
-    host: r7.w-9.de5.net
+    host: q9.w-9.de5.net
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: b8.c0-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: 🇺🇸US_6|1.8MB/s|0KB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
   tls: true
-  alpn:
-  - http/1.1
-  servername: b8.c0-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /YeG2uPgJMiscgv4o
-    host: b8.c0-8.ccwu.cc
-    mode: auto
+  type: http
   udp: true
+  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇺🇸 美国 | USA #16'
   network: xhttp
   port: 443
-  server: b5.c0-8.ccwu.cc
-  servername: b5.c0-8.ccwu.cc
+  server: x7.c0-8.ccwu.cc
+  servername: x7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #9'
+  network: xhttp
+  port: 443
+  server: x2.c0-8.ccwu.cc
+  servername: x2.c0-8.ccwu.cc
   tls: true
   type: vless
   udp: true
   uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
   xhttp-opts:
-    host: b5.c0-8.ccwu.cc
+    host: x2.c0-8.ccwu.cc
     mode: auto
     path: /YeG2uPgJMiscgv4o
+- name: 🇺🇸 美国 | USA 2
+  server: b2.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  tls: true
+  alpn:
+  - http/1.1
+  servername: b2.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: b2.c0-8.ccwu.cc
+    mode: auto
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -175,19 +193,19 @@ proxies:
     host: g8.c0-8.ccwu.cc
     mode: auto
     path: /YeG2uPgJMiscgv4o
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #17'
-  network: xhttp
+- name: 🇺🇸 美国 | USA 9
+  server: x4.c0-8.ccwu.cc
   port: 443
-  server: g5.c0-8.ccwu.cc
-  servername: g5.c0-8.ccwu.cc
-  tls: true
   type: vless
-  udp: true
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  tls: true
+  alpn:
+  - http/1.1
+  servername: x4.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
   xhttp-opts:
-    host: g5.c0-8.ccwu.cc
-    mode: auto
     path: /YeG2uPgJMiscgv4o
+    host: x4.c0-8.ccwu.cc
+    mode: auto
+  udp: true
