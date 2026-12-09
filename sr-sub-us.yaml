@@ -1,104 +1,26 @@
-# Mac hourly sync 2026-12-09 16:02:45 | alive 16
+# Mac hourly sync 2026-12-09 17:02:25 | alive 15
 proxies:
-- name: 🇺🇸 美国 | USA 13|290KB/s
-  server: o1.xxd-6.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  tls: true
-  alpn:
-  - http/1.1
-  servername: o1.xxd-6.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: o1.xxd-6.ccwu.cc
-    mode: auto
-  udp: true
-- name: US - zhuhai.uk 03|33KB/s
+- name: US - zhuhai.uk 03|35KB/s
   type: http
   server: 24.225.10.211
   port: 443
   tls: true
   sni: 24.225.10.211
   skip-cert-verify: true
-- name: US - zhuhai.uk 07|2KB/s
-  type: http
-  server: 172.64.68.89
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 172.64.68.89
-  skip-cert-verify: true
-- name: US - zhuhai.uk 10|1KB/s
-  type: http
-  server: 3.224.225.34
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_13|1.0MB/s|1KB/s
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
-  type: socks5
-  username: uqywawrz
-- name: 🇺🇸US_5|1.3MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_22|1.9MB/s|1KB/s
-  password: 'null'
-  port: 443
-  server: 38.247.141.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_12|1.3MB/s|1KB/s
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.42
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 138.199.35.199
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.199
-  skip-cert-verify: true
-- name: US - zhuhai.uk 14|1KB/s
+- name: US - zhuhai.uk 14|6KB/s
   type: http
   server: 138.199.35.220
   port: 9002
   tls: true
   sni: 138.199.35.220
   skip-cert-verify: true
-- name: 🇺🇸US_6|1.8MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
+- name: US - zhuhai.uk 05|1KB/s
   type: http
-  udp: true
-  x-toolall-mihomo: true
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7131
+  username: 06H4KQF4S1HS7JPASCGMBVUC50T1NFDUGGNGJVRU5ANAVG9B6H58D5FBBK
+  password: x
+  tls: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -113,7 +35,61 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-- name: US - zhuhai.uk 08|0KB/s
+- name: US - zhuhai.uk 06|1KB/s
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_10|1.0MB/s|1KB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.131
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- name: US - zhuhai.uk 07|1KB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 172.64.68.89
+  skip-cert-verify: true
+- name: 🇺🇸US_6|1.8MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|1.3MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 3.224.225.34
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08|1KB/s
   type: http
   server: 138.199.35.201
   port: 9002
@@ -122,42 +98,42 @@ proxies:
   tls: true
   sni: 138.199.35.201
   skip-cert-verify: true
-- name: US - zhuhai.uk 05|0KB/s
-  type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7131
-  username: 06H4KQF4S1HS7JPASCGMBVUC50T1NFDUGGNGJVRU5ANAVG9B6H58D5FBBK
-  password: x
-  tls: true
-- name: 🇺🇸 美国 | USA 2|0KB/s
-  server: b2.c0-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  tls: true
-  alpn:
-  - http/1.1
-  servername: b2.c0-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /YeG2uPgJMiscgv4o
-    host: b2.c0-8.ccwu.cc
-    mode: auto
-  udp: true
 - alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #17'
-  network: xhttp
-  port: 443
-  server: g5.c0-8.ccwu.cc
-  servername: g5.c0-8.ccwu.cc
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_12|1.3MB/s|1KB/s
+  password: dongtaiwang.com
+  port: 20022
+  server: 137.175.82.42
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
   tls: true
-  type: vless
-  udp: true
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  xhttp-opts:
-    host: g5.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
+  type: hysteria
+  up: '20'
+- name: US - zhuhai.uk 04|0KB/s
+  type: http
+  server: 138.199.35.199
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.199
+  skip-cert-verify: true
+- name: US - zhuhai.uk 11|0KB/s
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.219
+  skip-cert-verify: true
+- name: 🇺🇸US_13|1.0MB/s
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  skip-cert-verify: true
+  type: socks5
+  username: uqywawrz
