@@ -1,14 +1,7 @@
-# Mac hourly sync 2026-12-09 10:02:41 | alive 25
+# Mac hourly sync 2026-12-09 11:03:11 | alive 25
 proxies:
-- name: HK - zhuhai.uk|2.3MB/s
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  sni: 119.28.24.235
-  skip-cert-verify: true
-- name: IT-202.50.253.99-0145 | 65.137MB|531KB/s
-  server: 202.50.253.99
+- name: IT-202.50.253.27-0144 | 66.465MB|425KB/s
+  server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -16,18 +9,70 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_10|1.0MB/s|455KB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.131
-  servername: bing.com
+  down: 55 Mbps
+  name: https://alvin9999.com|371KB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
   skip-cert-verify: true
   sni: bing.com
-  tls: true
   type: hysteria
-  up: '11'
-- name: 🇺🇸US_21|2.3MB/s|26KB/s
+  up: 11 Mbps
+- name: 🇺🇸US_7|2.7MB/s|297KB/s
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #20|116KB/s'
+  network: xhttp
+  port: 443
+  server: y2.20260926-0x.ccwu.cc
+  servername: y2.20260926-0x.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: y2.20260926-0x.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- name: 🇺🇸 美国 | USA 31|59KB/s
+  server: t9.w-9.de5.net
+  port: 443
+  type: vless
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  tls: true
+  alpn:
+  - http/1.1
+  servername: t9.w-9.de5.net
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /gAyglBvCxiaT3A1higrY1D
+    host: t9.w-9.de5.net
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 9|41KB/s
+  server: x4.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  tls: true
+  alpn:
+  - http/1.1
+  servername: x4.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: x4.c0-8.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸US_21|2.3MB/s|38KB/s
   password: e4b72b531a2d10900519
   port: 443
   server: 107.151.238.27
@@ -35,46 +80,34 @@ proxies:
   tls: true
   type: http
   username: testuser1
-- name: LV - zhuhai.uk|20KB/s
+- name: US - zhuhai.uk 02|14KB/s
   type: http
-  server: 185.219.159.16
+  server: 162.217.114.50
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
+  sni: 162.217.114.50
   skip-cert-verify: true
-- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  name: 🇺🇸 美国 | USA 4|4KB/s
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
+- name: HK - zhuhai.uk|4KB/s
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  sni: 119.28.24.235
   skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
+- name: 🕹️68@oneclickvpnkeys|4KB/s
+  password: a4b069f8-c87a-424a-a196-46743963f06c
+  port: 443
+  server: big2.cf-data-sync.ru
+  sni: big2.cf-data-sync.ru
   tls: false
   type: hysteria2
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_3|3.1MB/s|4KB/s
-  network: tcp
-  port: 443
-  server: 172.236.252.162
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  xudp: true
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
-  name: 🇭🇷 HR_35|3KB/s
+  name: 🇭🇷 HR_35|4KB/s
   network: grpc
   port: 443
   server: 45.95.169.31
@@ -83,6 +116,22 @@ proxies:
   type: vless
   udp: true
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
+  name: 🇩🇪DE_2|2.6MB/s|3KB/s
+  network: tcp
+  port: 48544
+  server: 91.98.97.161
+  type: vless
+  udp: true
+  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
+  xudp: true
+- name: 🕹️61@oneclickvpnkeys|3KB/s
+  password: a4b069f8-c87a-424a-a196-46743963f06c
+  port: 443
+  server: 89.40.70.197
+  sni: big2.cf-data-sync.ru
+  tls: false
+  type: hysteria2
 - name: CA - zhuhai.uk|2KB/s
   type: hysteria2
   server: 66.70.179.198
@@ -92,14 +141,25 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: B50trH7TnbvvBsqf
-- name: IT-202.50.253.18-0143 | 68.087MB|2KB/s
-  server: 202.50.253.18
+- name: IT-202.50.253.54-0150 | 66.579MB|2KB/s
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0160 | 64.899MB|2KB/s
-  server: 202.50.253.81
+- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  name: 🇺🇸 美国 | USA 4|2KB/s
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
+- name: IT-202.50.253.18-0143 | 68.087MB|2KB/s
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -110,27 +170,32 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.72-0156 | 67.139MB|2KB/s
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...|2KB/s
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.88
   type: ss
-- name: DK_speednode_0004|2KB/s
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: IT-202.50.253.45-0149 | 65.339MB|1KB/s
-  server: 202.50.253.45
+- name: IT-202.50.253.36-0140 | 65.598MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.63-0142 | 64.991MB|2KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0160 | 64.899MB|2KB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.99-0145 | 65.137MB|2KB/s
+  server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -143,81 +208,11 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: IT-202.50.253.54-0150 | 66.579MB|1KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 138.199.35.206
+- name: 🇺🇸US_6|1.8MB/s|1KB/s
   port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  sni: 138.199.35.206
+  server: 138.199.35.212
   skip-cert-verify: true
-- name: IT-202.50.253.63-0142 | 64.991MB|1KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: JP - zhuhai.uk|1KB/s
+  tls: true
   type: http
-  server: fan.587475.xyz
-  port: 443
-  tls: true
-  sni: fan.587475.xyz
-  skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: https://alvin9999.com|1KB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU_1|1.9MB/s|1KB/s
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
   udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
-- name: SG - zhuhai.uk|1KB/s
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_12|1.3MB/s|1KB/s
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.42
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
+  x-toolall-mihomo: true
