@@ -1,12 +1,55 @@
-# Mac hourly sync 2026-12-10 05:01:46 | alive 8
+# Mac hourly sync 2026-12-10 06:01:23 | alive 25
 proxies:
-- name: NL - zhuhai.uk|787KB/s
+- name: IT-202.50.253.36-0149 | 80.325MB|790KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #18|321KB/s'
+  network: xhttp
+  port: 443
+  server: o1.xxd-6.ccwu.cc
+  servername: o1.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: o1.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- name: US - zhuhai.uk 08|161KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk|118KB/s
   type: http
   server: 46.229.243.211
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 13|771KB/s
+- name: 🇺🇸 美国 | USA 11|5KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 22|5KB/s
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: 🇺🇸 美国 | USA 13|3KB/s
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -24,37 +67,49 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: IT-202.50.253.27-0170 | 84.642MB|733KB/s
-  server: 202.50.253.27
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #3|3KB/s'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: IT-202.50.253.81-0152 | 83.967MB|3KB/s
+  server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NL - zhuhai.uk 03|563KB/s
-  type: http
-  server: 82.196.9.7
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: 52c40907.acsnet.co
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #10|527KB/s'
-  network: xhttp
-  port: 443
-  server: r1.w-9.de5.net
-  servername: r1.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r1.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- name: US - zhuhai.uk 09|526KB/s
+- name: IT-202.50.253.72-0154 | 84.426MB|2KB/s
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.18-0162 | 85.613MB|2KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.54-0180 | 84.457MB|2KB/s
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 09|2KB/s
   type: vless
   server: 153.56.230.6
   port: 443
@@ -68,26 +123,96 @@ proxies:
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #18|516KB/s'
-  network: xhttp
-  port: 443
-  server: o1.xxd-6.ccwu.cc
-  servername: o1.xxd-6.ccwu.cc
-  tls: true
+- name: IT-202.50.253.99-0159 | 82.855MB|2KB/s
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.63-0161 | 82.974MB|2KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.45-0163 | 85.392MB|2KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.27-0170 | 84.642MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH - zhuhai.uk 01|2KB/s
   type: vless
+  server: 153.56.229.45
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  xhttp-opts:
-    host: o1.xxd-6.ccwu.cc
-    mode: auto
-    path: /n62obVJjMAsZQoBeO7w
-- name: FR - zhuhai.uk|301KB/s
-  type: http
-  server: 217.181.201.254
-  port: 8090
+  network: tcp
   tls: true
-  sni: 217.181.201.254
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+- name: TW - zhuhai.uk|2KB/s
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
   skip-cert-verify: true
+- name: HK - zhuhai.uk|2KB/s
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: fan.240104.xyz
+  skip-cert-verify: true
+- name: FR - zhuhai.uk 02|2KB/s
+  type: http
+  server: 51.15.185.53
+  port: 443
+  tls: true
+  sni: 51.15.185.53
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 02|2KB/s
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  sni: 84.17.47.124
+  skip-cert-verify: true
+- name: JP - zhuhai.uk|2KB/s
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: US - zhuhai.uk 06|2KB/s
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: SE - zhuhai.uk 01|1KB/s
+  type: vless
+  server: 212.2.36.103
+  port: 443
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
