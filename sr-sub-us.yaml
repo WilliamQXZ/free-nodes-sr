@@ -1,25 +1,17 @@
-# Mac hourly sync 2026-12-10 01:02:06 | alive 7
+# Mac hourly sync 2026-12-10 03:02:41 | alive 10
 proxies:
-- name: US - zhuhai.uk 02|26KB/s
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US - zhuhai.uk 08|2KB/s
   type: http
   server: 162.217.114.50
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 22|1KB/s
-  password: 0324fbc29561
+- name: US - zhuhai.uk 02|2KB/s
+  type: http
+  server: 162.244.227.36
   port: 443
-  server: sdf65h46wr.df6h451rh.xin
+  tls: true
   skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - name: US - zhuhai.uk 06|1KB/s
   type: http
   server: 138.199.35.219
@@ -28,7 +20,48 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 4|1KB/s
+- name: 🇺🇸 美国 | USA 11
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸US_1|1.3MB/s
+  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  port: 443
+  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
+  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
+  tls: true
+  type: http
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+- name: 🇺🇸 美国 | USA 22
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #3'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: 🇺🇸 美国 | USA 4
   server: 205.186.112.19
   port: 443
   type: vless
@@ -60,21 +93,17 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #3'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: US - zhuhai.uk 09
+  type: vless
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
