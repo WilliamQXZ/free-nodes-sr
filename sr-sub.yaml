@@ -1,109 +1,49 @@
-# Mac hourly sync 2026-12-09 22:02:51 | alive 25
+# Mac hourly sync 2026-12-09 23:02:20 | alive 25
 proxies:
-- name: IT-202.50.253.36-0149 | 80.325MB|377KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 09|279KB/s
-  type: vless
-  server: 153.56.230.6
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...|317KB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  server: 47.254.149.88
+  type: ss
+- name: SE - zhuhai.uk 01|280KB/s
+  type: vless
+  server: 212.2.36.103
+  port: 443
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-- name: DK_speednode_0006|14KB/s
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+- name: NL - zhuhai.uk 02|11KB/s
+  type: http
+  server: 84.17.47.124
   port: 9002
-  server: 158.173.154.5
+  tls: true
+  sni: 84.17.47.124
+  skip-cert-verify: true
+- name: NL_speednode_0015|6KB/s
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL - zhuhai.uk|13KB/s
-  type: http
-  server: 46.229.243.211
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #3|4KB/s'
-  network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi2.detectivegame.world
-    mode: auto
-    path: /xh
-- name: IT-202.50.253.45-0163 | 85.392MB|2KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 11|2KB/s
+  username: 'null'
+- name: 🇺🇸 美国 | USA 11|5KB/s
   server: 72.249.200.68
   port: 8443
   type: anytls
   password: afacef5b14b6e315f63a996d
   udp: true
   skip-cert-verify: true
-- name: IT-202.50.253.72-0154 | 84.426MB|2KB/s
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DK_speednode_0004|2KB/s
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: IT-202.50.253.27-0170 | 84.642MB|1KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NL_speednode_0016|1KB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇳🇱 荷兰 | NLD #2|1KB/s'
-  network: xhttp
-  port: 443
-  server: 196.240.4.22
-  servername: 4c922a45.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  xhttp-opts:
-    mode: auto
-    path: /
-- name: HK - zhuhai.uk|1KB/s
+- name: HK - zhuhai.uk|3KB/s
   type: http
   server: fan.240104.xyz
   port: 443
@@ -112,6 +52,65 @@ proxies:
   tls: true
   sni: fan.240104.xyz
   skip-cert-verify: true
+- name: IT-202.50.253.27-0170 | 84.642MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.99-0159 | 82.855MB|2KB/s
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_1|2.2MB/s|2KB/s
+  network: ws
+  port: 443
+  server: 18.173.205.64
+  servername: d2xs59pu74epaq.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  ws-opts:
+    headers:
+      Host: d2xs59pu74epaq.cloudfront.net
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
+  xudp: true
+- name: DK_speednode_0005|2KB/s
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🏳[www.v2nodes.com] ss- #1|1KB/s'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.149.216
+  type: ss
+- name: US_speednode_0027|1KB/s
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0014|1KB/s
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🇺🇸 美国 | USA 12|1KB/s
   server: 82.148.230.249
   port: 443
@@ -126,82 +125,85 @@ proxies:
   client-fingerprint: safari
   network: tcp
   udp: true
-- name: SE - zhuhai.uk 01|1KB/s
-  type: vless
-  server: 212.2.36.103
-  port: 443
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
+- name: IT-202.50.253.63-0161 | 82.974MB|1KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪DE_3|1.4MB/s|1KB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: IT-202.50.253.54-0180 | 84.457MB|1KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DK_speednode_0005|1KB/s
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 03|1KB/s
-  type: http
-  server: 82.196.9.7
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: 52c40907.acsnet.co
-- name: VN - zhuhai.uk|1KB/s
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: NL - zhuhai.uk 02|1KB/s
-  type: http
-  server: 84.17.47.124
-  port: 9002
-  tls: true
-  sni: 84.17.47.124
-  skip-cert-verify: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🏳[www.v2nodes.com] ss- #1|1KB/s'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.149.216
-  type: ss
-- name: TH - zhuhai.uk 02|1KB/s
-  type: socks5
-  server: 151.246.109.86
-  port: 42000
-  username: AJ3d9gJw
-  password: 1pB7HV6u
 - name: IT-202.50.253.18-0162 | 85.613MB|1KB/s
   server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: VN - zhuhai.uk|1KB/s
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: IT-202.50.253.45-0163 | 85.392MB|1KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DK_speednode_0004|1KB/s
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR - zhuhai.uk 02|1KB/s
+  type: http
+  server: 51.15.185.53
+  port: 443
+  tls: true
+  sni: 51.15.185.53
+  skip-cert-verify: true
+- name: GB - zhuhai.uk|1KB/s
+  type: http
+  server: 185.164.138.156
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: FR_speednode_0007|1KB/s
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US - zhuhai.uk 08|1KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇳🇴NO_1|2.8MB/s|1KB/s
+  network: ws
+  port: 443
+  server: 18.245.62.76
+  servername: d2a1gr4sy2alwn.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  ws-opts:
+    headers:
+      Host: d2a1gr4sy2alwn.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
+  xudp: true
