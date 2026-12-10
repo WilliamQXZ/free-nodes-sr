@@ -1,12 +1,25 @@
-# Mac hourly sync 2026-12-11 00:01:56 | alive 9
+# Mac hourly sync 2026-12-11 01:02:01 | alive 10
 proxies:
-- name: US - zhuhai.uk 07|1KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_6|1.0MB/s|632KB/s
+  port: 11008
+  server: 38.6.222.132
   skip-cert-verify: true
-- name: US - zhuhai.uk 09|1KB/s
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_9|2.3MB/s|35KB/s
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US - zhuhai.uk 09|2KB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -15,21 +28,28 @@ proxies:
   tls: true
   sni: 172.64.68.89
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: starlink-fus2.6send.com
+- name: US - zhuhai.uk 08|2KB/s
+  type: http
+  server: 149.22.88.65
   port: 443
-  type: hysteria2
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  auth: ya-5J_WiHKymL-bowVHNsEvs
-  sni: www.cloudflare.com
+  tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 13|1KB/s
-  server: starlink-fus4.6send.com
-  port: 443
-  type: hysteria2
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  auth: eBYW7IVJq8xjvu-e5uajfe3w
-  sni: www.cloudflare.com
+- name: 🇺🇸US_21|2.4MB/s|2KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: US - zhuhai.uk 02|2KB/s
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.198
   skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 12|1KB/s
   server: 196.196.148.234
@@ -47,38 +67,25 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
-- name: US - zhuhai.uk 02|0KB/s
+- name: US - zhuhai.uk 07|1KB/s
   type: http
-  server: 138.199.35.198
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.198
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 4
-  server: starlink-fus9.6send.com
+  server: 38.28.193.188
   port: 443
-  type: hysteria2
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_6|1.0MB/s
-  port: 11008
-  server: 38.6.222.132
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: US - zhuhai.uk 05
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
-  password: e1dlf4jjg6uv
   tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US_20|1.1MB/s|1KB/s
+  port: 443
+  server: 121.127.34.82
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_7|1.4MB/s|K001-260618|1KB/s
+  password: None
+  port: 9443
+  server: 149.88.21.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
