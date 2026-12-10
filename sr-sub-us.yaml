@@ -1,6 +1,53 @@
-# Mac hourly sync 2026-12-10 17:02:03 | alive 4
+# Mac hourly sync 2026-12-10 18:02:08 | alive 9
 proxies:
-- name: US - zhuhai.uk|16KB/s
+- name: 🇺🇸 美国 | USA 24|212KB/s
+  server: b2.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  tls: true
+  alpn:
+  - http/1.1
+  servername: b2.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: b2.c0-8.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 22|5KB/s
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #3|2KB/s'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: US - zhuhai.uk 03|1KB/s
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+- name: US - zhuhai.uk|1KB/s
   type: http
   server: 138.199.35.199
   port: 9002
@@ -9,23 +56,67 @@ proxies:
   tls: true
   sni: 138.199.35.199
   skip-cert-verify: true
-- name: US - zhuhai.uk 03|2KB/s
-  type: http
-  server: fan.226278.xyz
+- name: 🇺🇸 美国 | USA 34|0KB/s
+  server: y6.20260926-0x.ccwu.cc
   port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
   tls: true
-- name: 🇺🇸 美国 | USA 22|1KB/s
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
+  alpn:
+  - http/1.1
+  servername: y6.20260926-0x.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: y6.20260926-0x.ccwu.cc
+    mode: auto
   udp: true
-- name: US - zhuhai.uk 07
-  type: http
-  server: 50.184.176.222
-  port: 8090
+- name: 🇺🇸 美国 | USA 31|0KB/s
+  server: g7.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
   tls: true
-  sni: 50.184.176.222
-  skip-cert-verify: true
+  alpn:
+  - http/1.1
+  servername: g7.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: g7.c0-8.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 10|0KB/s
+  server: s0.fu-2.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  tls: true
+  alpn:
+  - http/1.1
+  servername: s0.fu-2.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+    host: s0.fu-2.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 7|0KB/s
+  server: x7.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  tls: true
+  alpn:
+  - http/1.1
+  servername: x7.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+  udp: true
