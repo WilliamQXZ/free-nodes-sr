@@ -1,70 +1,112 @@
-# Mac hourly sync 2026-12-10 11:02:21 | alive 25
+# Mac hourly sync 2026-12-10 12:02:13 | alive 25
 proxies:
-- name: IT-202.50.253.54-0180 | 84.457MB|460KB/s
-  server: 202.50.253.54
+- name: IT-202.50.253.99-0161 | 82.885MB|276KB/s
+  server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: TW - zhuhai.uk|182KB/s
-  type: anytls
-  server: a54ge.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  sni: docs.microsoft.com
+- name: US - zhuhai.uk|13KB/s
+  type: http
+  server: 138.199.35.199
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.199
   skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇺🇸US-157.254.38.210-0251 | 0.474MB|21KB/s
+- name: US - zhuhai.uk 07|8KB/s
+  type: http
+  server: 50.184.176.222
+  port: 8090
+  tls: true
+  sni: 50.184.176.222
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 02|7KB/s
+  type: vless
+  server: mcde.67resserv67.info
+  port: 443
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mcde.67resserv67.info
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
+    short-id: 29455a3a790acbd0
+- name: HK - zhuhai.uk 02|3KB/s
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: IT-202.50.253.36-0158 | 94.798MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.63-0162 | 85.329MB|2KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0163 | 83.906MB|2KB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.72-0152 | 93.008MB|2KB/s
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL - zhuhai.uk|2KB/s
+  type: http
+  server: 84.17.47.147
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: JP - zhuhai.uk|2KB/s
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 03|2KB/s
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+- name: GB - zhuhai.uk|2KB/s
+  type: http
+  server: 203.25.108.72
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: IT-202.50.253.18-0148 | 78.235MB|1KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-157.254.38.210-0252 | 0.425MB|1KB/s
   server: sclass-c2.catcat321.com
   port: 20003
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: IT-202.50.253.27-0170 | 84.642MB|3KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.63-0161 | 82.974MB|2KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.18-0162 | 85.613MB|2KB/s
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0226 | 72.117MB|2KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 美国 | USA #11|2KB/s'
-  network: ws
-  port: 80
-  server: www.hcaptcha.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
-  ws-opts:
-    headers:
-      Host: worker3.faniw6556.workers.dev
-    path: /ZSwEHuFy9lC7zgDp
-- name: IT-202.50.253.81-0152 | 83.967MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FI - zhuhai.uk 01|2KB/s
+- name: DE - zhuhai.uk|1KB/s
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: FI - zhuhai.uk 01|1KB/s
   type: vless
   server: 185.223.57.105
   port: 443
@@ -79,65 +121,6 @@ proxies:
     short-id: 7876171ef1d2a639
   grpc-opts:
     grpc-service-name: a27238d690f1
-- name: DE - zhuhai.uk|2KB/s
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 02|2KB/s
-  type: http
-  server: 84.17.47.126
-  port: 9002
-  tls: true
-  sni: 84.17.47.126
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 22|2KB/s
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- name: IT-202.50.253.99-0159 | 82.855MB|1KB/s
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT - zhuhai.uk 01|1KB/s
-  type: vless
-  server: 172.213.240.54
-  port: 443
-  uuid: 385773c5-dcda-436f-a271-7226ec6da178
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE
-    short-id: 8d068b86dc62227f
-- name: US - zhuhai.uk 03|1KB/s
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-- name: FR - zhuhai.uk 02|1KB/s
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  tls: true
-  sni: 87.98.174.157
-  skip-cert-verify: true
-- name: NL - zhuhai.uk|1KB/s
-  type: http
-  server: 84.17.47.147
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - name: HK - zhuhai.uk|1KB/s
   type: http
   server: fan.240104.xyz
@@ -145,59 +128,48 @@ proxies:
   tls: true
   sni: fan.240104.xyz
   skip-cert-verify: true
-- name: IT-202.50.253.36-0149 | 80.325MB|1KB/s
-  server: 202.50.253.36
+- name: IT-202.50.253.27-0157 | 86.866MB|1KB/s
+  server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG - zhuhai.uk|1KB/s
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
+- name: IT-202.50.253.54-0155 | 83.815MB|1KB/s
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.45-0159 | 87.855MB|1KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR - zhuhai.uk 02|1KB/s
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 22|1KB/s
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: SG - zhuhai.uk 02|1KB/s
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: NL - zhuhai.uk 03|1KB/s
   type: http
   server: 84.17.47.149
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 21|1KB/s
-  server: d4.fu-2.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  tls: true
-  alpn:
-  - http/1.1
-  servername: d4.fu-2.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-    host: d4.fu-2.ccwu.cc
-    mode: auto
-  udp: true
-- name: GB - zhuhai.uk|1KB/s
-  type: http
-  server: 203.25.108.72
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 9|1KB/s
-  server: s4.fu-2.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  tls: true
-  alpn:
-  - http/1.1
-  servername: s4.fu-2.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-    host: s4.fu-2.ccwu.cc
-    mode: auto
-  udp: true
