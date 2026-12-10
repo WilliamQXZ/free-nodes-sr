@@ -1,37 +1,23 @@
-# Mac hourly sync 2026-12-11 00:01:51 | alive 25
+# Mac hourly sync 2026-12-11 01:01:56 | alive 25
 proxies:
-- name: DE - zhuhai.uk|290KB/s
-  type: http
-  server: by-us-fmt-5-edge-3.bringyour.com
-  port: 7149
-  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
-  password: x
-  tls: true
-  sni: by-us-fmt-5-edge-3.bringyour.com
-- name: IT-202.50.253.99-0161 | 82.885MB|112KB/s
-  server: 202.50.253.99
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_6|1.0MB/s|632KB/s
+  port: 11008
+  server: 38.6.222.132
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: IT-202.50.253.54-0155 | 83.815MB|315KB/s
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NL - zhuhai.uk|12KB/s
-  type: http
-  server: 51.159.225.197
-  port: 19362
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 51.159.225.197
-  skip-cert-verify: true
-- name: 🇹🇼TW_1|1.9MB/s|4KB/s
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: FI - zhuhai.uk 01|2KB/s
+- name: FI - zhuhai.uk 01|270KB/s
   type: vless
   server: 185.223.57.105
   port: 443
@@ -46,69 +32,53 @@ proxies:
     short-id: 7876171ef1d2a639
   grpc-opts:
     grpc-service-name: a27238d690f1
+- name: DE - zhuhai.uk|49KB/s
+  type: http
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7149
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+- name: 🇺🇸US_9|2.3MB/s|35KB/s
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: IT-202.50.253.27-0157 | 86.866MB|2KB/s
   server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0163 | 83.906MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.54-0155 | 83.815MB|2KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: KR - zhuhai.uk 02|2KB/s
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: VDJjbE0wUWxNMFE2Og==
 - name: IT-202.50.253.45-0159 | 87.855MB|2KB/s
   server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian|2KB/s
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
+- name: IT-202.50.253.72-0152 | 93.008MB|2KB/s
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-202.50.253.36-0158 | 94.798MB|2KB/s
   server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.18-0148 | 78.235MB|1KB/s
-  server: 202.50.253.18
+- name: IT-202.50.253.99-0161 | 82.885MB|2KB/s
+  server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 07|1KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: IT-202.50.253.63-0162 | 85.329MB|1KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 09|1KB/s
+- name: US - zhuhai.uk 09|2KB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -117,51 +87,89 @@ proxies:
   tls: true
   sni: 172.64.68.89
   skip-cert-verify: true
-- name: HK - zhuhai.uk|1KB/s
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: US_speednode_0027|1KB/s
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
+- name: CA - zhuhai.uk|2KB/s
   type: http
-  udp: true
-- name: IT-202.50.253.72-0152 | 93.008MB|1KB/s
-  server: 202.50.253.72
+  server: 149.57.28.9
+  port: 9443
+  tls: true
+  sni: 149.57.28.9
+  skip-cert-verify: true
+- name: IT-202.50.253.90-0204 | 63.896MB|2KB/s
+  server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: starlink-fus2.6send.com
+- name: US - zhuhai.uk 08|2KB/s
+  type: http
+  server: 149.22.88.65
   port: 443
-  type: hysteria2
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  auth: ya-5J_WiHKymL-bowVHNsEvs
-  sni: www.cloudflare.com
+  tls: true
   skip-cert-verify: true
-- client-fingerprint: chrome
-  name: 🇹🇼 台湾2|@ripaojiedian|1KB/s
-  password: 0324fbc29561
+- name: 🇺🇸US_21|2.4MB/s|2KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: US - zhuhai.uk 02|2KB/s
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
+- name: IT-202.50.253.18-0148 | 78.235MB|1KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 | USA 12|1KB/s
+  server: 196.196.148.234
   port: 443
-  server: a54ge.df6h451rh.xin
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
+  udp: true
+- name: US - zhuhai.uk 07|1KB/s
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
   skip-cert-verify: true
-  sni: docs.microsoft.com
+- name: 🇺🇸US_20|1.1MB/s|1KB/s
+  port: 443
+  server: 121.127.34.82
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇹🇼TW_1|1.9MB/s|1KB/s
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇺🇸 美国 | USA 13|1KB/s
-  server: starlink-fus4.6send.com
+- name: FR - zhuhai.uk|1KB/s
+  type: http
+  server: 141.94.16.250
   port: 443
-  type: hysteria2
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  auth: eBYW7IVJq8xjvu-e5uajfe3w
-  sni: www.cloudflare.com
+  tls: true
   skip-cert-verify: true
 - alpn:
   - h2
@@ -180,15 +188,21 @@ proxies:
     mode: auto
     path: /
   xudp: true
-- name: IT-202.50.253.90-0204 | 63.896MB|1KB/s
-  server: 202.50.253.90
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: https://alvin9999.com|1KB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- name: IT-202.50.253.81-0163 | 83.906MB|1KB/s
+  server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FR - zhuhai.uk|1KB/s
-  type: http
-  server: 141.94.16.250
-  port: 443
-  tls: true
-  skip-cert-verify: true
