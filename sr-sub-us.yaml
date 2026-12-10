@@ -1,22 +1,79 @@
-# Mac hourly sync 2026-12-11 04:01:51 | alive 13
+# Mac hourly sync 2026-12-11 05:02:14 | alive 27
 proxies:
-- name: 🇺🇸US_7|1.4MB/s|K001-260618|711KB/s
-  password: None
-  port: 9443
-  server: 149.88.21.140
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US - zhuhai.uk 08|665KB/s
-  type: http
-  server: 149.22.88.65
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #24|390KB/s'
+  network: xhttp
   port: 443
+  server: b2.c0-8.ccwu.cc
+  servername: b2.c0-8.ccwu.cc
   tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: b2.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #31|362KB/s'
+  network: xhttp
+  port: 443
+  server: g7.c0-8.ccwu.cc
+  servername: g7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: g7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- name: 🇺🇸 美国 | USA 11|322KB/s
+  server: g1.c0-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  tls: true
+  alpn:
+  - http/1.1
+  servername: g1.c0-8.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /YeG2uPgJMiscgv4o
+    host: g1.c0-8.ccwu.cc
+    mode: auto
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #7|292KB/s'
+  network: xhttp
+  port: 443
+  server: x7.c0-8.ccwu.cc
+  servername: x7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- name: US - zhuhai.uk 09|2KB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 172.64.68.89
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 12|575KB/s
+- name: 🇺🇸 美国 | USA 12|2KB/s
   server: 196.196.148.234
   port: 443
   type: vless
@@ -32,27 +89,12 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
-- name: US - zhuhai.uk 07|2KB/s
+- name: US - zhuhai.uk 07|1KB/s
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 09|2KB/s
-  type: http
-  server: 172.64.68.89
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 172.64.68.89
-  skip-cert-verify: true
-- name: 🇺🇸US_20|1.1MB/s|2KB/s
-  port: 443
-  server: 121.127.34.82
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: 🇺🇸US_9|2.3MB/s|1KB/s
   port: 9002
   server: 138.199.35.201
@@ -61,14 +103,38 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_21|2.4MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
+- name: US - zhuhai.uk 02|1KB/s
   type: http
+  server: 138.199.35.198
+  port: 9002
   username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05|1KB/s
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
+  password: e1dlf4jjg6uv
+  tls: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #40|1KB/s'
+  network: xhttp
+  port: 443
+  server: r3.w-9.de5.net
+  servername: r3.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r3.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -80,15 +146,158 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  username: 'null'
-  password: 'null'
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #22|1KB/s'
+  network: xhttp
+  port: 443
+  server: n8.w-9.de5.net
+  servername: n8.w-9.de5.net
   tls: true
-  sni: 138.199.35.198
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: n8.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- name: 🇺🇸US_21|2.4MB/s|1KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
   skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #25|1KB/s'
+  network: xhttp
+  port: 443
+  server: y1.xxd-6.ccwu.cc
+  servername: y1.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: y1.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #19|1KB/s'
+  network: xhttp
+  port: 443
+  server: r2.w-9.de5.net
+  servername: r2.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r2.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #13|1KB/s'
+  network: xhttp
+  port: 443
+  server: y4.xxd-6.ccwu.cc
+  servername: y4.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: y4.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #30|1KB/s'
+  network: xhttp
+  port: 443
+  server: h0.xxd-6.ccwu.cc
+  servername: h0.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: h0.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #34|1KB/s'
+  network: xhttp
+  port: 443
+  server: y6.20260926-0x.ccwu.cc
+  servername: y6.20260926-0x.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: y6.20260926-0x.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #35|1KB/s'
+  network: xhttp
+  port: 443
+  server: bbb.1111-08.ccwu.cc
+  servername: bbb.1111-08.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: bbb.1111-08.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #14|1KB/s'
+  network: xhttp
+  port: 443
+  server: r0.w-9.de5.net
+  servername: r0.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r0.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #9|1KB/s'
+  network: xhttp
+  port: 443
+  server: s4.fu-2.ccwu.cc
+  servername: s4.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s4.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
 - name: 🇺🇸 美国 | USA 17|1KB/s
   server: r5.w-5.de5.net
   port: 443
@@ -105,17 +314,67 @@ proxies:
     host: r5.w-5.de5.net
     mode: auto
   udp: true
-- name: US - zhuhai.uk 05|1KB/s
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
-  password: e1dlf4jjg6uv
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #4|0KB/s'
+  network: xhttp
+  port: 443
+  server: h1.w-5.de5.net
+  servername: h1.w-5.de5.net
   tls: true
-- name: 🇺🇸US-157.254.38.210-0252 | 0.425MB
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: h1.w-5.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #28|0KB/s'
+  network: xhttp
+  port: 443
+  server: s1.fu-2.ccwu.cc
+  servername: s1.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s1.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #32'
+  network: xhttp
+  port: 443
+  server: r4.w-9.de5.net
+  servername: r4.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r4.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #18'
+  network: xhttp
+  port: 443
+  server: f8.w-2.de5.net
+  servername: f8.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: f8.w-2.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
