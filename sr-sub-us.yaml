@@ -1,6 +1,44 @@
-# Mac hourly sync 2026-12-11 03:02:50 | alive 4
+# Mac hourly sync 2026-12-11 04:01:51 | alive 13
 proxies:
-- name: US - zhuhai.uk 09
+- name: 🇺🇸US_7|1.4MB/s|K001-260618|711KB/s
+  password: None
+  port: 9443
+  server: 149.88.21.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US - zhuhai.uk 08|665KB/s
+  type: http
+  server: 149.22.88.65
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 12|575KB/s
+  server: 196.196.148.234
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
+  udp: true
+- name: US - zhuhai.uk 07|2KB/s
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09|2KB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -9,13 +47,40 @@ proxies:
   tls: true
   sni: 172.64.68.89
   skip-cert-verify: true
-- name: US - zhuhai.uk 07
-  type: http
-  server: 38.28.193.188
+- name: 🇺🇸US_20|1.1MB/s|2KB/s
   port: 443
-  tls: true
+  server: 121.127.34.82
   skip-cert-verify: true
-- name: US - zhuhai.uk 02
+  tls: true
+  type: http
+- name: 🇺🇸US_9|2.3MB/s|1KB/s
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_21|2.4MB/s|1KB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_6|1.0MB/s|1KB/s
+  port: 11008
+  server: 38.6.222.132
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: US - zhuhai.uk 02|1KB/s
   type: http
   server: 138.199.35.198
   port: 9002
@@ -24,10 +89,33 @@ proxies:
   tls: true
   sni: 138.199.35.198
   skip-cert-verify: true
-- name: US - zhuhai.uk 05
+- name: 🇺🇸 美国 | USA 17|1KB/s
+  server: r5.w-5.de5.net
+  port: 443
+  type: vless
+  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
+  tls: true
+  alpn:
+  - http/1.1
+  servername: r5.w-5.de5.net
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+    host: r5.w-5.de5.net
+    mode: auto
+  udp: true
+- name: US - zhuhai.uk 05|1KB/s
   type: http
   server: brd.superproxy.io
   port: 44445
   username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
   password: e1dlf4jjg6uv
   tls: true
+- name: 🇺🇸US-157.254.38.210-0252 | 0.425MB
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
