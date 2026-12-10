@@ -1,26 +1,25 @@
-# Mac hourly sync 2026-12-10 13:02:33 | alive 4
+# Mac hourly sync 2026-12-10 14:02:29 | alive 4
 proxies:
-- name: 🇺🇸 美国 | USA 34|92KB/s
-  server: y6.20260926-0x.ccwu.cc
+- name: 🇺🇸 美国 | USA 22|123KB/s
+  password: 0324fbc29561
   port: 443
-  type: vless
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  tls: true
-  alpn:
-  - http/1.1
-  servername: y6.20260926-0x.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /YeG2uPgJMiscgv4o
-    host: y6.20260926-0x.ccwu.cc
-    mode: auto
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
   udp: true
-- name: US - zhuhai.uk 03|2KB/s
+- name: US - zhuhai.uk 03|1KB/s
   type: http
   server: fan.226278.xyz
   port: 443
   tls: true
+- name: US - zhuhai.uk 07|1KB/s
+  type: http
+  server: 50.184.176.222
+  port: 8090
+  tls: true
+  sni: 50.184.176.222
+  skip-cert-verify: true
 - name: US - zhuhai.uk|1KB/s
   type: http
   server: 138.199.35.199
@@ -30,19 +29,3 @@ proxies:
   tls: true
   sni: 138.199.35.199
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 26|1KB/s
-  server: d5.fu-2.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  tls: true
-  alpn:
-  - http/1.1
-  servername: d5.fu-2.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-    host: d5.fu-2.ccwu.cc
-    mode: auto
-  udp: true
