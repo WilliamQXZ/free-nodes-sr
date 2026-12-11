@@ -1,18 +1,42 @@
-# Mac hourly sync 2026-12-11 17:02:00 | alive 5
+# Mac hourly sync 2026-12-11 18:02:22 | alive 4
 proxies:
-- name: US - zhuhai.uk|222KB/s
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
-  password: 8h8yiwjh7k1k
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #9|228KB/s'
+  network: xhttp
+  port: 443
+  server: s1.fu-2.ccwu.cc
+  servername: s1.fu-2.ccwu.cc
   tls: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  tls: true
+  type: vless
+  udp: true
+  uuid: 6822f33c-55b0-41b1-8f96-644869942882
+  xhttp-opts:
+    host: s1.fu-2.ccwu.cc
+    mode: auto
+    path: /ipoAYNPrIqf132Dj6oj9Ti
+- name: 🇺🇸 美国 | USA 7|1KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
   skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
 - name: 🇺🇸 美国 | USA 17|1KB/s
   server: 196.196.148.234
   port: 443
@@ -28,36 +52,4 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 11|0KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸 美国 | USA 30
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
   udp: true
