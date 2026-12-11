@@ -1,5 +1,37 @@
-# Mac hourly sync 2026-12-11 15:02:36 | alive 3
+# Mac hourly sync 2026-12-11 16:03:05 | alive 5
 proxies:
+- name: 🇺🇸 美国 | USA 30|1KB/s
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
 - name: 🇺🇸 美国 | USA 7|2KB/s
   server: 72.249.200.68
   port: 8443
