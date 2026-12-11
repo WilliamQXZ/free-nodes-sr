@@ -1,9 +1,9 @@
-# Mac hourly sync 2026-12-11 18:02:22 | alive 4
+# Mac hourly sync 2026-12-11 19:03:57 | alive 5
 proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #9|228KB/s'
+  name: '🇺🇸 美国 | USA #9|1KB/s'
   network: xhttp
   port: 443
   server: s1.fu-2.ccwu.cc
@@ -16,27 +16,6 @@ proxies:
     host: s1.fu-2.ccwu.cc
     mode: auto
     path: /ipoAYNPrIqf132Dj6oj9Ti
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
-  skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 11|1KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
 - name: 🇺🇸 美国 | USA 17|1KB/s
   server: 196.196.148.234
   port: 443
@@ -53,3 +32,34 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
+- name: 🇺🇸 美国 | USA 30|1KB/s
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- name: 🇺🇸 美国 | USA 7|1KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02|0KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  tls: true
+  skip-cert-verify: true
