@@ -1,6 +1,49 @@
-# Mac hourly sync 2026-12-11 16:03:05 | alive 5
+# Mac hourly sync 2026-12-11 17:02:00 | alive 5
 proxies:
-- name: 🇺🇸 美国 | USA 30|1KB/s
+- name: US - zhuhai.uk|222KB/s
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
+  password: 8h8yiwjh7k1k
+  tls: true
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 17|1KB/s
+  server: 196.196.148.234
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11|0KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- name: 🇺🇸 美国 | USA 30
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -18,46 +61,3 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 11|1KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸 美国 | USA 7|2KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 17|0KB/s
-  server: 196.196.148.234
-  port: 443
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  servername: a67a39g.us12.safetunn.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 27275890f08a
-  udp: true
-- name: US - zhuhai.uk 02|0KB/s
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  tls: true
-  skip-cert-verify: true
