@@ -1,37 +1,5 @@
-# Mac hourly sync 2026-12-11 19:03:57 | alive 5
+# Mac hourly sync 2026-12-11 20:03:27 | alive 4
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #9|1KB/s'
-  network: xhttp
-  port: 443
-  server: s1.fu-2.ccwu.cc
-  servername: s1.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6822f33c-55b0-41b1-8f96-644869942882
-  xhttp-opts:
-    host: s1.fu-2.ccwu.cc
-    mode: auto
-    path: /ipoAYNPrIqf132Dj6oj9Ti
-- name: 🇺🇸 美国 | USA 17|1KB/s
-  server: 196.196.148.234
-  port: 443
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  servername: a67a39g.us12.safetunn.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 27275890f08a
-  udp: true
 - name: 🇺🇸 美国 | USA 30|1KB/s
   server: 172.245.106.236
   port: 52080
@@ -50,14 +18,37 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
+- name: 🇺🇸 美国 | USA 29|1KB/s
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
-- name: US - zhuhai.uk 02|0KB/s
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | USA 17|1KB/s
+  server: 196.196.148.234
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
+  udp: true
+- name: US - zhuhai.uk 02
   type: http
   server: 138.199.35.196
   port: 9002
