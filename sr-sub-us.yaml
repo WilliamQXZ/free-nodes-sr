@@ -1,15 +1,6 @@
-# Mac hourly sync 2026-12-11 12:02:31 | alive 12
+# Mac hourly sync 2026-12-11 13:01:53 | alive 4
 proxies:
-- name: US - zhuhai.uk 09|576KB/s
-  type: http
-  server: 172.64.68.89
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 172.64.68.89
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 17|2KB/s
+- name: 🇺🇸 美国 | USA 17|1KB/s
   server: 196.196.148.234
   port: 443
   type: vless
@@ -25,62 +16,26 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.198
+- name: 🇺🇸 美国 | USA 29|1KB/s
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
+  alpn:
+  - h3
   udp: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 30|1KB/s
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #9|1KB/s'
-  network: xhttp
-  port: 443
-  server: s1.fu-2.ccwu.cc
-  servername: s1.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6822f33c-55b0-41b1-8f96-644869942882
-  xhttp-opts:
-    host: s1.fu-2.ccwu.cc
-    mode: auto
-    path: /ipoAYNPrIqf132Dj6oj9Ti
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 11|1KB/s
+  name: 🇺🇸 美国 | USA 11|0KB/s
   port: 11008
   protocol: udp
   server: 38.6.222.132
@@ -89,73 +44,19 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: US - zhuhai.uk 07|1KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 4|1KB/s
-  server: s0.taiwan-3.ccwu.cc
+- name: 🇺🇸 美国 | USA 19
+  server: y2.xxd-6.ccwu.cc
   port: 443
   type: vless
   uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
   tls: true
   alpn:
   - http/1.1
-  servername: s0.taiwan-3.ccwu.cc
+  servername: y2.xxd-6.ccwu.cc
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /n62obVJjMAsZQoBeO7w
-    host: s0.taiwan-3.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 18|1KB/s
-  server: g1.c0-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  tls: true
-  alpn:
-  - http/1.1
-  servername: g1.c0-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /YeG2uPgJMiscgv4o
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 38|1KB/s
-  server: s9.taiwan-3.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  tls: true
-  alpn:
-  - http/1.1
-  servername: s9.taiwan-3.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: s9.taiwan-3.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 6
-  server: y4.xxd-6.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  tls: true
-  alpn:
-  - http/1.1
-  servername: y4.xxd-6.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: y4.xxd-6.ccwu.cc
+    host: y2.xxd-6.ccwu.cc
     mode: auto
   udp: true
