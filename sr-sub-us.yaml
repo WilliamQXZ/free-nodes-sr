@@ -1,86 +1,48 @@
-# Mac hourly sync 2026-12-11 08:01:46 | alive 26
+# Mac hourly sync 2026-12-11 09:01:41 | alive 44
 proxies:
-- name: 🇺🇸 美国 | USA 13|369KB/s
-  server: starlink-fus4.6send.com
+- name: 🇺🇸US-38.121.43.225-0125 | 83.302MB|740KB/s
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.128.66.32-0185 | 53.279MB|734KB/s
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.233.41-0227 | 8.743MB|730KB/s
+  server: 15.204.233.41
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-45.86.51.18-0119 | 153.819MB|684KB/s
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.91.107.188-0183 | 66.161MB|648KB/s
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.18-0123 | 69.539MB|638KB/s
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-198.98.53.130-0274 | 0.366MB|122KB/s
+  server: 198.98.53.130
   port: 443
-  type: hysteria2
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  auth: eBYW7IVJq8xjvu-e5uajfe3w
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #32|259KB/s'
-  network: xhttp
-  port: 443
-  server: r4.w-9.de5.net
-  servername: r4.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r4.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #7|206KB/s'
-  network: xhttp
-  port: 443
-  server: x7.c0-8.ccwu.cc
-  servername: x7.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: x7.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_5|2.3MB/s|2KB/s
-  network: ws
-  port: 443
-  server: 185.18.250.245
-  servername: edu.ruangguru.com.r3xxe.eu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-  ws-opts:
-    headers:
-      Host: edu.ruangguru.com.r3xxe.eu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /nl-tw
-  xudp: true
-- name: 🇺🇸 美国 | USA 7|2KB/s
-  server: starlink-fus2.6send.com
-  port: 443
-  type: hysteria2
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  auth: ya-5J_WiHKymL-bowVHNsEvs
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: US - zhuhai.uk 07|2KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 09|2KB/s
-  type: http
-  server: 172.64.68.89
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 172.64.68.89
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 12|2KB/s
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇺🇸 美国 | USA 17|2KB/s
   server: 196.196.148.234
   port: 443
   type: vless
@@ -96,22 +58,171 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_18|1.0MB/s|2KB/s
-  network: ws
-  port: 8443
-  server: 104.17.130.249
-  servername: senflarelink-node-wj1gsa.pages.dev
+- name: 🇺🇸US-137.184.89.151-0118 | 19.585MB|2KB/s
+  server: 137.184.89.151
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-169.197.142.68-0124 | 73.843MB|2KB/s
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-23.150.152.38-0193 | 59.206MB|2KB/s
+  server: 23.150.152.38
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.133-0206 | 68.795MB|1KB/s
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.138-0149 | 65.21MB|1KB/s
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-167.88.63.99-0128 | 69.021MB|1KB/s
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-216.106.178.169-0194 | 42.067MB|1KB/s
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-173.244.56.6-0131 | 73.678MB|1KB/s
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-38.91.100.39-0202 | 62.499MB|1KB/s
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.160.9-0170 | 187.296MB|1KB/s
+  server: 193.151.160.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.22.17.129-0132 | 91.9MB|1KB/s
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.160.18-0122 | 85.047MB|1KB/s
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.247.244-0231 | 8.336MB|1KB/s
+  server: 15.204.247.244
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇺🇸US-84.20.27.183-0175 | 124.729MB|1KB/s
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.246.132-0241 | 6.21MB|1KB/s
+  server: 15.204.246.132
+  port: 7307
+  type: ss
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: 🇺🇸US-185.230.230.18-0120 | 174.583MB|1KB/s
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-172.111.38.72-0186 | 37.697MB|1KB/s
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-138.197.89.234-0199 | 44.621MB|1KB/s
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸US-193.151.163.18-0121 | 120.571MB|1KB/s
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-162.251.62.31-0172 | 68.328MB|1KB/s
+  server: 162.251.62.31
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.246.108-0242 | 8.629MB|1KB/s
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-172.111.36.123-0126 | 85.867MB|1KB/s
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.22.17.219-0164 | 72.501MB|1KB/s
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 09|1KB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    path: /flow=fp=chrome
-  xudp: true
+  sni: 172.64.68.89
+  skip-cert-verify: true
+- name: 🇺🇸US-38.121.43.231-0127 | 94.72MB|1KB/s
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-95.215.201.18-0184 | 61.323MB|1KB/s
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.134-0153 | 79.388MB|1KB/s
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US - zhuhai.uk 02|1KB/s
   type: http
   server: 138.199.35.198
@@ -121,222 +232,81 @@ proxies:
   tls: true
   sni: 138.199.35.198
   skip-cert-verify: true
+- name: 🇺🇸US-173.244.56.9-0192 | 69.021MB|1KB/s
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-23.230.52.119-0275 | 0.013MB|1KB/s
+  server: 23.230.52.119
+  port: 42878
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: 🇺🇸 美国 | USA 29|1KB/s
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸US-157.254.38.210-0252 | 0.425MB|1KB/s
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: US - zhuhai.uk 08|1KB/s
+  type: http
+  server: 149.22.88.65
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_6|1.0MB/s|1KB/s
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11|1KB/s
   port: 11008
+  protocol: udp
   server: 38.6.222.132
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_21|2.4MB/s|1KB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_15|1.5MB/s|1KB/s
-  network: ws
-  port: 443
-  server: cdn1.salamfox.ir
-  servername: cdn1.salamfox.ir
-  tls: true
-  type: vless
   udp: true
-  uuid: 5eae7479-a9e0-46e7-af35-0bf270fcf92b
-  ws-opts:
+  up: 11
+- name: 🇺🇸 美国 | USA 7|0KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 30
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
     headers:
-      Host: cdn1.salamfox.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #22|1KB/s'
-  network: xhttp
-  port: 443
-  server: n8.w-9.de5.net
-  servername: n8.w-9.de5.net
-  tls: true
-  type: vless
+      Host:
+      - down-cdn.dingtalk.com
   udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: n8.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #31|1KB/s'
-  network: xhttp
-  port: 443
-  server: g7.c0-8.ccwu.cc
-  servername: g7.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: g7.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #24|1KB/s'
-  network: xhttp
-  port: 443
-  server: b2.c0-8.ccwu.cc
-  servername: b2.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  xhttp-opts:
-    host: b2.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #40|1KB/s'
-  network: xhttp
-  port: 443
-  server: r3.w-9.de5.net
-  servername: r3.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r3.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- name: US - zhuhai.uk 05|1KB/s
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.21.62
-  password: e1dlf4jjg6uv
-  tls: true
-- name: 🇺🇸US_9|2.3MB/s|1KB/s
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #19|1KB/s'
-  network: xhttp
-  port: 443
-  server: r2.w-9.de5.net
-  servername: r2.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r2.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #34|1KB/s'
-  network: xhttp
-  port: 443
-  server: y6.20260926-0x.ccwu.cc
-  servername: y6.20260926-0x.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: y6.20260926-0x.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- name: 🇺🇸 美国 | USA 11|1KB/s
-  server: g1.c0-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  tls: true
-  alpn:
-  - http/1.1
-  servername: g1.c0-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /YeG2uPgJMiscgv4o
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #14|0KB/s'
-  network: xhttp
-  port: 443
-  server: r0.w-9.de5.net
-  servername: r0.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r0.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- name: 🇺🇸 美国 | USA 6
-  server: starlink-fus8.6send.com
-  port: 443
-  type: hysteria2
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  auth: Mk6sj10DZqYyrZOLFJhXucSV
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #35'
-  network: xhttp
-  port: 443
-  server: bbb.1111-08.ccwu.cc
-  servername: bbb.1111-08.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bbb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #6'
-  network: xhttp
-  port: 443
-  server: d7.fu-2.ccwu.cc
-  servername: d7.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  xhttp-opts:
-    host: d7.fu-2.ccwu.cc
-    mode: auto
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
