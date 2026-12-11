@@ -1,13 +1,15 @@
-# Mac hourly sync 2026-12-11 11:02:29 | alive 25
+# Mac hourly sync 2026-12-11 12:02:23 | alive 25
 proxies:
-- name: CA - zhuhai.uk|501KB/s
+- name: US - zhuhai.uk 09|576KB/s
   type: http
-  server: 149.57.28.9
-  port: 9443
+  server: 172.64.68.89
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 149.57.28.9
+  sni: 172.64.68.89
   skip-cert-verify: true
-- name: DE - zhuhai.uk|499KB/s
+- name: DE - zhuhai.uk|416KB/s
   type: http
   server: by-us-fmt-5-edge-3.bringyour.com
   port: 7149
@@ -15,37 +17,113 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-3.bringyour.com
-- name: BR_speednode_0002|436KB/s
-  password: None
-  port: 9443
-  server: 152.233.16.174
+- name: IT-202.50.253.81-0163 | 83.906MB|322KB/s
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾2|@ripaojiedian|276KB/s
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: DK_speednode_0006|14KB/s
+  port: 9002
+  server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇺🇸 美国 | USA 5|272KB/s
-  server: h3.xxd-6.ccwu.cc
+- name: 🇺🇸 美国 | USA 17|2KB/s
+  server: 196.196.148.234
   port: 443
   type: vless
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
-  alpn:
-  - http/1.1
-  servername: h3.xxd-6.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: h3.xxd-6.ccwu.cc
-    mode: auto
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
   udp: true
-- name: IT-202.50.253.54-0155 | 83.815MB|243KB/s
+- name: IT-202.50.253.45-0159 | 87.855MB|2KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.27-0157 | 86.866MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.54-0155 | 83.815MB|2KB/s
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 30|8KB/s
+- name: IT-202.50.253.36-0158 | 94.798MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.90-0204 | 63.896MB|2KB/s
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.18-0148 | 78.235MB|2KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港2|@ripaojiedian|1KB/s
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: FR_speednode_0007|1KB/s
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 美国 | USA 7|1KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 30|1KB/s
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -63,31 +141,7 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: IT-202.50.253.63-0162 | 85.329MB|2KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.99-0161 | 82.885MB|2KB/s
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.18-0148 | 78.235MB|2KB/s
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0159 | 87.855MB|2KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DK_speednode_0005|2KB/s
+- name: DK_speednode_0005|1KB/s
   password: None
   port: 9002
   server: 158.173.154.4
@@ -95,128 +149,72 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0027|2KB/s
-  port: 443
-  server: 172.64.69.89
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: https://alvin9999.com|1KB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0004|2KB/s
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0015|2KB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: IT-202.50.253.36-0158 | 94.798MB|2KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: GB_speednode_0008|2KB/s
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0006|2KB/s
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.198
-  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
 - alpn:
   - h2
-  - http/1.1
-  client-fingerprint: unsafe
-  encryption: none
-  name: 🇷🇸RS_1|1.3MB/s|1KB/s
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #9|1KB/s'
   network: xhttp
   port: 443
-  server: 188.114.98.0
-  servername: res-g4wj.sagereef.org
+  server: s1.fu-2.ccwu.cc
+  servername: s1.fu-2.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: 6822f33c-55b0-41b1-8f96-644869942882
   xhttp-opts:
-    host: res-g4wj.sagereef.org
+    host: s1.fu-2.ccwu.cc
     mode: auto
-    path: /api/v1/media/upload/
-    reuse-settings:
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 1000000
-    sc-min-posts-interval-ms: 30
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: NL - zhuhai.uk|1KB/s
+    path: /ipoAYNPrIqf132Dj6oj9Ti
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- name: BR - zhuhai.uk|1KB/s
   type: http
-  server: 51.159.225.197
-  port: 19362
+  server: 134.65.17.77
+  port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 51.159.225.197
+  sni: 134.65.17.77
   skip-cert-verify: true
-- name: IT-202.50.253.27-0157 | 86.866MB|1KB/s
-  server: 202.50.253.27
+- name: IT-202.50.253.72-0152 | 93.008MB|1KB/s
+  server: 202.50.253.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇦BA_1|1.5MB/s|P002-260618|1KB/s
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
+- name: IT-202.50.253.63-0162 | 85.329MB|1KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 07|1KB/s
   type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: FR_speednode_0007|1KB/s
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇨🇭CH_2|2.3MB/s|K001-260618|1KB/s
-  port: 9443
-  server: 149.88.27.33
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: BE_speednode_0001|1KB/s
+  server: 38.28.193.188
   port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
   tls: true
-  type: http
-  udp: true
+  skip-cert-verify: true
