@@ -1,12 +1,16 @@
-# Mac hourly sync 2026-12-11 22:02:52 | alive 5
+# Mac hourly sync 2026-12-11 23:02:57 | alive 5
 proxies:
-- name: 🇺🇸 美国 | USA 8|146KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
+- name: 🇺🇸 美国 | USA 4|1KB/s
+  server: 3.134.185.6
+  port: 32728
+  type: vless
+  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
+  network: ws
+  ws-opts:
+    path: /ws
   udp: true
-  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 13|1KB/s
   server: 38.6.222.131
   port: 11008
@@ -21,6 +25,12 @@ proxies:
   alpn:
   - h3
   udp: true
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 3|0KB/s
   server: 137.175.82.42
   port: 20022
@@ -48,15 +58,4 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 4|0KB/s
-  server: 3.134.185.6
-  port: 32728
-  type: vless
-  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
-  network: ws
-  ws-opts:
-    path: /ws
   udp: true
