@@ -1,5 +1,33 @@
-# Mac hourly sync 2026-12-11 23:02:57 | alive 5
+# Mac hourly sync 2026-12-12 00:02:25 | alive 7
 proxies:
+- name: 🇺🇸 美国 | USA 2|1KB/s
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | USA 3|1KB/s
+  server: 137.175.82.42
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
 - name: 🇺🇸 美国 | USA 4|1KB/s
   server: 3.134.185.6
   port: 32728
