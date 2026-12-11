@@ -1,5 +1,44 @@
-# Mac hourly sync 2026-12-12 03:02:52 | alive 9
+# Mac hourly sync 2026-12-12 04:01:21 | alive 8
 proxies:
+- name: 🇺🇸 美国 | USA 13|841KB/s
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2|611KB/s'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: 🇺🇸 美国 | USA 8|1KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
 - name: US - zhuhai.uk 02|1KB/s
   type: http
   server: 138.199.35.202
@@ -9,27 +48,7 @@ proxies:
   tls: true
   sni: 138.199.35.202
   skip-cert-verify: true
-- name: US - zhuhai.uk 03|1KB/s
-  type: http
-  server: 138.199.35.204
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 3
-  server: 137.175.82.42
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 10
+- name: 🇺🇸 美国 | USA 10|1KB/s
   server: 172.245.106.236
   port: 23567
   type: vmess
@@ -49,14 +68,27 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: US - zhuhai.uk
+- name: US - zhuhai.uk 03|1KB/s
   type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-176.100.138.229
-  password: lloe5qsu194c
+  server: 138.199.35.204
+  port: 9002
   tls: true
-- name: 🇺🇸 美国 | USA 2
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 3|1KB/s
+  server: 137.175.82.42
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | USA 2|1KB/s
   server: 137.175.82.41
   port: 20022
   type: hysteria
@@ -70,40 +102,3 @@ proxies:
   alpn:
   - h3
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #21'
-  network: xhttp
-  port: 443
-  server: s9.taiwan-3.ccwu.cc
-  servername: s9.taiwan-3.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  xhttp-opts:
-    host: s9.taiwan-3.ccwu.cc
-    mode: auto
-    path: /n62obVJjMAsZQoBeO7w
-- name: 🇺🇸 美国 | USA 13
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
-  skip-cert-verify: true
