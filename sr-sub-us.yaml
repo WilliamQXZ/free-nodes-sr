@@ -1,19 +1,12 @@
-# Mac hourly sync 2026-12-12 00:02:25 | alive 7
+# Mac hourly sync 2026-12-12 01:02:22 | alive 5
 proxies:
-- name: 🇺🇸 美国 | USA 2|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
+- name: 🇺🇸 美国 | USA 8|118KB/s
+  server: 72.249.200.68
+  port: 8443
+  type: anytls
+  password: afacef5b14b6e315f63a996d
   udp: true
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 3|1KB/s
   server: 137.175.82.42
   port: 20022
@@ -27,17 +20,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 4|1KB/s
-  server: 3.134.185.6
-  port: 32728
-  type: vless
-  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
-  network: ws
-  ws-opts:
-    path: /ws
   udp: true
 - name: 🇺🇸 美国 | USA 13|1KB/s
   server: 38.6.222.131
@@ -53,37 +35,27 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: US - zhuhai.uk 02|1KB/s
+- name: US - zhuhai.uk 03|1KB/s
   type: http
-  server: 138.199.35.196
+  server: 138.199.35.204
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 3|0KB/s
-  server: 137.175.82.42
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  sni: bing.com
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2'
+  network: http
+  port: 52080
+  server: 172.245.106.236
   skip-cert-verify: true
-  alpn:
-  - h3
+  tls: false
+  type: vmess
   udp: true
-- name: 🇺🇸 美国 | USA 2|0KB/s
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
