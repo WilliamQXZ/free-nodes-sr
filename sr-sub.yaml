@@ -1,228 +1,83 @@
-# Mac hourly sync 2026-12-11 08:01:43 | alive 25
+# Mac hourly sync 2026-12-11 09:01:36 | alive 13
 proxies:
-- name: BR - zhuhai.uk|471KB/s
+- name: 🇺🇸US-38.121.43.225-0125 | 83.302MB|740KB/s
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.128.66.32-0185 | 53.279MB|734KB/s
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.233.41-0227 | 8.743MB|730KB/s
+  server: 15.204.233.41
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇨🇦CA-137.184.174.93-0179 | 99.1MB|694KB/s
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸US-45.86.51.18-0119 | 153.819MB|684KB/s
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.214-0134 | 101.002MB|669KB/s
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.216-0138 | 106.045MB|668KB/s
+  server: 82.38.31.216
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.184-0141 | 98.426MB|650KB/s
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸US-38.91.107.188-0183 | 66.161MB|648KB/s
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.18-0123 | 69.539MB|638KB/s
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA - zhuhai.uk|566KB/s
   type: http
-  server: 134.65.17.77
-  port: 443
-  username: 'null'
-  password: 'null'
+  server: 149.57.28.9
+  port: 9443
   tls: true
-  sni: 134.65.17.77
+  sni: 149.57.28.9
   skip-cert-verify: true
-- name: SG - zhuhai.uk|401KB/s
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: HK - zhuhai.uk|384KB/s
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 13|369KB/s
-  server: starlink-fus4.6send.com
-  port: 443
-  type: hysteria2
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  auth: eBYW7IVJq8xjvu-e5uajfe3w
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #32|259KB/s'
-  network: xhttp
-  port: 443
-  server: r4.w-9.de5.net
-  servername: r4.w-9.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a521e547-0a42-48cd-96df-1d366585e303
-  xhttp-opts:
-    host: r4.w-9.de5.net
-    mode: auto
-    path: /gAyglBvCxiaT3A1higrY1D
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #7|206KB/s'
-  network: xhttp
-  port: 443
-  server: x7.c0-8.ccwu.cc
-  servername: x7.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: x7.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- name: IT-202.50.253.90-0204 | 63.896MB|119KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  name: 🇹🇼 台湾2|@ripaojiedian|4KB/s
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: IT-202.50.253.63-0162 | 85.329MB|3KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.27-0157 | 86.866MB|2KB/s
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0159 | 87.855MB|2KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_5|2.3MB/s|2KB/s
-  network: ws
-  port: 443
-  server: 185.18.250.245
-  servername: edu.ruangguru.com.r3xxe.eu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-  ws-opts:
-    headers:
-      Host: edu.ruangguru.com.r3xxe.eu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /nl-tw
-  xudp: true
-- name: 🇺🇸 美国 | USA 7|2KB/s
-  server: starlink-fus2.6send.com
-  port: 443
-  type: hysteria2
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  auth: ya-5J_WiHKymL-bowVHNsEvs
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: IT-202.50.253.54-0155 | 83.815MB|2KB/s
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.72-0152 | 93.008MB|2KB/s
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0163 | 83.906MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.36-0158 | 94.798MB|2KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.99-0161 | 82.885MB|2KB/s
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG #2|2KB/s'
-  network: ws
-  port: 2083
-  server: 104.19.57.221
-  servername: 1-5l3.pages.dev
-  tls: true
-  type: vless
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-    path: /
-- name: US - zhuhai.uk 07|2KB/s
+- name: DE - zhuhai.uk|308KB/s
   type: http
-  server: 38.28.193.188
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7149
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+- name: 🇺🇸US-198.98.53.130-0274 | 0.366MB|122KB/s
+  server: 198.98.53.130
   port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 09|2KB/s
-  type: http
-  server: 172.64.68.89
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 172.64.68.89
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 12|2KB/s
-  server: 196.196.148.234
-  port: 443
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  servername: a67a39g.us12.safetunn.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 27275890f08a
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_18|1.0MB/s|2KB/s
-  network: ws
-  port: 8443
-  server: 104.17.130.249
-  servername: senflarelink-node-wj1gsa.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    path: /flow=fp=chrome
-  xudp: true
-- name: IT-202.50.253.18-0148 | 78.235MB|2KB/s
-  server: 202.50.253.18
-  port: 19999
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.198
-  skip-cert-verify: true
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
