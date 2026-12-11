@@ -1,6 +1,31 @@
-# Mac hourly sync 2026-12-12 04:01:17 | alive 25
+# Mac hourly sync 2026-12-12 05:01:40 | alive 25
 proxies:
-- name: 🇺🇸 美国 | USA 13|841KB/s
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2|916KB/s'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: DE - zhuhai.uk 02|887KB/s
+  type: http
+  server: 213.109.163.119
+  port: 443
+  tls: true
+  sni: 213.109.163.119
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 13|851KB/s
   server: 38.6.222.131
   port: 11008
   type: hysteria
@@ -14,41 +39,37 @@ proxies:
   alpn:
   - h3
   udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #2|611KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
+- name: 🇺🇸 美国 | USA 2|798KB/s
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  alpn:
+  - h3
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: NL - zhuhai.uk 04|66KB/s
-  type: vless
-  server: 196.242.10.27
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+- name: IT-202.50.253.63-0148 | 87.258MB|787KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 03|696KB/s
+  type: http
+  server: 138.199.35.204
+  port: 9002
   tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: TW - zhuhai.uk|4KB/s
-  type: anytls
-  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+- name: SG - zhuhai.uk 02|199KB/s
+  type: http
+  server: 154.26.138.216
   port: 443
-  password: 0324fbc29561
-  udp: true
+  tls: true
   skip-cert-verify: true
 - name: DE - zhuhai.uk 01|3KB/s
   type: vless
@@ -65,26 +86,14 @@ proxies:
     short-id: 54a479e84023e8c0
   grpc-opts:
     grpc-service-name: 7b9452553f64
-- name: IT-202.50.253.54-0144 | 81.341MB|2KB/s
-  server: 202.50.253.54
+- name: IT-202.50.253.81-0146 | 83.967MB|3KB/s
+  server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.36-0154 | 85.486MB|2KB/s
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.63-0148 | 87.258MB|2KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.72-0145 | 85.078MB|2KB/s
-  server: 202.50.253.72
+- name: IT-202.50.253.45-0139 | 88.56MB|3KB/s
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -95,26 +104,14 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0139 | 88.56MB|2KB/s
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0167 | 59.896MB|2KB/s
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0146 | 83.967MB|2KB/s
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: IT-202.50.253.18-0138 | 90.605MB|2KB/s
   server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.54-0144 | 81.341MB|2KB/s
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -125,18 +122,24 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: AL - zhuhai.uk|2KB/s
-  type: http
-  server: 91.92.250.33
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: TH - zhuhai.uk|2KB/s
-  type: socks5
-  server: 109.66.136.234
-  port: 62000
-  username: r3ZzP8WW
-  password: zdnivBaI
+- name: IT-202.50.253.36-0154 | 85.486MB|2KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.90-0167 | 59.896MB|2KB/s
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.72-0145 | 85.078MB|2KB/s
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: DE - zhuhai.uk 03|2KB/s
   type: http
   server: 158.173.154.2
@@ -146,71 +149,55 @@ proxies:
   tls: true
   sni: 158.173.154.2
   skip-cert-verify: true
-- name: FR - zhuhai.uk|2KB/s
-  type: http
-  server: 80.15.99.54
-  port: 8090
-  tls: true
+- name: TW - zhuhai.uk|2KB/s
+  type: anytls
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
   skip-cert-verify: true
-- name: DE - zhuhai.uk 02|2KB/s
+- name: NL - zhuhai.uk|2KB/s
   type: http
-  server: 213.109.163.119
+  server: 46.229.243.211
   port: 443
   tls: true
-  sni: 213.109.163.119
   skip-cert-verify: true
-- name: DE - zhuhai.uk|1KB/s
+- name: AL - zhuhai.uk|2KB/s
+  type: http
+  server: 91.92.250.33
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: DE - zhuhai.uk|2KB/s
   type: http
   server: 193.233.75.115
   port: 443
   tls: true
   sni: 193.233.75.115
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 8|1KB/s
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02|1KB/s
+- name: FR - zhuhai.uk|2KB/s
   type: http
-  server: 138.199.35.202
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 80.15.99.54
+  port: 8090
   tls: true
-  sni: 138.199.35.202
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 10|1KB/s
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
+- name: NL - zhuhai.uk 02|2KB/s
+  type: http
+  server: 51.158.243.91
+  port: 443
+  tls: true
   skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: https://alvin9999.com|1KB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  sni: bing.com
+- name: 🇺🇸 美国 | USA 3|1KB/s
+  server: 137.175.82.42
+  port: 20022
   type: hysteria
-  up: 11 Mbps
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
