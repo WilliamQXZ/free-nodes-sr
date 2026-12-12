@@ -1,66 +1,29 @@
-# Mac hourly sync 2026-12-12 23:04:01 | alive 4
+# Mac hourly sync 2026-12-13 00:02:20 | alive 4
 proxies:
-- name: 🇺🇸 美国 | USA 8|2KB/s
-  server: hozix.ge.takrah.xyz
-  port: 22
-  type: vless
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - hubspot.com
-  udp: true
-- name: 🇺🇸 美国 | USA 13|2KB/s
-  server: 153.56.230.6
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 162.217.114.50
   port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 6|0KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸 美国 | USA 7
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  tls: true
   skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
+- name: US - zhuhai.uk|0KB/s
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US-157.254.38.210-0247 | 1.266MB
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
