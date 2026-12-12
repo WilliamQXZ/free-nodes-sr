@@ -1,51 +1,27 @@
-# Mac hourly sync 2026-12-13 06:01:47 | alive 18
+# Mac hourly sync 2026-12-13 07:02:01 | alive 14
 proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: '🇺🇸 美国 | USA #5|634KB/s'
+  name: '🇺🇸 美国 | USA #26|346KB/s'
   network: xhttp
   port: 443
-  server: r0.xxd-8.ccwu.cc
-  servername: r0.xxd-8.ccwu.cc
+  server: r2.xxd-8.ccwu.cc
+  servername: r2.xxd-8.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
   xhttp-opts:
-    host: r0.xxd-8.ccwu.cc
+    host: r2.xxd-8.ccwu.cc
     mode: auto
     path: /n62obVJjMAsZQoBeO7w
-- name: 🇺🇸 美国 | USA 13|390KB/s
-  server: 153.56.230.6
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  udp: true
-- name: US - zhuhai.uk 04|48KB/s
+- name: US - zhuhai.uk 04|244KB/s
   type: http
   server: 162.217.114.50
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 19|4KB/s
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - alpn:
   - ''
   alterId: 0
@@ -66,7 +42,23 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸 美国 | USA 7|2KB/s
+- name: 🇺🇸 美国 | USA 8|3KB/s
+  server: hozix.ge.takrah.xyz
+  port: 22
+  type: vless
+  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - hubspot.com
+  udp: true
+- name: 🇺🇸 美国 | USA 7|3KB/s
   server: 172.245.106.236
   port: 52080
   type: vmess
@@ -84,19 +76,52 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   udp: true
-- name: 🇺🇸US-157.254.38.210-0247 | 1.266MB|2KB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: US - zhuhai.uk 02|1KB/s
+- name: 🇺🇸 美国 | USA 13|2KB/s
+  server: 153.56.230.6
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
+  udp: true
+- name: 🇺🇸 美国 | USA 19|2KB/s
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: US - zhuhai.uk|1KB/s
   type: http
-  server: 138.199.35.214
+  server: 138.199.35.206
   port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 6|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -129,36 +154,12 @@ proxies:
     host: s0.taiwan-3.ccwu.cc
     mode: auto
     path: /n62obVJjMAsZQoBeO7w
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #26|1KB/s'
-  network: xhttp
-  port: 443
-  server: r2.xxd-8.ccwu.cc
-  servername: r2.xxd-8.ccwu.cc
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.214
+  port: 9002
   tls: true
-  type: vless
-  udp: true
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  xhttp-opts:
-    host: r2.xxd-8.ccwu.cc
-    mode: auto
-    path: /n62obVJjMAsZQoBeO7w
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 6|1KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -175,75 +176,10 @@ proxies:
     host: s2.taiwan-3.ccwu.cc
     mode: auto
     path: /n62obVJjMAsZQoBeO7w
-- name: US - zhuhai.uk|1KB/s
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 8
-  server: hozix.ge.takrah.xyz
-  port: 22
-  type: vless
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - hubspot.com
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #16'
-  network: xhttp
-  port: 443
-  server: k4.huangshang.hidns.co
-  servername: k4.huangshang.hidns.co
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k4.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #23'
-  network: xhttp
-  port: 443
-  server: k5.huangshang.hidns.co
-  servername: k5.huangshang.hidns.co
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k5.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: u5.iran.kz.ci
-  servername: u5.iran.kz.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: u5.iran.kz.ci
-    mode: auto
-    path: /dHDYcThDj41G04x5009
+- name: 🇺🇸US-157.254.38.210-0247 | 1.266MB
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
