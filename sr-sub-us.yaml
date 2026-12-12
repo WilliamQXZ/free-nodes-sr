@@ -1,5 +1,11 @@
-# Mac hourly sync 2026-12-12 20:02:34 | alive 11
+# Mac hourly sync 2026-12-12 21:02:38 | alive 12
 proxies:
+- name: US - zhuhai.uk 04|0KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US - zhuhai.uk|1KB/s
   type: http
   server: 138.199.35.206
