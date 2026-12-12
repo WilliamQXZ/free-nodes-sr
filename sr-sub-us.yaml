@@ -1,65 +1,33 @@
-# Mac hourly sync 2026-12-12 14:03:57 | alive 11
+# Mac hourly sync 2026-12-12 15:02:32 | alive 6
 proxies:
-- name: 🇺🇸 美国 | USA 4|259KB/s
-  server: h2.1xu.ccwu.cc
-  port: 443
-  type: vless
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  tls: true
-  alpn:
-  - h2
-  servername: h2.1xu.ccwu.cc
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /fI7TY8M4lXR0IYNj2zxFS6
-    host: h2.1xu.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 20|142KB/s
-  server: u1.iran.kz.ci
-  port: 443
-  type: vless
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  tls: true
-  alpn:
-  - http/1.1
-  servername: u1.iran.kz.ci
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /dHDYcThDj41G04x5009
-    host: u1.iran.kz.ci
-    mode: auto
-  udp: true
-- name: US - zhuhai.uk 10|1KB/s
+- name: US - zhuhai.uk 10|11KB/s
   type: http
   server: 138.199.35.205
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 12|1KB/s
+- name: US - zhuhai.uk 05|1KB/s
   type: http
-  server: 38.28.193.1
+  server: 138.199.35.202
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.202
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09|1KB/s
+  type: socks5
+  server: 104.168.249.36
+  port: 1080
+  username: test123
+  password: test123
+- name: US - zhuhai.uk 07|0KB/s
+  type: http
+  server: 38.28.185.166
   port: 443
   tls: true
-  sni: 38.28.193.1
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 6|1KB/s
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
+- name: 🇺🇸 美国 | USA 7
   server: ssr2.762988.xyz
   port: 33336
   type: ssr
@@ -69,74 +37,23 @@ proxies:
   obfs: tls1.2_ticket_auth
   protocolparam: ''
   obfsparam: ''
-- name: 🇺🇸 美国 | USA 26|1KB/s
-  server: 153.56.230.6
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  udp: true
-- name: 🇺🇸 美国 | USA 25|1KB/s
-  server: u0.iran.kz.ci
-  port: 443
-  type: vless
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  tls: true
+- name: 🇺🇸 美国 | USA 9
+  server: 172.245.106.236
+  port: 23567
+  type: vmess
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  tls: false
   alpn:
-  - http/1.1
-  servername: u0.iran.kz.ci
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /dHDYcThDj41G04x5009
-    host: u0.iran.kz.ci
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 5|1KB/s
-  server: r0.xxd-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  tls: true
-  alpn:
-  - http/1.1
-  servername: r0.xxd-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: r0.xxd-8.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 8|1KB/s
-  server: u2.iran.kz.ci
-  port: 443
-  type: vless
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  tls: true
-  alpn:
-  - http/1.1
-  servername: u2.iran.kz.ci
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /dHDYcThDj41G04x5009
-    host: u2.iran.kz.ci
-    mode: auto
-  udp: true
-- name: US - zhuhai.uk 03|0KB/s
-  type: http
-  server: 50.184.176.222
-  port: 8090
-  tls: true
-  sni: 50.184.176.222
+  - ''
   skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
