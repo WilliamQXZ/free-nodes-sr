@@ -1,6 +1,6 @@
-# Mac hourly sync 2026-12-12 22:03:21 | alive 6
+# Mac hourly sync 2026-12-12 23:04:01 | alive 4
 proxies:
-- name: 🇺🇸 美国 | USA 8|46KB/s
+- name: 🇺🇸 美国 | USA 8|2KB/s
   server: hozix.ge.takrah.xyz
   port: 22
   type: vless
@@ -16,13 +16,7 @@ proxies:
       Host:
       - hubspot.com
   udp: true
-- name: US - zhuhai.uk 04|6KB/s
-  type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 13|1KB/s
+- name: 🇺🇸 美国 | USA 13|2KB/s
   server: 153.56.230.6
   port: 443
   type: vless
@@ -38,33 +32,35 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 99f2107b03f8
   udp: true
-- name: US - zhuhai.uk|0KB/s
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02|0KB/s
-  type: http
-  server: 138.199.35.214
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #23|0KB/s'
-  network: xhttp
-  port: 443
-  server: k5.huangshang.hidns.co
-  servername: k5.huangshang.hidns.co
-  tls: true
-  type: vless
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 6|0KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
   udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k5.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
+  up: 11
+- name: 🇺🇸 美国 | USA 7
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
