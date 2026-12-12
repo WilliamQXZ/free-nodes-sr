@@ -1,97 +1,12 @@
-# Mac hourly sync 2026-12-12 16:05:01 | alive 25
+# Mac hourly sync 2026-12-12 17:03:27 | alive 25
 proxies:
-- name: BR_speednode_0002|363KB/s
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: IT-202.50.253.45-0139 | 72.23MB|122KB/s
-  server: 202.50.253.45
+- name: IT-202.50.253.54-0144 | 65.155MB|283KB/s
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 9|44KB/s
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- name: NL - zhuhai.uk|11KB/s
-  type: http
-  server: 84.17.47.124
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: JP - zhuhai.uk 02|6KB/s
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian|6KB/s
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: IT-202.50.253.63-0148 | 71.383MB|2KB/s
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT - zhuhai.uk 02|2KB/s
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: DE - zhuhai.uk 01|1KB/s
-  type: vless
-  server: 89.150.40.253
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: PL - zhuhai.uk 02|1KB/s
-  type: http
-  server: 151.115.54.133
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 151.115.54.133
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 26|1KB/s
+- name: 🇺🇸 美国 | USA 26|204KB/s
   server: 153.56.230.6
   port: 443
   type: vless
@@ -116,7 +31,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #2|1KB/s'
+  name: '🇺🇸 美国 | USA #2|15KB/s'
   network: http
   port: 52080
   server: 172.245.106.236
@@ -125,13 +40,75 @@ proxies:
   type: vmess
   udp: true
   uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: IT - zhuhai.uk|1KB/s
+- name: NL - zhuhai.uk|8KB/s
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: PL - zhuhai.uk 02|6KB/s
+  type: http
+  server: 151.115.54.133
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 151.115.54.133
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港3|@ripaojiedian|4KB/s
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: IT-202.50.253.45-0139 | 72.23MB|3KB/s
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT - zhuhai.uk|2KB/s
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0146 | 66.656MB|1KB/s
+- name: IT-202.50.253.27-0142 | 77.971MB|2KB/s
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.63-0148 | 71.383MB|2KB/s
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.90-0167 | 44.263MB|2KB/s
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪DE_2|1.5MB/s|2KB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: IT-202.50.253.18-0138 | 72.456MB|2KB/s
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0146 | 66.656MB|2KB/s
   server: 202.50.253.81
   port: 19999
   type: ss
@@ -146,53 +123,10 @@ proxies:
   tls: true
   sni: 158.173.154.5
   skip-cert-verify: true
-- name: 🇨🇭CH_2|2.3MB/s|K001-260618|1KB/s
-  port: 9443
-  server: 149.88.27.33
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: FR - zhuhai.uk|1KB/s
-  type: http
-  server: 80.15.99.54
-  port: 8090
-  tls: true
-  sni: 80.15.99.54
-  skip-cert-verify: true
-- name: 🇹🇼 台湾3|@ripaojiedian|1KB/s
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: 🇧🇦BA_1|1.5MB/s|P002-260618|1KB/s
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇭🇰 香港3|@ripaojiedian|1KB/s
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- name: IT-202.50.253.27-0142 | 77.971MB|1KB/s
-  server: 202.50.253.27
-  port: 19999
+- name: IT - zhuhai.uk 02|1KB/s
   type: ss
+  server: 202.50.253.99
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US_speednode_0027|1KB/s
@@ -202,45 +136,72 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸 美国 | USA 2|1KB/s
-  server: u3.iran.kz.ci
-  port: 443
-  type: vless
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 138.199.35.205
+  port: 9002
   tls: true
-  alpn:
-  - http/1.1
-  servername: u3.iran.kz.ci
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /dHDYcThDj41G04x5009
-    host: u3.iran.kz.ci
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 4|1KB/s
-  server: h2.1xu.ccwu.cc
-  port: 443
-  type: vless
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  skip-cert-verify: true
+- name: DK_speednode_0004|1KB/s
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
   tls: true
-  alpn:
-  - h2
-  servername: h2.1xu.ccwu.cc
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /fI7TY8M4lXR0IYNj2zxFS6
-    host: h2.1xu.ccwu.cc
-    mode: auto
+  type: http
   udp: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: ssr2.762988.xyz
-  port: 33336
-  type: ssr
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-  protocolparam: ''
-  obfsparam: ''
+- name: FR - zhuhai.uk|1KB/s
+  type: http
+  server: 80.15.99.54
+  port: 8090
+  tls: true
+  sni: 80.15.99.54
+  skip-cert-verify: true
+- name: IT-202.50.253.36-0154 | 70.364MB|1KB/s
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL - zhuhai.uk 02|1KB/s
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk|1KB/s
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 12|1KB/s
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 9|1KB/s
+  server: 172.245.106.236
+  port: 23567
+  type: vmess
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
