@@ -1,18 +1,20 @@
-# Mac hourly sync 2026-12-13 00:02:20 | alive 4
+# Mac hourly sync 2026-12-13 01:03:05 | alive 6
 proxies:
-- name: US - zhuhai.uk 04|1KB/s
-  type: http
-  server: 162.217.114.50
+- name: 🇺🇸 美国 | USA 19|2KB/s
+  password: 0324fbc29561
   port: 443
-  tls: true
+  server: sdf65h46wr.df6h451rh.xin
   skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
 - name: US - zhuhai.uk 02|1KB/s
   type: http
   server: 138.199.35.214
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk|0KB/s
+- name: US - zhuhai.uk|1KB/s
   type: http
   server: 138.199.35.206
   port: 9002
@@ -20,10 +22,39 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US-157.254.38.210-0247 | 1.266MB
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 8
+  server: hozix.ge.takrah.xyz
+  port: 22
+  type: vless
+  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - hubspot.com
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 6
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
