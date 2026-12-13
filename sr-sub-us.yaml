@@ -1,140 +1,72 @@
-# Mac hourly sync 2026-12-14 01:02:49 | alive 14
+# Mac hourly sync 2026-12-14 03:04:50 | alive 9
 proxies:
-- name: US - zhuhai.uk 16|358KB/s
-  type: anytls
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  skip-cert-verify: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #23|3KB/s'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- alpn:
-  - h3
-  congestion-controller: bbr
-  disable-sni: false
-  name: 🇺🇸 美国 | USA 9|2KB/s
-  password: alvin9999.com
-  port: 33556
-  reduce-rtt: false
-  request-timeout: 0
-  server: 198.247.70.193
-  skip-cert-verify: true
-  sni: quick2.634570.xyz
-  type: tuic
-  udp-relay-mode: native
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- name: US - zhuhai.uk 17|2KB/s
-  type: http
-  server: 35.233.232.48
-  port: 443
-  tls: true
-  sni: 35.233.232.48
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 19|1KB/s
-  server: cdn-usa.peregrine-sub.net
-  port: 25323
+- name: US - zhuhai.uk 13
   type: vless
+  server: bd09cbr.nl10.hopnode.icu
+  port: 25360
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: true
-  packet-encoding: xudp
   flow: xtls-rprx-vision
+  tls: true
+  servername: bd09cbr.nl10.hopnode.icu
+  client-fingerprint: chrome
   reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
-  servername: cdn-usa.peregrine-sub.net
-  client-fingerprint: ios
-  network: tcp
-  udp: true
-- name: US - zhuhai.uk 12|1KB/s
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+- name: US - zhuhai.uk 10
   type: http
-  server: 138.199.35.202
+  server: 138.199.35.217
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.207
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: 138.199.35.202
   skip-cert-verify: true
-- name: US - zhuhai.uk 10|1KB/s
+- name: US - zhuhai.uk 06
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 03
   type: http
   server: 138.199.35.196
   port: 9002
   tls: true
-  sni: 138.199.35.196
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 16|1KB/s
-  server: 137.175.82.42
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: US - zhuhai.uk 04|1KB/s
+- name: US - zhuhai.uk 12
   type: http
-  server: 38.28.185.247
+  server: 38.28.193.188
   port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 07|1KB/s
-  type: http
-  server: 38.28.185.166
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 09|1KB/s
-  type: http
-  server: 138.199.35.195
-  port: 9002
   username: 'null'
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 11|1KB/s
+- name: US - zhuhai.uk
   type: http
-  server: 38.28.185.224
-  port: 443
-  tls: true
-  sni: 38.28.185.224
-  skip-cert-verify: true
-- name: US - zhuhai.uk|1KB/s
-  type: http
-  server: 138.199.35.216
+  server: 138.199.35.206
   port: 9002
   username: 'null'
-  password: 'null'
+  password: None
   tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 14|0KB/s
-  type: http
-  server: 138.199.35.217
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.217
   skip-cert-verify: true
