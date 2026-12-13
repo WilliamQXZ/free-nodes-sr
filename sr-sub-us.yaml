@@ -1,10 +1,10 @@
-# Mac hourly sync 2026-12-13 11:02:16 | alive 10
+# Mac hourly sync 2026-12-13 12:02:46 | alive 10
 proxies:
 - alpn:
   - h3
   congestion-controller: bbr
   disable-sni: false
-  name: 🇺🇸 美国 | USA 4|742KB/s
+  name: 🇺🇸 美国 | USA 4|413KB/s
   password: alvin9999.com
   port: 33556
   reduce-rtt: false
@@ -15,41 +15,12 @@ proxies:
   type: tuic
   udp-relay-mode: native
   uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- name: 🇺🇸 美国 | USA 40|132KB/s
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  http-opts:
-    headers:
-      Host:
-      - hubspot.com
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #4|2KB/s'
-  network: http
-  port: 22
-  server: hozix.ge.takrah.xyz
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-- name: US - zhuhai.uk 04|1KB/s
+- name: US - zhuhai.uk|6KB/s
   type: http
-  server: 162.217.114.50
+  server: 162.244.227.36
   port: 443
   tls: true
+  sni: 162.244.227.36
   skip-cert-verify: true
 - alpn:
   - h3
@@ -65,34 +36,43 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: US - zhuhai.uk|0KB/s
+- name: US - zhuhai.uk 07|1KB/s
   type: http
-  server: 138.199.35.206
+  server: 138.199.35.220
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
+  sni: 138.199.35.220
   skip-cert-verify: true
-- name: US - zhuhai.uk 02|0KB/s
+- name: US - zhuhai.uk 10|1KB/s
   type: http
-  server: 138.199.35.214
-  port: 9002
+  server: 66.135.172.202
+  port: 443
   tls: true
+  sni: 66.135.172.202
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 33|0KB/s
-  server: u2.y29o.kdns.fr
+- name: US - zhuhai.uk 05|1KB/s
+  type: http
+  server: 107.91.88.70
+  port: 8443
+  tls: true
+  sni: 107.91.88.70
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 23|1KB/s
+  server: r1.0000888.kdns.fr
   port: 443
   type: vless
-  uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
   tls: true
   alpn:
   - http/1.1
-  servername: u2.y29o.kdns.fr
+  servername: r1.0000888.kdns.fr
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
-    path: /7JCNrYdyH1JXmb7BlELm
-    host: u2.y29o.kdns.fr
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: r1.0000888.kdns.fr
     mode: auto
   udp: true
 - alpn:
@@ -100,7 +80,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 2|0KB/s
+  name: 🇺🇸 美国 | USA 2|1KB/s
   port: 20022
   protocol: udp
   server: 137.175.82.41
@@ -109,19 +89,35 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: 🇺🇸 美国 | USA 9
-  server: u6.y29o.kdns.fr
+- name: 🇺🇸 美国 | USA 39
+  server: b8.000097x.kdns.fr
   port: 443
   type: vless
-  uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
   tls: true
   alpn:
   - http/1.1
-  servername: u6.y29o.kdns.fr
+  servername: b8.000097x.kdns.fr
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
-    path: /7JCNrYdyH1JXmb7BlELm
-    host: u6.y29o.kdns.fr
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: b8.000097x.kdns.fr
     mode: auto
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+  http-opts:
+    headers:
+      Host:
+      - hubspot.com
+    method: GET
+    path:
+    - /
+  name: '🇺🇸 美国 | USA #4'
+  network: http
+  port: 22
+  server: hozix.ge.takrah.xyz
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
