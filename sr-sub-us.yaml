@@ -1,36 +1,22 @@
-# Mac hourly sync 2026-12-13 09:02:46 | alive 29
+# Mac hourly sync 2026-12-13 10:02:16 | alive 31
 proxies:
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 3|805KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸 美国 | USA 22|635KB/s
-  server: t6.iran.xyz.ci
+- name: 🇺🇸 美国 | USA 24|497KB/s
+  server: b2.000097x.kdns.fr
   port: 443
   type: vless
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
   tls: true
   alpn:
   - http/1.1
-  servername: t6.iran.xyz.ci
+  servername: b2.000097x.kdns.fr
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
-    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
-    host: t6.iran.xyz.ci
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: b2.000097x.kdns.fr
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 10|629KB/s
+- name: 🇺🇸 美国 | USA 10|482KB/s
   server: g3.0000p.kdns.fr
   port: 443
   type: vless
@@ -46,55 +32,7 @@ proxies:
     host: g3.0000p.kdns.fr
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 41|595KB/s
-  server: r8.000000803.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: r8.000000803.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: r8.000000803.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 38|456KB/s
-  server: s8.huangshang.hidns.co
-  port: 443
-  type: vless
-  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
-  tls: true
-  alpn:
-  - http/1.1
-  servername: s8.huangshang.hidns.co
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
-    host: s8.huangshang.hidns.co
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA|442KB/s
-  server: r2.xxd-8.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  tls: true
-  alpn:
-  - http/1.1
-  servername: r2.xxd-8.ccwu.cc
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /n62obVJjMAsZQoBeO7w
-    host: r2.xxd-8.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 30|376KB/s
+- name: 🇺🇸 美国 | USA 30|413KB/s
   server: y0.0000097x.kdns.fr
   port: 443
   type: vless
@@ -110,11 +48,73 @@ proxies:
     host: y0.0000097x.kdns.fr
     mode: auto
   udp: true
+- name: 🇺🇸 美国 | USA 18|365KB/s
+  server: h7.y3o.kdns.fr
+  port: 443
+  type: vless
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
+  tls: true
+  alpn:
+  - http/1.1
+  servername: h7.y3o.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: h7.y3o.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 38|258KB/s
+  server: s8.huangshang.hidns.co
+  port: 443
+  type: vless
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
+  tls: true
+  alpn:
+  - http/1.1
+  servername: s8.huangshang.hidns.co
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: s8.huangshang.hidns.co
+    mode: auto
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 2|248KB/s
+  port: 20022
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+  http-opts:
+    headers:
+      Host:
+      - hubspot.com
+    method: GET
+    path:
+    - /
+  name: '🇺🇸 美国 | USA #4|3KB/s'
+  network: http
+  port: 22
+  server: hozix.ge.takrah.xyz
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
 - alpn:
   - h3
   congestion-controller: bbr
   disable-sni: false
-  name: 🇺🇸 美国 | USA 4|2KB/s
+  name: 🇺🇸 美国 | USA 4|3KB/s
   password: alvin9999.com
   port: 33556
   reduce-rtt: false
@@ -125,142 +125,40 @@ proxies:
   type: tuic
   udp-relay-mode: native
   uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- name: US - zhuhai.uk 04|2KB/s
-  type: http
-  server: 162.217.114.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 7|1KB/s
-  server: f4.04444444.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: f4.04444444.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: f4.04444444.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 31|1KB/s
-  server: y7.0000097x.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: y7.0000097x.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: y7.0000097x.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 40|1KB/s
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 2|1KB/s
-  port: 20022
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸 美国 | USA 21|1KB/s
-  server: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 19|1KB/s
-  server: r2.0000888.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: r2.0000888.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: r2.0000888.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 8|1KB/s
-  server: u8.0000xx.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: u8.0000xx.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: u8.0000xx.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 23|1KB/s
-  server: r1.0000888.kdns.fr
-  port: 443
-  type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
-  tls: true
-  alpn:
-  - http/1.1
-  servername: r1.0000888.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: r1.0000888.kdns.fr
-    mode: auto
-  udp: true
-- name: US - zhuhai.uk|1KB/s
+- name: US - zhuhai.uk|2KB/s
   type: http
   server: 138.199.35.206
   port: 9002
   username: 'null'
   password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02|1KB/s
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 11|1KB/s
+  server: v7.taipei1.xyz.ci
+  port: 443
+  type: vless
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
+  tls: true
+  alpn:
+  - http/1.1
+  servername: v7.taipei1.xyz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: v7.taipei1.xyz.ci
+    mode: auto
+  udp: true
+- name: US - zhuhai.uk 04|1KB/s
+  type: http
+  server: 162.217.114.50
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 20|1KB/s
@@ -279,36 +177,52 @@ proxies:
     host: b1.iran.pvf.cc
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 28|1KB/s
-  server: u3.000000801.kdns.fr
-  port: 443
-  type: vless
-  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: u3.000000801.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /W57AJg5JgeeXFs547gb2fitct
-    host: u3.000000801.kdns.fr
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 9|1KB/s
-  server: u6.y29o.kdns.fr
+- name: 🇺🇸 美国 | USA 33|1KB/s
+  server: u2.y29o.kdns.fr
   port: 443
   type: vless
   uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
   tls: true
   alpn:
   - http/1.1
-  servername: u6.y29o.kdns.fr
+  servername: u2.y29o.kdns.fr
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /7JCNrYdyH1JXmb7BlELm
-    host: u6.y29o.kdns.fr
+    host: u2.y29o.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 8|1KB/s
+  server: u8.0000xx.kdns.fr
+  port: 443
+  type: vless
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u8.0000xx.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: u8.0000xx.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 15|1KB/s
+  server: m1.taipei101.cv
+  port: 443
+  type: vless
+  uuid: 5f58b3f5-e785-4d4f-8090-69b7780b5464
+  tls: true
+  alpn:
+  - http/1.1
+  servername: m1.taipei101.cv
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /WDMA3B0FCV2VBmPsG2pT88pEi1
+    host: m1.taipei101.cv
     mode: auto
   udp: true
 - name: 🇺🇸 美国 | USA 6|1KB/s
@@ -327,22 +241,6 @@ proxies:
     host: f7.04444444.kdns.fr
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 33|1KB/s
-  server: u2.y29o.kdns.fr
-  port: 443
-  type: vless
-  uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
-  tls: true
-  alpn:
-  - http/1.1
-  servername: u2.y29o.kdns.fr
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    path: /7JCNrYdyH1JXmb7BlELm
-    host: u2.y29o.kdns.fr
-    mode: auto
-  udp: true
 - name: 🇺🇸 美国 | USA 37|1KB/s
   server: v8.x99999999x-i.kdns.fr
   port: 443
@@ -359,28 +257,22 @@ proxies:
     host: v8.x99999999x-i.kdns.fr
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 17|1KB/s
-  server: r7.0000888.kdns.fr
+- name: 🇺🇸 美国 | USA 22|1KB/s
+  server: t6.iran.xyz.ci
   port: 443
   type: vless
-  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
   tls: true
   alpn:
   - http/1.1
-  servername: r7.0000888.kdns.fr
+  servername: t6.iran.xyz.ci
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
-    path: /wdt9SVZlWv6Yk8xQ2Htpy
-    host: r7.0000888.kdns.fr
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+    host: t6.iran.xyz.ci
     mode: auto
   udp: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 138.199.35.214
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 39|1KB/s
   server: b8.000097x.kdns.fr
   port: 443
@@ -397,35 +289,175 @@ proxies:
     host: b8.000097x.kdns.fr
     mode: auto
   udp: true
-- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  http-opts:
-    headers:
-      Host:
-      - hubspot.com
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #4'
-  network: http
-  port: 22
-  server: hozix.ge.takrah.xyz
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-- name: 🇺🇸 美国 | USA 35
-  server: s1.taiwan-3.ccwu.cc
+- name: 🇺🇸 美国 | USA 9|1KB/s
+  server: u6.y29o.kdns.fr
   port: 443
   type: vless
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
   tls: true
   alpn:
   - http/1.1
-  servername: s1.taiwan-3.ccwu.cc
+  servername: u6.y29o.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /7JCNrYdyH1JXmb7BlELm
+    host: u6.y29o.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 13|1KB/s
+  server: d2.20260922-7.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 4507fa10-4fca-4cb8-aee5-2179c9379ef0
+  tls: true
+  alpn:
+  - http/1.1
+  servername: d2.20260922-7.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /7JCNrYdyH1JXmb7BlELm
+    host: d2.20260922-7.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 41|1KB/s
+  server: r8.000000803.kdns.fr
+  port: 443
+  type: vless
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: r8.000000803.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: r8.000000803.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 31|1KB/s
+  server: y7.0000097x.kdns.fr
+  port: 443
+  type: vless
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: y7.0000097x.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: y7.0000097x.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 19|1KB/s
+  server: r2.0000888.kdns.fr
+  port: 443
+  type: vless
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: r2.0000888.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: r2.0000888.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 28|1KB/s
+  server: u3.000000801.kdns.fr
+  port: 443
+  type: vless
+  uuid: cdadc682-9df7-430e-98be-783e2ca69e1d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u3.000000801.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /W57AJg5JgeeXFs547gb2fitct
+    host: u3.000000801.kdns.fr
+    mode: auto
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 3|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- name: 🇺🇸 美国 | USA 23|0KB/s
+  server: r1.0000888.kdns.fr
+  port: 443
+  type: vless
+  uuid: 116f751f-7c98-4186-a6be-56e78694c5f2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: r1.0000888.kdns.fr
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /wdt9SVZlWv6Yk8xQ2Htpy
+    host: r1.0000888.kdns.fr
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA|0KB/s
+  server: r2.xxd-8.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: r2.xxd-8.ccwu.cc
   client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /n62obVJjMAsZQoBeO7w
-    host: s1.taiwan-3.ccwu.cc
+    host: r2.xxd-8.ccwu.cc
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 40
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | USA 29
+  server: s0.taiwan-3.ccwu.cc
+  port: 443
+  type: vless
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: s0.taiwan-3.ccwu.cc
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /n62obVJjMAsZQoBeO7w
+    host: s0.taiwan-3.ccwu.cc
     mode: auto
   udp: true
