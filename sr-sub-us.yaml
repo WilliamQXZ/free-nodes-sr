@@ -1,10 +1,16 @@
-# Mac hourly sync 2026-12-14 19:02:38 | alive 11
+# Mac hourly sync 2026-12-14 20:02:30 | alive 11
 proxies:
+- name: US - zhuhai.uk 02|321KB/s
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - alpn:
   - h3
   congestion-controller: bbr
   disable-sni: false
-  name: 🇺🇸 美国 | USA 9|330KB/s
+  name: 🇺🇸 美国 | USA 9|4KB/s
   password: alvin9999.com
   port: 33556
   reduce-rtt: false
@@ -15,40 +21,6 @@ proxies:
   type: tuic
   udp-relay-mode: native
   uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-- name: 🇺🇸 美国 | USA 6|128KB/s
-  server: 137.175.82.43
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 8|1KB/s
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - name: 🇺🇸 美国 | USA 28|1KB/s
   server: a67a39g.us12.safetunn.shop
   port: 443
@@ -65,37 +37,7 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 27275890f08a
   udp: true
-- name: 🇺🇸 美国 | USA 15|1KB/s
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 3|1KB/s
-  server: t7.20260926-1x.ccwu.cc
-  port: 443
-  type: vless
-  uuid: fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
-  tls: true
-  alpn:
-  - h3
-  servername: t7.20260926-1x.ccwu.cc
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /RP1bR4aR7PwrQurkOP2EK1R
-    host: t7.20260926-1x.ccwu.cc
-    mode: auto
-  udp: true
-- name: 🇺🇸 美国 | USA 22|0KB/s
+- name: 🇺🇸 美国 | USA 22|1KB/s
   server: cdn-usa.peregrine-sub.net
   port: 25323
   type: vless
@@ -110,7 +52,13 @@ proxies:
   client-fingerprint: ios
   network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 13|0KB/s
+- name: US - zhuhai.uk|1KB/s
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 13|1KB/s
   server: 196.196.148.234
   port: 443
   type: vless
@@ -123,6 +71,49 @@ proxies:
   servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: chrome
   network: tcp
+  udp: true
+- name: US - zhuhai.uk 04|1KB/s
+  type: vless
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  network: grpc
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: 🇺🇸 美国 | USA 8|1KB/s
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | USA 6|1KB/s
+  server: 137.175.82.43
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
   udp: true
 - alpn:
   - http/1.1
@@ -140,9 +131,17 @@ proxies:
     host: s9.taiwan-3.ccwu.cc
     mode: auto
     path: /n62obVJjMAsZQoBeO7w
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.216
-  port: 9002
-  tls: true
+- name: 🇺🇸 美国 | USA 15
+  server: 38.6.222.132
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
