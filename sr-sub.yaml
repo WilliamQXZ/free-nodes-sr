@@ -1,57 +1,61 @@
-# Mac hourly sync 2026-12-15 13:02:29 | alive 8
+# Mac hourly sync 2026-12-15 14:02:13 | alive 10
 proxies:
-- name: 🇺🇸US-38.121.43.231-0176 | 71.186MB|378KB/s
-  server: 38.121.43.231
+- name: 🇺🇸US-216.106.178.169-0145 | 65.468MB|431KB/s
+  server: 216.106.178.169
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.213-0161 | 101.936MB|339KB/s
-  server: 82.38.31.213
+- name: 🇬🇧GB-82.38.31.193-0164 | 101.891MB|409KB/s
+  server: 82.38.31.193
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.54-0154 | 95.266MB|265KB/s
-  server: 202.50.253.54
+- name: 🇺🇸US-84.20.27.183-0127 | 165.355MB|386KB/s
+  server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.216-0186 | 97.104MB|249KB/s
-  server: 82.38.31.216
+- name: IT - zhuhai.uk|333KB/s
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.187-0173 | 94.682MB|313KB/s
+  server: 82.38.31.187
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FR - zhuhai.uk|240KB/s
-  type: http
-  server: 83.172.143.53
-  port: 4443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US-138.197.89.234-0197 | 2.772MB|230KB/s
-  server: 138.197.89.234
-  port: 28960
+- name: IT-202.50.253.99-0162 | 87.258MB|248KB/s
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-198.98.53.130-0272 | 0.133MB|247KB/s
+  server: 198.98.53.130
+  port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 24|207KB/s
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇺🇸US-193.151.160.18-0136 | 140.047MB|159KB/s
-  server: 193.151.160.18
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇺🇸US-149.40.57.133-0205 | 56.449MB|243KB/s
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.138-0180 | 75.137MB|178KB/s
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-185.176.206.9-0135 | 124.26MB|170KB/s
+  server: 185.176.206.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
