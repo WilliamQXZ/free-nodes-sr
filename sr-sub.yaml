@@ -1,79 +1,95 @@
-# Mac hourly sync 2026-12-15 07:01:26 | alive 12
+# Mac hourly sync 2026-12-15 08:01:40 | alive 14
 proxies:
-- name: 🇺🇸US-173.244.56.6-0196 | 80.858MB|1.0MB/s
-  server: 173.244.56.6
+- name: 🇺🇸US-167.88.63.99-0143 | 70.15MB|1.0MB/s
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-169.197.142.68-0213 | 80.717MB|958KB/s
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-84.20.27.183-0127 | 165.355MB|879KB/s
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-15.204.247.244-0239 | 9.539MB|858KB/s
+  server: 15.204.247.244
   port: 443
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸US-162.251.62.31-0182 | 75.21MB|1024KB/s
-  server: 162.251.62.31
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇬🇧GB-185.176.206.9-0135 | 124.26MB|850KB/s
+  server: 185.176.206.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.231-0176 | 71.186MB|1014KB/s
-  server: 38.121.43.231
+- name: AE-151.241.19.36-0140 | 105.466MB|799KB/s
+  server: 151.241.19.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-172.111.38.72-0198 | 36.751MB|987KB/s
-  server: 172.111.38.72
+- name: 🇺🇸US-38.22.17.129-0144 | 74.918MB|784KB/s
+  server: 38.22.17.129
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.91.107.188-0168 | 69.623MB|915KB/s
-  server: 38.91.107.188
+- name: IT - zhuhai.uk|759KB/s
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-216.106.178.169-0145 | 65.468MB|673KB/s
+  server: 216.106.178.169
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-109.201.152.181-0206 | 108.991MB|827KB/s
-  server: 109.201.152.181
-  port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- name: 🇺🇸US-15.204.246.108-0237 | 4.106MB|773KB/s
+- name: 🇺🇸US-15.204.246.108-0237 | 4.106MB|658KB/s
   server: 15.204.246.108
   port: 8881
   type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
-- name: ES - zhuhai.uk|612KB/s
+- name: 🇺🇸 美国 | USA 3|655KB/s
+  server: 198.200.57.142
+  port: 22335
+  type: hysteria
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  up: 11
+  down: 55
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: FR - zhuhai.uk|630KB/s
   type: http
-  server: 82.102.17.178
-  port: 443
+  server: 83.172.143.53
+  port: 4443
   tls: true
   skip-cert-verify: true
-- name: JP - zhuhai.uk 02|596KB/s
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: FR - zhuhai.uk 02|579KB/s
-  type: http
-  server: 31.32.19.111
-  port: 8081
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 31.32.19.111
-  skip-cert-verify: true
-- name: TH - zhuhai.uk|440KB/s
+- name: TH - zhuhai.uk|441KB/s
   type: socks5
   server: 87.83.236.186
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: HK - zhuhai.uk 02|173KB/s
+- name: US - zhuhai.uk 03|237KB/s
   type: http
-  server: fan.240104.xyz
+  server: fan.226278.xyz
   port: 443
   tls: true
-  sni: fan.240104.xyz
+  sni: fan.226278.xyz
   skip-cert-verify: true
