@@ -1,13 +1,43 @@
+# Mac hourly sync 2026-12-16 20:03:23 | alive 4
 proxies:
-- client-fingerprint: chrome
-  name: US verified 28f3d4f14cd0745892666bd6
-  port: 443
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  server: 204.138.145.163
-  servername: www.microsoft.com
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 2|2KB/s
+  port: 20022
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 20
+- name: US - zhuhai.uk 08|1KB/s
+  type: http
+  server: 138.199.35.217
+  port: 9002
   tls: true
-  type: vless
-  udp: false
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  tls: true
+  sni: 138.199.35.205
+  skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA|1KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
