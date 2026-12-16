@@ -1,23 +1,24 @@
-# Mac hourly sync 2026-12-16 17:02:46 | alive 9
+# Mac hourly sync 2026-12-16 18:02:53 | alive 6
 proxies:
-- name: US - zhuhai.uk|285KB/s
+- name: US - zhuhai.uk 05|224KB/s
   type: http
-  server: 181.215.52.16
-  port: 9443
+  server: fan.596189.xyz
+  port: 443
   tls: true
+  sni: fan.596189.xyz
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  tls: true
+  sni: 138.199.35.205
   skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #1|3KB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.214.215.218
-  type: ss
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 20
-  name: 🇺🇸 美国 | USA 2|2KB/s
+  name: 🇺🇸 美国 | USA 2|1KB/s
   port: 20022
   protocol: udp
   server: 137.175.82.43
@@ -26,53 +27,29 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- name: 🇺🇸 美国 | USA 21|2KB/s
-  server: 38.86.135.210
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 19|1KB/s
-  server: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
-  port: 443
-  type: vless
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  tls: true
-  alpn:
-  - h3
-  servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /8cmzT1ynu031eIgNw
-    host: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
-    mode: auto
-  udp: true
 - name: US - zhuhai.uk 08|1KB/s
   type: http
   server: 138.199.35.217
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 02|1KB/s
-  type: http
-  server: 198.44.137.27
-  port: 9443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 05|0KB/s
-  type: http
-  server: fan.596189.xyz
-  port: 443
-  tls: true
-  sni: fan.596189.xyz
 - name: US - zhuhai.uk 09
   type: http
   server: 50.76.211.251
   port: 8090
   tls: true
   skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
