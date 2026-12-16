@@ -1,19 +1,11 @@
-# Mac hourly sync 2026-12-16 12:02:31 | alive 13
+# Mac hourly sync 2026-12-16 13:02:05 | alive 12
 proxies:
-- name: US - zhuhai.uk 02|4KB/s
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 20
-  name: 🇺🇸 美国 | USA 2|2KB/s
+  name: 🇺🇸 美国 | USA 2|190KB/s
   port: 20022
   protocol: udp
   server: 137.175.82.43
@@ -22,6 +14,21 @@ proxies:
   type: hysteria
   udp: true
   up: 20
+- name: US - zhuhai.uk 02|8KB/s
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05|2KB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  sni: 172.64.68.89
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 9|2KB/s
   server: 157.254.251.17
   port: 1270
@@ -32,7 +39,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 21|2KB/s
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #1|2KB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.214.215.218
+  type: ss
+- name: 🇺🇸 美国 | USA 21|1KB/s
   server: 38.86.135.210
   port: 1270
   type: vmess
@@ -42,38 +55,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 17|1KB/s
-  server: 167.88.62.69
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: US - zhuhai.uk 06|1KB/s
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  tls: true
-  sni: 138.199.35.195
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #1|1KB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.214.215.218
-  type: ss
-- name: US - zhuhai.uk 10|1KB/s
-  type: http
-  server: 138.199.35.215
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.215
-  skip-cert-verify: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -88,34 +69,39 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: US - zhuhai.uk 05|1KB/s
+- name: US - zhuhai.uk 08|1KB/s
   type: http
-  server: 172.64.68.89
-  port: 443
+  server: 138.199.35.197
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 172.64.68.89
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 16|1KB/s
-  server: 142.214.215.218
-  port: 8443
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-  network: tcp
-- name: US - zhuhai.uk 07|1KB/s
+- name: US - zhuhai.uk 06|1KB/s
   type: http
-  server: 38.28.193.122
-  port: 443
+  server: 138.199.35.195
+  port: 9002
   tls: true
-  sni: 38.28.193.122
+  sni: 138.199.35.195
   skip-cert-verify: true
-- name: US - zhuhai.uk 12|1KB/s
+- name: US - zhuhai.uk 10|1KB/s
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.215
+  skip-cert-verify: true
+- name: US - zhuhai.uk 11|1KB/s
+  type: http
+  server: fireside.bringyour.com
+  port: 7167
+  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
+  password: x
+  tls: true
+  sni: fireside.bringyour.com
+- name: US - zhuhai.uk 12|0KB/s
   type: http
   server: 138.199.35.198
   port: 9002
