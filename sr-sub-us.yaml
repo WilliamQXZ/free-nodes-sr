@@ -1,11 +1,18 @@
-# Mac hourly sync 2026-12-16 14:02:55 | alive 9
+# Mac hourly sync 2026-12-16 15:02:45 | alive 9
 proxies:
+- name: US - zhuhai.uk 05|402KB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  sni: 172.64.68.89
+  skip-cert-verify: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA|625KB/s
+  name: 🇺🇸 美国 | USA|361KB/s
   port: 11008
   protocol: udp
   server: 38.6.222.131
@@ -14,7 +21,7 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: 🇺🇸 美国 | USA 21|437KB/s
+- name: 🇺🇸 美国 | USA 21|1KB/s
   server: 38.86.135.210
   port: 1270
   type: vmess
@@ -24,13 +31,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: US - zhuhai.uk 02|10KB/s
+- name: US - zhuhai.uk 07|1KB/s
   type: http
-  server: 138.199.35.196
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 38.28.193.122
+  port: 443
   tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US - zhuhai.uk 10|1KB/s
   type: http
@@ -55,31 +61,20 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- name: US - zhuhai.uk 05|1KB/s
+- name: US - zhuhai.uk 06|1KB/s
   type: http
-  server: 172.64.68.89
-  port: 443
+  server: 138.199.35.195
+  port: 9002
   tls: true
-  sni: 172.64.68.89
+  sni: 138.199.35.195
   skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 9|1KB/s
-  server: 157.254.251.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: US - zhuhai.uk 07|0KB/s
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US - zhuhai.uk 08|0KB/s
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.214.215.218
+  type: ss
+- name: US - zhuhai.uk 08
   type: http
   server: 138.199.35.197
   port: 9002
