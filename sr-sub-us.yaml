@@ -1,17 +1,30 @@
-# Mac hourly sync 2026-12-16 18:02:53 | alive 6
+# Mac hourly sync 2026-12-16 19:02:46 | alive 7
 proxies:
-- name: US - zhuhai.uk 05|224KB/s
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA|463KB/s
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- name: US - zhuhai.uk|309KB/s
   type: http
-  server: fan.596189.xyz
-  port: 443
+  server: 181.215.52.16
+  port: 9443
   tls: true
-  sni: fan.596189.xyz
-- name: US - zhuhai.uk 10|1KB/s
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09|9KB/s
   type: http
-  server: 138.199.35.205
-  port: 9002
+  server: 50.76.211.251
+  port: 8090
   tls: true
-  sni: 138.199.35.205
   skip-cert-verify: true
 - alpn:
   - h3
@@ -33,23 +46,16 @@ proxies:
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 09
+- name: US - zhuhai.uk 10|0KB/s
   type: http
-  server: 50.76.211.251
-  port: 8090
+  server: 138.199.35.205
+  port: 9002
+  tls: true
+  sni: 138.199.35.205
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02
+  type: http
+  server: 198.44.137.27
+  port: 9443
   tls: true
   skip-cert-verify: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
