@@ -1,13 +1,43 @@
 proxies:
-- client-fingerprint: chrome
-  name: US verified 28f3d4f14cd0745892666bd6
-  port: 443
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  server: 204.138.145.163
-  servername: www.microsoft.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: US verified 3b5b335c288018a7fb475cee
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.32.18
+  type: ss
   udp: false
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+- cipher: aes-256-gcm
+  name: US verified 829351bd38b6f0455b43fd9a
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 212a546b04184a88d74b45a5
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.133
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 39242dfa442b2c26d664602a
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.74
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 70bab4faf7d463b6f2b1e944
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 109.104.152.88
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 49115da1a48105558ba4a8aa
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  type: ss
+  udp: false
