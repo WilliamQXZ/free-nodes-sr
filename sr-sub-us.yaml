@@ -6,3 +6,10 @@ proxies:
   server: 40.27.216.9
   type: ss
   udp: false
+- cipher: aes-256-gcm
+  name: US verified 7f71244d315851ad53a32304
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.209
+  type: ss
+  udp: false
