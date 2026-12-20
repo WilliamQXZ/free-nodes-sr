@@ -14,6 +14,41 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
+  name: DE verified a28116cf0528d5dd148267dc
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.225
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: DE verified e07a617e57def2ec469f2800
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.9
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: DE verified ca8f208f497dc9980416a191
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.117
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: IT verified a6335c9c89c4972d48b6de53
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: IT verified 16c1aab75b214154efb3e8a9
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
   name: ES verified c749380e4f7f0a00479dd7bc
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -28,20 +63,6 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
-  name: IT verified 1a29204315a96d7eec494fc1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: ES verified 8308fe0d54944c470fa021c0
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.18
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
   name: IT verified db2cb76550ed211b441f318a
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -53,13 +74,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: IT verified 4370eb66524c897e2eb2fdd1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
   type: ss
   udp: false
 - cipher: aes-256-gcm
