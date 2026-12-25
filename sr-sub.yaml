@@ -1,9 +1,9 @@
 proxies:
 - cipher: aes-256-gcm
-  name: US verified 4565693581835aa52243a702
+  name: CA verified 6b0fadec6f8f799fe969d97b
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.155.103.209
+  server: 158.173.16.9
   type: ss
   udp: false
 - cipher: chacha20-ietf-poly1305
@@ -39,6 +39,13 @@ proxies:
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: JP verified dffa41dff7ed96f7ae68cca0
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
   type: ss
   udp: false
 - cipher: chacha20-ietf-poly1305
@@ -263,52 +270,10 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
-  name: CA verified b58ed67fd43615f75833dc3a
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.126
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: US verified 76ff6f6101093e0f6b94f11e
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.163.18
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: US verified c53d583e20d2ca91a3399037
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.72
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: CA verified 122cfc0e48775c0aab6e1c95
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.45
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: US verified 7b48de1ff7609bfe6da6bf6f
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.160.18
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
   name: US verified 082f512d5087d4460e140649
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.81
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
-  name: CA verified ce90cf1ca5031633ca4022e7
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.135
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -382,6 +347,13 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
+  name: US verified cdd32422b3a48816784e549e
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.160.9
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
   name: CA verified 9fa40b6680341663001c9db5
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -400,6 +372,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.189
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified d90b426b0387281b33ce81e1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.155.103.9
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -459,6 +438,13 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
+  name: US verified 2736eaccf2a7ccc313d35f9f
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.251.18
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
   name: MX verified f121eb5d44195063972112c9
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -470,6 +456,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.4.9
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 3b5b335c288018a7fb475cee
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.32.18
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -554,6 +547,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.121.43.231
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: GB verified 9996a02f1ad47b6c2629bd9f
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -732,17 +732,17 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
-  name: DE verified d3345653024c70ed778d1c50
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.140.209
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
   name: DE verified c3895d03616b909d613c6356
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.99
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: DE verified ce763051f11706b2cffdb28e
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.140.9
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -1243,10 +1243,10 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
-  name: LK verified 72dce6d31f48ea418f0a3f41
+  name: MD verified 796f4129645276b296fa72fd
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.134.118.18
+  server: 158.173.196.73
   type: ss
   udp: false
 - cipher: aes-256-gcm
@@ -1415,6 +1415,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.237.9
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified fdb20e4729c4dfd802f1659e
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.49.9
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: US verified 157d0a6a783942da4d8e6db7
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.62.38
   type: ss
   udp: false
 - cipher: aes-256-gcm
