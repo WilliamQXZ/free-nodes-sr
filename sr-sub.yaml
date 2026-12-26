@@ -1,15 +1,14 @@
 proxies:
-- cipher: aes-256-gcm
-  name: DE verified 7949240d045d57250318fc3b
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 152.233.20.235
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: KR verified 3d9b7b9158e28626ebc2eebf
+  port: 443
+  reality-opts:
+    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
+    short-id: f0b83ca39040cf62
+  server: 89.19.49.175
+  servername: www.ubuntu.com
+  tls: true
+  type: vless
   udp: false
-- cipher: aes-256-gcm
-  name: US verified c791b725c306ee8267cdb9b4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.39
-  type: ss
-  udp: false
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
