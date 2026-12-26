@@ -7,13 +7,6 @@ proxies:
   type: ss
   udp: false
 - cipher: aes-256-gcm
-  name: US verified c791b725c306ee8267cdb9b4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.39
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
   name: US verified 40fcf25c72b1762445e4f9c8
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
