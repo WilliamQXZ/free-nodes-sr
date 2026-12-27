@@ -1,11 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: DE verified cb6030c0e31fc5cd1e258edd
+  name: DE verified 904b655a9d54590218b1c7a1
   port: 1270
-  server: 64.204.147.251
+  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: DE verified b4cf40f2daadc2d31634219e
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.216
+  type: ss
+  udp: false
+- cipher: aes-256-gcm
+  name: DE verified 779631769e03248df2f6abc7
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.181
+  type: ss
+  udp: false
