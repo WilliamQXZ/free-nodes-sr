@@ -10,13 +10,6 @@ proxies:
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: DE verified 28d10d3efadc0a8660ae4eef
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.90
-  type: ss
-  udp: false
-- cipher: aes-256-gcm
   name: DE verified 779631769e03248df2f6abc7
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
