@@ -6,13 +6,6 @@ proxies:
   server: 31.57.98.9
   type: ss
   udp: false
-- cipher: chacha20-ietf-poly1305
-  name: DE verified 33d364be9546e5d26839a1ae
-  password: YxcLKKJQXxQYojaF
-  port: 22
-  server: 185.184.128.1
-  type: ss
-  udp: false
 - cipher: aes-256-gcm
   name: DE verified 28d10d3efadc0a8660ae4eef
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
