@@ -1,4 +1,14 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: IT verified 4d5b0ee84cb5a13e1f6e4092
+  port: 11371
+  server: 202.50.253.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: DE verified 28d10d3efadc0a8660ae4eef
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
