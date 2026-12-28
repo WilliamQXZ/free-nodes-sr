@@ -1,14 +1,28 @@
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: US verified a2ce025eeb5b0cc3fabdb1b2
-  port: 443
+  name: NG verified 5c9e4d301dcc6c53219b9c82
+  port: 30002
   reality-opts:
-    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
-    short-id: 1008dc7c
-  server: 121.127.34.133
-  servername: addons.mozilla.org
+    public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
+    short-id: aa54ec35c3f0edd3
+  server: 41.73.0.100
+  servername: www.microsoft.com
   tls: true
   type: vless
   udp: false
-  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
+- cipher: aes-128-gcm
+  name: KR verified fac71237b970e6a42ff9009d
+  password: ZsOwi5sMJs5uESF9vvB1lVr
+  port: 10097
+  server: 107.174.178.50
+  type: ss
+  udp: false
+- cipher: aes-128-gcm
+  name: JP verified be792a2c7761b5bd8ca00b99
+  password: 2yrluw3qujNlCqkONK8lACGf
+  port: 10096
+  server: 107.174.178.50
+  type: ss
+  udp: false
