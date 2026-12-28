@@ -12,17 +12,3 @@ proxies:
   type: vless
   udp: false
   uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
-- cipher: aes-128-gcm
-  name: KR verified fac71237b970e6a42ff9009d
-  password: ZsOwi5sMJs5uESF9vvB1lVr
-  port: 10097
-  server: 107.174.178.50
-  type: ss
-  udp: false
-- cipher: aes-128-gcm
-  name: JP verified be792a2c7761b5bd8ca00b99
-  password: 2yrluw3qujNlCqkONK8lACGf
-  port: 10096
-  server: 107.174.178.50
-  type: ss
-  udp: false
