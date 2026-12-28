@@ -1,21 +1,14 @@
 proxies:
-- cipher: aes-256-gcm
-  name: KR verified 5ebe3df6df66937ef526d125
-  password: pYZ0ZzFviAsg4Yq2aRuN
-  port: 50066
-  server: 158.247.216.148
-  type: ss
-  udp: false
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: JP verified 30b64f38d9fcf3207fcb3432
+  name: US verified a2ce025eeb5b0cc3fabdb1b2
   port: 443
   reality-opts:
-    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-    short-id: 9b1813e63f474741
-  server: 103.204.174.80
-  servername: gateway.icloud.com
+    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
+    short-id: 1008dc7c
+  server: 121.127.34.133
+  servername: addons.mozilla.org
   tls: true
   type: vless
   udp: false
-  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
+  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
