@@ -12,3 +12,10 @@ proxies:
   type: vless
   udp: false
   uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+- cipher: aes-256-gcm
+  name: IT verified 2a8096c58deddf4eae34c232
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.56
+  type: ss
+  udp: false
