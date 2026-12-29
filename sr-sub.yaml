@@ -1,13 +1,8 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP verified 208dab191ca3c4fd1a0074d0
-  port: 56697
-  reality-opts:
-    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
-  server: 8.211.150.75
-  servername: aws.amazon.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: IT verified 37ce70ce3b9e380dbcd61336
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.83
+  type: ss
   udp: false
-  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
