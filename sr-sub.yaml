@@ -1,15 +1,11 @@
 proxies:
-- cipher: aes-256-gcm
-  name: IT verified 37ce70ce3b9e380dbcd61336
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: IT verified 70f2836dddc2e2dfbea57c55
+  port: 11371
+  server: 202.50.253.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: false
-- cipher: aes-256-gcm
-  name: IT verified 31e625ab0d1f6a73448fec63
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.74
-  type: ss
-  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
