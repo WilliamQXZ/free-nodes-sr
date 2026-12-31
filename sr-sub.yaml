@@ -1,11 +1,14 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: IT verified 70f2836dddc2e2dfbea57c55
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: US verified 978ef6b4065d7c2aeab788d0
+  port: 443
+  reality-opts:
+    public-key: mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs
+    short-id: 8c83497c
+  server: 47.251.172.5
+  servername: www.intel.com
   tls: true
-  type: vmess
+  type: vless
   udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: d37e011f-9db7-4a80-ad00-7ebdaf07a04e
