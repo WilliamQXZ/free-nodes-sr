@@ -1,14 +1,15 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP verified 3d6d2f49e4c53b2dc60a4322
+- cipher: chacha20-ietf-poly1305
+  name: US verified 0dd6fa6ddc3cdc18a9a5b154
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
   port: 443
-  reality-opts:
-    public-key: wmlM16ZqA2VTO2GTQf1EgM7ZosAbmGj2ZQy3l800ySY
-    short-id: 0f751183eacb1572
-  server: 20.194.152.166
-  servername: www.microsoft.com
-  tls: true
-  type: vless
+  server: 186.244.210.86
+  type: ss
   udp: false
-  uuid: 5dde8d21-5eef-491e-9cec-42a44cf74ebe
+- cipher: aes-256-gcm
+  name: US verified a2f4b12e2af03be9c2f6c18e
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.99
+  type: ss
+  udp: false
