@@ -1,4 +1,11 @@
 proxies:
+- cipher: aes-256-gcm
+  name: US verified e79da4bb3679c22338ca49f7
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.173.217.120
+  type: ss
+  udp: false
 - cipher: chacha20-ietf-poly1305
   name: US verified 0dd6fa6ddc3cdc18a9a5b154
   password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
