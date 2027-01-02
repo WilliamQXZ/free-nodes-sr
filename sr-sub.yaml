@@ -1,14 +1,11 @@
 proxies:
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: DE verified a46f0e8ef1706484b3215d30
-  port: 443
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-  server: 31.70.206.203
-  servername: storage.yandexcloud.net
+- alterId: 0
+  cipher: auto
+  name: PT verified 40c93f6917ce3329bdd13b18
+  port: 1270
+  server: 185.222.203.17
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: false
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
