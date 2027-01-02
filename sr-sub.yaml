@@ -1,11 +1,14 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: PT verified 40c93f6917ce3329bdd13b18
-  port: 1270
-  server: 185.222.203.17
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP verified 3d6d2f49e4c53b2dc60a4322
+  port: 443
+  reality-opts:
+    public-key: wmlM16ZqA2VTO2GTQf1EgM7ZosAbmGj2ZQy3l800ySY
+    short-id: 0f751183eacb1572
+  server: 20.194.152.166
+  servername: www.microsoft.com
   tls: true
-  type: vmess
+  type: vless
   udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 5dde8d21-5eef-491e-9cec-42a44cf74ebe
